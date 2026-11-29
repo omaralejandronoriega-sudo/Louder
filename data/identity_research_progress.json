@@ -1,7 +1,7 @@
 {
-  "cursor": 4000,
+  "cursor": 4020,
   "total_catalog": 7988,
-  "updated_at": "2026-11-29T03:01:34.325940+00:00",
+  "updated_at": "2026-11-29T11:51:04.224476+00:00",
   "artists": {
     "(((s)))": {
       "name": "(((S)))",
@@ -67497,6 +67497,214 @@
       "status": "manual_review",
       "reason": "ambiguous_or_missing",
       "matches": 2
+    },
+    "little caesar": {
+      "name": "Little Caesar",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 3
+    },
+    "little comets": {
+      "name": "Little Comets",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "little daylight": {
+      "name": "Little Daylight",
+      "status": "identity_candidate_only",
+      "mbid": "8d565608-3adf-4bd5-aed3-27d081c7c2b7",
+      "type": "Group",
+      "country": "",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/8d565608-3adf-4bd5-aed3-27d081c7c2b7",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "little dragon": {
+      "name": "Little Dragon",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 2
+    },
+    "little dume": {
+      "name": "Little Dume",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "little green cars": {
+      "name": "Little Green Cars",
+      "status": "identity_candidate_only",
+      "mbid": "4fd12638-6cc9-4f5b-b7e5-41fe436dd993",
+      "type": "Group",
+      "country": "IE",
+      "disambiguation": "Dublin based band",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/4fd12638-6cc9-4f5b-b7e5-41fe436dd993",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "little hurricane": {
+      "name": "Little Hurricane",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "little jesus": {
+      "name": "Little Jesus",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "little jinder": {
+      "name": "Little Jinder",
+      "status": "identity_candidate_only",
+      "mbid": "df869fc1-60ab-4d16-8050-ac4321b06b2c",
+      "type": "Person",
+      "country": "SE",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/df869fc1-60ab-4d16-8050-ac4321b06b2c",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "little joy": {
+      "name": "Little Joy",
+      "status": "identity_candidate_only",
+      "mbid": "68a0067a-7a3a-43d3-bd91-391ea7600d8c",
+      "type": "Group",
+      "country": "",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/68a0067a-7a3a-43d3-bd91-391ea7600d8c",
+      "evidence_links": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q281424"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Little_Joy"
+        }
+      ],
+      "life_span": {
+        "begin": "2007",
+        "ended": false,
+        "end": null
+      }
+    },
+    "little magic shop": {
+      "name": "Little Magic Shop",
+      "status": "identity_candidate_only",
+      "mbid": "0f0095bd-0391-4d95-bd8d-cf855f8e0f63",
+      "type": "Group",
+      "country": "",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/0f0095bd-0391-4d95-bd8d-cf855f8e0f63",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "little man tate": {
+      "name": "Little Man Tate",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "little may": {
+      "name": "Little May",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "little moe and the atomic two-tones": {
+      "name": "Little Moe and The Atomic Two-Tones",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 0
+    },
+    "little scream": {
+      "name": "Little Scream",
+      "status": "identity_candidate_only",
+      "mbid": "6c867dbf-a711-463a-826d-79d0dc7bc4bb",
+      "type": "Person",
+      "country": "",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/6c867dbf-a711-463a-826d-79d0dc7bc4bb",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "little simz": {
+      "name": "Little Simz",
+      "status": "identity_candidate_only",
+      "mbid": "3cdb40fe-a63e-4bb9-b40d-17cda5f50979",
+      "type": "Person",
+      "country": "GB",
+      "disambiguation": "",
+      "genres": [
+        "conscious hip hop",
+        "hip hop",
+        "neo soul",
+        "pop rap"
+      ],
+      "source": "https://musicbrainz.org/artist/3cdb40fe-a63e-4bb9-b40d-17cda5f50979",
+      "evidence_links": [
+        {
+          "type": "bandcamp",
+          "url": "https://littlesimz.bandcamp.com/"
+        },
+        {
+          "type": "social network",
+          "url": "https://www.facebook.com/LittleSimz"
+        },
+        {
+          "type": "social network",
+          "url": "https://www.instagram.com/littlesimz/"
+        },
+        {
+          "type": "soundcloud",
+          "url": "https://soundcloud.com/littlesimz"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6547427"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/channel/UCDKPwx-NhNDNROag-YR1anA"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/user/LittleSimzOfficial"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/user/LittleSimzVEVO"
+        },
+        {
+          "type": "youtube music",
+          "url": "https://music.youtube.com/channel/UCWMArai9zjUOTgtAF0oyoIA"
+        }
+      ],
+      "life_span": {
+        "begin": "1994-02-23",
+        "end": null,
+        "ended": false
+      }
+    },
+    "little simz / cleo sol": {
+      "name": "Little Simz / Cleo Sol",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 0
+    },
+    "little simz / obongjayar": {
+      "name": "Little Simz / Obongjayar",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "little talks": {
+      "name": "Little Talks",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 0
+    },
+    "little tybee": {
+      "name": "Little Tybee",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
     }
   }
 }
