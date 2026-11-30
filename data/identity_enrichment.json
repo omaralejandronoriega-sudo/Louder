@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-30T03:34:46.892639+00:00",
+  "updated_at": "2026-11-30T13:43:24.360076+00:00",
   "artists": {
     "haute-freddy": {
       "name": "Haute & Freddy",
@@ -13028,9 +13028,9 @@
     },
     "ashrr": {
       "name": "ASHRR",
-      "verified": true,
-      "profile_checked_at": "2026-11-27T04:17:16.480538+00:00",
-      "checked_at": "2026-11-27T04:17:16.480538+00:00",
+      "verified": false,
+      "profile_checked_at": "2026-11-30T13:27:37.434924+00:00",
+      "checked_at": "2026-11-30T13:27:37.434924+00:00",
       "musicbrainz_id": "62e0c238-899e-4023-8154-80d27b51b9c3",
       "canonical_name": "ASHRR",
       "match_score": 100,
@@ -13046,13 +13046,14 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/231b4a508f6741271156897c47b9811d/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "partial",
-      "status": "partial",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-11-30T04:17:16.480538+00:00",
-      "attempt_count": 9
+      "next_retry_at": "2026-11-30T19:27:37.434924+00:00",
+      "attempt_count": 10,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "daniel-avery": {
       "name": "Daniel Avery",
@@ -32940,8 +32941,8 @@
     "afterpartees": {
       "name": "Afterpartees",
       "verified": false,
-      "profile_checked_at": "2026-11-30T02:41:34.413172+00:00",
-      "checked_at": "2026-11-30T02:41:34.413172+00:00",
+      "profile_checked_at": "2026-11-30T13:28:12.865724+00:00",
+      "checked_at": "2026-11-30T13:28:12.865724+00:00",
       "musicbrainz_id": "a8561819-7a82-4fd9-b25c-7ac087204156",
       "canonical_name": "Afterpartees",
       "match_score": 100,
@@ -32962,9 +32963,9 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-11-30T08:41:34.413172+00:00",
-      "attempt_count": 19,
-      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
+      "next_retry_at": "2026-11-30T19:28:12.865724+00:00",
+      "attempt_count": 20,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Max retries exceeded with url: /ws/2/artist/?query=artist%3A%22Afterpartees%22&fmt=json&limit=8 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     "citrico": {
       "name": "Cítrico",
@@ -46810,8 +46811,8 @@
     "bedside-manners": {
       "name": "Bedside Manners",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:32.484318+00:00",
-      "checked_at": "2026-11-16T09:45:32.484318+00:00",
+      "profile_checked_at": "2026-11-30T13:28:13.128139+00:00",
+      "checked_at": "2026-11-30T13:28:13.128139+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Bedside Manners",
       "match_score": 0,
@@ -46823,14 +46824,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:32.484318+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:28:13.128139+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "papa-topo": {
       "name": "Papa Topo",
@@ -47013,8 +47015,8 @@
     "southern": {
       "name": "Southern",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:33.633257+00:00",
-      "checked_at": "2026-11-16T09:45:33.633257+00:00",
+      "profile_checked_at": "2026-11-30T13:28:48.409756+00:00",
+      "checked_at": "2026-11-30T13:28:48.409756+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Southern",
       "match_score": 0,
@@ -47026,14 +47028,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:33.633257+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:28:48.409756+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "the-silent-few": {
       "name": "The Silent Few",
@@ -47408,8 +47411,8 @@
     "young-war": {
       "name": "Young War",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:35.022289+00:00",
-      "checked_at": "2026-11-16T09:45:35.022289+00:00",
+      "profile_checked_at": "2026-11-30T13:29:23.692107+00:00",
+      "checked_at": "2026-11-30T13:29:23.692107+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Young War",
       "match_score": 0,
@@ -47421,14 +47424,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:35.022289+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:29:23.692107+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "bad-sounds": {
       "name": "Bad Sounds",
@@ -47461,8 +47465,8 @@
     "sky-ferreira-primal-scream": {
       "name": "Sky Ferreira & Primal Scream",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:36.444660+00:00",
-      "checked_at": "2026-11-16T09:45:36.444660+00:00",
+      "profile_checked_at": "2026-11-30T13:29:58.970664+00:00",
+      "checked_at": "2026-11-30T13:29:58.970664+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Sky Ferreira & Primal Scream",
       "match_score": 0,
@@ -47480,8 +47484,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:36.444660+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-12-14T13:29:58.970664+00:00",
+      "attempt_count": 5
     },
     "will-joseph-cook": {
       "name": "Will Joseph Cook",
@@ -47540,8 +47544,8 @@
     "chase-amp-status-and-blossoms": {
       "name": "Chase amp; Status And Blossoms",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:37.581828+00:00",
-      "checked_at": "2026-11-16T09:45:37.581828+00:00",
+      "profile_checked_at": "2026-11-30T13:29:59.961514+00:00",
+      "checked_at": "2026-11-30T13:29:59.961514+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Chase amp; Status And Blossoms",
       "match_score": 0,
@@ -47559,8 +47563,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:37.581828+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-12-14T13:29:59.961514+00:00",
+      "attempt_count": 5
     },
     "indigo-velvet": {
       "name": "INDIGO VELVET",
@@ -47593,8 +47597,8 @@
     "the-night-cafe9": {
       "name": "The Night Cafe9",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:38.940414+00:00",
-      "checked_at": "2026-11-16T09:45:38.940414+00:00",
+      "profile_checked_at": "2026-11-30T13:30:15.751841+00:00",
+      "checked_at": "2026-11-30T13:30:15.751841+00:00",
       "musicbrainz_id": "",
       "canonical_name": "The Night Cafe9",
       "match_score": 0,
@@ -47606,14 +47610,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:38.940414+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:30:15.751841+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "borns-2": {
       "name": "Borns",
@@ -47669,8 +47674,8 @@
     "genghar": {
       "name": "Genghar",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:40.129014+00:00",
-      "checked_at": "2026-11-16T09:45:40.129014+00:00",
+      "profile_checked_at": "2026-11-30T13:30:51.628728+00:00",
+      "checked_at": "2026-11-30T13:30:51.628728+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Genghar",
       "match_score": 0,
@@ -47682,14 +47687,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:40.129014+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:30:51.628728+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "siddhartha": {
       "name": "Siddhartha",
@@ -48035,8 +48041,8 @@
     "jamie-xx-feat-romy": {
       "name": "Jamie xx feat. Romy",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:41.431433+00:00",
-      "checked_at": "2026-11-16T09:45:41.431433+00:00",
+      "profile_checked_at": "2026-11-30T13:31:26.903559+00:00",
+      "checked_at": "2026-11-30T13:31:26.903559+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Jamie xx feat. Romy",
       "match_score": 0,
@@ -48048,14 +48054,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:41.431433+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:31:26.903559+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "computerclub": {
       "name": "Computerclub",
@@ -48156,8 +48163,8 @@
     "61-neon-indian": {
       "name": "61 Neon Indian",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:42.752018+00:00",
-      "checked_at": "2026-11-16T09:45:42.752018+00:00",
+      "profile_checked_at": "2026-11-30T13:32:02.194656+00:00",
+      "checked_at": "2026-11-30T13:32:02.194656+00:00",
       "musicbrainz_id": "",
       "canonical_name": "61 Neon Indian",
       "match_score": 0,
@@ -48169,14 +48176,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:42.752018+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:32:02.194656+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "selebrities": {
       "name": "Selebrities",
@@ -48209,8 +48217,8 @@
     "luther-6-de-febrero": {
       "name": "Luther 6 de Febrero",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:44.060706+00:00",
-      "checked_at": "2026-11-16T09:45:44.060706+00:00",
+      "profile_checked_at": "2026-11-30T13:32:37.489389+00:00",
+      "checked_at": "2026-11-30T13:32:37.489389+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Luther 6 de Febrero",
       "match_score": 0,
@@ -48228,8 +48236,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:44.060706+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-12-14T13:32:37.489389+00:00",
+      "attempt_count": 5
     },
     "hey-sholay": {
       "name": "Hey Sholay",
@@ -48366,8 +48374,8 @@
     "oadco%c2%a2oin%c2%a7iio": {
       "name": "ºãÐÇÓ¢ÓïÑ§Ï°Íø",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:45.628925+00:00",
-      "checked_at": "2026-11-16T09:45:45.628925+00:00",
+      "profile_checked_at": "2026-11-30T13:32:39.557125+00:00",
+      "checked_at": "2026-11-30T13:32:39.557125+00:00",
       "musicbrainz_id": "",
       "canonical_name": "ºãÐÇÓ¢ÓïÑ§Ï°Íø",
       "match_score": 0,
@@ -48379,14 +48387,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:45.628925+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:32:39.557125+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "and-and-and": {
       "name": "And And And",
@@ -48519,8 +48528,8 @@
     "asociacion-libre": {
       "name": "Asociacion Libre",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:46.865800+00:00",
-      "checked_at": "2026-11-16T09:45:46.865800+00:00",
+      "profile_checked_at": "2026-11-30T13:33:15.259363+00:00",
+      "checked_at": "2026-11-30T13:33:15.259363+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Asociacion Libre",
       "match_score": 0,
@@ -48532,14 +48541,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:46.865800+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:33:15.259363+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Max retries exceeded with url: /ws/2/artist/?query=artist%3A%22Asociacion+Libre%22&fmt=json&limit=8 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     "artificial-pleasure": {
       "name": "Artificial Pleasure",
@@ -48816,8 +48826,8 @@
     "david-bowiefazmusic-net": {
       "name": "David Bowie[FazMusic.net]",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:49.800350+00:00",
-      "checked_at": "2026-11-16T09:45:49.800350+00:00",
+      "profile_checked_at": "2026-11-30T13:33:15.549588+00:00",
+      "checked_at": "2026-11-30T13:33:15.549588+00:00",
       "musicbrainz_id": "",
       "canonical_name": "David Bowie[FazMusic.net]",
       "match_score": 0,
@@ -48829,14 +48839,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:49.800350+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:33:15.549588+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "keston-cobblers-club": {
       "name": "Keston Cobblers Club",
@@ -49057,8 +49068,8 @@
     "luther-12-diciembre-2016": {
       "name": "LUTHER 12 DICIEMBRE 2016",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:50.878200+00:00",
-      "checked_at": "2026-11-16T09:45:50.878200+00:00",
+      "profile_checked_at": "2026-11-30T13:33:50.810679+00:00",
+      "checked_at": "2026-11-30T13:33:50.810679+00:00",
       "musicbrainz_id": "",
       "canonical_name": "LUTHER 12 DICIEMBRE 2016",
       "match_score": 0,
@@ -49076,8 +49087,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:50.878200+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-12-14T13:33:50.810679+00:00",
+      "attempt_count": 5
     },
     "diving-with-andy": {
       "name": "Diving With Andy",
@@ -49210,8 +49221,8 @@
     "pepejeans": {
       "name": "pepejeans",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:52.199183+00:00",
-      "checked_at": "2026-11-16T09:45:52.199183+00:00",
+      "profile_checked_at": "2026-11-30T13:33:51.692886+00:00",
+      "checked_at": "2026-11-30T13:33:51.692886+00:00",
       "musicbrainz_id": "",
       "canonical_name": "pepejeans",
       "match_score": 0,
@@ -49223,14 +49234,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:52.199183+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:33:51.692886+00:00",
+      "attempt_count": 5,
+      "error": "502 Server Error: Bad Gateway for url: https://musicbrainz.org/ws/2/artist/?query=artist%3A%22pepejeans%22&fmt=json&limit=8"
     },
     "retrocity": {
       "name": "Retrocity",
@@ -49439,8 +49451,8 @@
     "the-twighlight-sad-feat-robert-smith": {
       "name": "The Twighlight Sad feat. Robert Smith",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:53.412920+00:00",
-      "checked_at": "2026-11-16T09:45:53.412920+00:00",
+      "profile_checked_at": "2026-11-30T13:33:52.421169+00:00",
+      "checked_at": "2026-11-30T13:33:52.421169+00:00",
       "musicbrainz_id": "",
       "canonical_name": "The Twighlight Sad feat. Robert Smith",
       "match_score": 0,
@@ -49458,14 +49470,14 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:53.412920+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-12-14T13:33:52.421169+00:00",
+      "attempt_count": 5
     },
     "the-twighlight-sad": {
       "name": "The Twighlight Sad",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:54.782909+00:00",
-      "checked_at": "2026-11-16T09:45:54.782909+00:00",
+      "profile_checked_at": "2026-11-30T13:33:54.099275+00:00",
+      "checked_at": "2026-11-30T13:33:54.099275+00:00",
       "musicbrainz_id": "",
       "canonical_name": "The Twighlight Sad",
       "match_score": 0,
@@ -49477,20 +49489,21 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:54.782909+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:33:54.099275+00:00",
+      "attempt_count": 5,
+      "error": "502 Server Error: Bad Gateway for url: https://musicbrainz.org/ws/2/artist/?query=artist%3A%22The+Twighlight+Sad%22&fmt=json&limit=8"
     },
     "x-ambassadors-feat-jamie-n-commons": {
       "name": "X Ambassadors feat. Jamie N Commons",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:56.108398+00:00",
-      "checked_at": "2026-11-16T09:45:56.108398+00:00",
+      "profile_checked_at": "2026-11-30T13:33:54.874162+00:00",
+      "checked_at": "2026-11-30T13:33:54.874162+00:00",
       "musicbrainz_id": "",
       "canonical_name": "X Ambassadors feat. Jamie N Commons",
       "match_score": 0,
@@ -49508,8 +49521,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:45:56.108398+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-12-14T13:33:54.874162+00:00",
+      "attempt_count": 5
     },
     "jamie-n-commons": {
       "name": ". Jamie N Commons",
@@ -49669,8 +49682,8 @@
     "same-mistake": {
       "name": "Same Mistake",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:45:57.291276+00:00",
-      "checked_at": "2026-11-16T09:45:57.291276+00:00",
+      "profile_checked_at": "2026-11-30T13:34:14.596422+00:00",
+      "checked_at": "2026-11-30T13:34:14.596422+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Same Mistake",
       "match_score": 0,
@@ -49682,13 +49695,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image"
       ],
-      "next_retry_at": "2026-11-30T09:45:57.291276+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:34:14.596422+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "soak": {
       "name": "Soak",
@@ -50043,8 +50057,8 @@
     "alert-new-london": {
       "name": "Alert New London",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:46:00.404364+00:00",
-      "checked_at": "2026-11-16T09:46:00.404364+00:00",
+      "profile_checked_at": "2026-11-30T13:34:50.483644+00:00",
+      "checked_at": "2026-11-30T13:34:50.483644+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Alert New London",
       "match_score": 0,
@@ -50062,8 +50076,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:46:00.404364+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-12-14T13:34:50.483644+00:00",
+      "attempt_count": 5
     },
     "kopps": {
       "name": ". KOPPS",
@@ -50092,8 +50106,8 @@
     "primal-scream-feat-sky-ferreira": {
       "name": "Primal Scream feat. Sky Ferreira",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:46:01.579260+00:00",
-      "checked_at": "2026-11-16T09:46:01.579260+00:00",
+      "profile_checked_at": "2026-11-30T13:34:51.391476+00:00",
+      "checked_at": "2026-11-30T13:34:51.391476+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Primal Scream feat. Sky Ferreira",
       "match_score": 0,
@@ -50105,14 +50119,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:46:01.579260+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:34:51.391476+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "baio": {
       "name": "Baio",
@@ -50528,8 +50543,8 @@
     "big-data-feat-joywave": {
       "name": "Big Data feat. Joywave",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:46:02.762332+00:00",
-      "checked_at": "2026-11-16T09:46:02.762332+00:00",
+      "profile_checked_at": "2026-11-30T13:35:27.004661+00:00",
+      "checked_at": "2026-11-30T13:35:27.004661+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Big Data feat. Joywave",
       "match_score": 0,
@@ -50541,14 +50556,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:46:02.762332+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:35:27.004661+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "cash-david": {
       "name": "Cash + David",
@@ -50709,8 +50725,8 @@
     "the-weeknd-feat-lana-del-rey": {
       "name": "The Weeknd feat. Lana Del Rey",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:46:04.026539+00:00",
-      "checked_at": "2026-11-16T09:46:04.026539+00:00",
+      "profile_checked_at": "2026-11-30T13:36:02.301020+00:00",
+      "checked_at": "2026-11-30T13:36:02.301020+00:00",
       "musicbrainz_id": "",
       "canonical_name": "The Weeknd feat. Lana Del Rey",
       "match_score": 0,
@@ -50728,8 +50744,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:46:04.026539+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-12-14T13:36:02.301020+00:00",
+      "attempt_count": 5
     },
     "vaults": {
       "name": "Vaults",
@@ -51103,8 +51119,8 @@
     "m83-feat-susanne-sundf-r": {
       "name": "M83 feat. Susanne Sundfør",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:46:05.314525+00:00",
-      "checked_at": "2026-11-16T09:46:05.314525+00:00",
+      "profile_checked_at": "2026-11-30T13:36:14.903534+00:00",
+      "checked_at": "2026-11-30T13:36:14.903534+00:00",
       "musicbrainz_id": "",
       "canonical_name": "M83 feat. Susanne Sundfør",
       "match_score": 0,
@@ -51116,14 +51132,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:46:05.314525+00:00",
-      "attempt_count": 4
+      "next_retry_at": "2026-11-30T19:36:14.903534+00:00",
+      "attempt_count": 5,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "susanne-sundfor": {
       "name": ". Susanne Sundfør",
@@ -64210,8 +64227,8 @@
     "aunts": {
       "name": "Aunts",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:55:04.839077+00:00",
-      "checked_at": "2026-11-16T09:55:04.839077+00:00",
+      "profile_checked_at": "2026-11-30T13:36:50.690674+00:00",
+      "checked_at": "2026-11-30T13:36:50.690674+00:00",
       "musicbrainz_id": "f0165662-62c2-47d9-8658-dbe32ed282f3",
       "canonical_name": "Aunts",
       "match_score": 98,
@@ -64223,14 +64240,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:55:04.839077+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2026-11-30T19:36:50.690674+00:00",
+      "attempt_count": 15,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "empires": {
       "name": "Empires",
@@ -67482,8 +67500,8 @@
     "ry-smith": {
       "name": "Ry Smith",
       "verified": false,
-      "profile_checked_at": "2026-11-16T09:58:34.294846+00:00",
-      "checked_at": "2026-11-16T09:58:34.294846+00:00",
+      "profile_checked_at": "2026-11-30T13:37:47.029811+00:00",
+      "checked_at": "2026-11-30T13:37:47.029811+00:00",
       "musicbrainz_id": "11cba667-fe62-4d2e-9d18-5fee03d02991",
       "canonical_name": "Ry Smith",
       "match_score": 100,
@@ -67495,14 +67513,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:58:34.294846+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2026-11-30T19:37:47.029811+00:00",
+      "attempt_count": 15,
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     "shivery-shakes": {
       "name": "Shivery Shakes",
@@ -70439,8 +70458,8 @@
     "080": {
       "name": "080",
       "verified": false,
-      "profile_checked_at": "2026-11-16T10:00:48.359562+00:00",
-      "checked_at": "2026-11-16T10:00:48.359562+00:00",
+      "profile_checked_at": "2026-11-30T13:37:47.269835+00:00",
+      "checked_at": "2026-11-30T13:37:47.269835+00:00",
       "musicbrainz_id": "4895acfd-43dd-4703-b410-8cf42c6adcee",
       "canonical_name": "080",
       "match_score": 100,
@@ -70452,14 +70471,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T10:00:48.359562+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2026-11-30T19:37:47.269835+00:00",
+      "attempt_count": 15,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "094": {
       "name": "094",
@@ -71089,8 +71109,8 @@
     "paint-the-dark": {
       "name": "Paint The Dark",
       "verified": false,
-      "profile_checked_at": "2026-11-16T10:01:24.540899+00:00",
-      "checked_at": "2026-11-16T10:01:24.540899+00:00",
+      "profile_checked_at": "2026-11-30T13:38:22.565418+00:00",
+      "checked_at": "2026-11-30T13:38:22.565418+00:00",
       "musicbrainz_id": "5bb4c5e8-f9e8-4a4f-a656-9a2c97cff329",
       "canonical_name": "Paint The Dark",
       "match_score": 100,
@@ -71102,14 +71122,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T10:01:24.540899+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2026-11-30T19:38:22.565418+00:00",
+      "attempt_count": 15,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "aquaduck": {
       "name": "Aquaduck",
@@ -71788,8 +71809,8 @@
     "kite-club": {
       "name": "Kite Club",
       "verified": false,
-      "profile_checked_at": "2026-11-16T10:02:08.928888+00:00",
-      "checked_at": "2026-11-16T10:02:08.928888+00:00",
+      "profile_checked_at": "2026-11-30T13:38:59.211611+00:00",
+      "checked_at": "2026-11-30T13:38:59.211611+00:00",
       "musicbrainz_id": "a0b4c54f-d5c5-4d31-954b-0d2264841161",
       "canonical_name": "Kite Club",
       "match_score": 100,
@@ -71801,14 +71822,15 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "retry",
+      "status": "retry",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-11-30T10:02:08.928888+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2026-11-30T19:38:59.211611+00:00",
+      "attempt_count": 15,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "wolf-colony": {
       "name": "Wolf Colony",
@@ -88705,8 +88727,8 @@
     "little-magic-shop": {
       "name": "Little Magic Shop",
       "verified": false,
-      "profile_checked_at": "2026-11-30T03:02:13.371661+00:00",
-      "checked_at": "2026-11-30T03:02:13.371661+00:00",
+      "profile_checked_at": "2026-11-30T13:40:09.644580+00:00",
+      "checked_at": "2026-11-30T13:40:09.644580+00:00",
       "musicbrainz_id": "0f0095bd-0391-4d95-bd8d-cf855f8e0f63",
       "canonical_name": "Little Magic Shop",
       "match_score": 100,
@@ -88723,8 +88745,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:02:13.371661+00:00",
-      "attempt_count": 18,
+      "next_retry_at": "2026-11-30T19:40:09.644580+00:00",
+      "attempt_count": 19,
       "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "rac": {
@@ -88836,8 +88858,8 @@
     "kendall-swan": {
       "name": "Kendall Swan",
       "verified": false,
-      "profile_checked_at": "2026-11-30T03:02:53.169630+00:00",
-      "checked_at": "2026-11-30T03:02:53.169630+00:00",
+      "profile_checked_at": "2026-11-30T13:41:14.257120+00:00",
+      "checked_at": "2026-11-30T13:41:14.257120+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Kendall Swan",
       "match_score": 0,
@@ -88854,8 +88876,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:02:53.169630+00:00",
-      "attempt_count": 18,
+      "next_retry_at": "2026-11-30T19:41:14.257120+00:00",
+      "attempt_count": 19,
       "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "miyazaki": {
@@ -108516,8 +108538,8 @@
     "palms": {
       "name": "Palms",
       "verified": false,
-      "profile_checked_at": "2026-11-30T03:17:54.067515+00:00",
-      "checked_at": "2026-11-30T03:17:54.067515+00:00",
+      "profile_checked_at": "2026-11-30T13:41:49.554840+00:00",
+      "checked_at": "2026-11-30T13:41:49.554840+00:00",
       "musicbrainz_id": "9c651ba1-59d3-4772-9fed-cd233af44465",
       "canonical_name": "Palms",
       "match_score": 100,
@@ -108538,8 +108560,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:17:54.067515+00:00",
-      "attempt_count": 18,
+      "next_retry_at": "2026-11-30T19:41:49.554840+00:00",
+      "attempt_count": 19,
       "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "tihuana": {
@@ -108571,8 +108593,8 @@
     "planeta-mente": {
       "name": "Planeta Mente",
       "verified": false,
-      "profile_checked_at": "2026-11-30T03:18:29.626536+00:00",
-      "checked_at": "2026-11-30T03:18:29.626536+00:00",
+      "profile_checked_at": "2026-11-30T13:42:24.835933+00:00",
+      "checked_at": "2026-11-30T13:42:24.835933+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Planeta Mente",
       "match_score": 0,
@@ -108589,9 +108611,9 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:18:29.626536+00:00",
-      "attempt_count": 18,
-      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
+      "next_retry_at": "2026-11-30T19:42:24.835933+00:00",
+      "attempt_count": 19,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Max retries exceeded with url: /ws/2/artist/?query=artist%3A%22Planeta+Mente%22&fmt=json&limit=8 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     "arctic": {
       "name": "Arctic",
@@ -127844,13 +127866,13 @@
     },
     "cosmicdust": {
       "name": "Cosmicdust",
-      "verified": false,
-      "profile_checked_at": "2026-11-30T03:28:54.947274+00:00",
-      "checked_at": "2026-11-30T03:28:54.947274+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-11-30T13:42:25.094723+00:00",
+      "checked_at": "2026-11-30T13:42:25.094723+00:00",
       "musicbrainz_id": "83b7f94a-9f22-4f1d-97d3-6f2f72677095",
-      "canonical_name": "Cosmicdust",
+      "canonical_name": "cosmicdust",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "https://sound.jp/cosmicdustweb/",
       "social": {
         "facebook": "",
@@ -127862,14 +127884,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/9d80b63d0f4ae8ac303b7b2c0ba6e0e8/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:28:54.947274+00:00",
-      "attempt_count": 18,
-      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
+      "next_retry_at": "2026-12-03T13:42:25.094723+00:00",
+      "attempt_count": 19
     },
     "dorian-gray": {
       "name": "Dorian Gray",
@@ -129208,8 +129229,8 @@
     "deckchair-orange": {
       "name": "Deckchair Orange",
       "verified": false,
-      "profile_checked_at": "2026-11-30T03:29:59.999696+00:00",
-      "checked_at": "2026-11-30T03:29:59.999696+00:00",
+      "profile_checked_at": "2026-11-30T13:42:48.198453+00:00",
+      "checked_at": "2026-11-30T13:42:48.198453+00:00",
       "musicbrainz_id": "90842a20-cba5-4c50-87ce-993d9633f7eb",
       "canonical_name": "Deckchair Orange",
       "match_score": 100,
@@ -129226,8 +129247,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:29:59.999696+00:00",
-      "attempt_count": 18,
+      "next_retry_at": "2026-11-30T19:42:48.198453+00:00",
+      "attempt_count": 19,
       "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
     },
     "tre-allegri-ragazzi-morti": {
@@ -131284,8 +131305,8 @@
     "pink-punk": {
       "name": "Pink Punk",
       "verified": false,
-      "profile_checked_at": "2026-11-30T03:30:57.597961+00:00",
-      "checked_at": "2026-11-30T03:30:57.597961+00:00",
+      "profile_checked_at": "2026-11-30T13:43:23.959476+00:00",
+      "checked_at": "2026-11-30T13:43:23.959476+00:00",
       "musicbrainz_id": "168087a0-eecd-424f-b08f-7b4aa3bf6609",
       "canonical_name": "Pink Punk",
       "match_score": 100,
@@ -131302,9 +131323,9 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-11-30T09:30:57.597961+00:00",
-      "attempt_count": 18,
-      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Read timed out. (read timeout=35)"
+      "next_retry_at": "2026-11-30T19:43:23.959476+00:00",
+      "attempt_count": 19,
+      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Max retries exceeded with url: /ws/2/artist/?query=artist%3A%22Pink+Punk%22&fmt=json&limit=8 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     "probot": {
       "name": "Probot",
