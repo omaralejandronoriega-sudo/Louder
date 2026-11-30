@@ -1,22 +1,22 @@
 # Auditoría Louder Artistas
 
-Generada: 2026-11-29T21:55:22.562406+00:00
+Generada: 2026-11-30T03:41:24.941111+00:00
 
 ## Resumen
 
 - Artistas crudos: 8049
 - Artistas públicos normalizados: 7925
-- Perfiles realmente completos: 4409/7925 (55.63%)
-- Perfiles con faltantes reales: 3516
+- Perfiles realmente completos: 4410/7925 (55.65%)
+- Perfiles con faltantes reales: 3515
 - Estados de enriquecimiento: {'complete': 4166, 'partial': 2873, 'not_found': 825, 'legacy': 61}
 - Sin imagen validada de perfil: 918
-- Sin biografía de perfil: 3449
+- Sin biografía de perfil: 3448
 - Sin datos de identidad/perfil: 0
-- Fichas core completas: 4389/7925 (55.38%)
+- Fichas core completas: 4390/7925 (55.39%)
 - Con imagen efectiva: 7007/7925 (88.42%)
 - Sin imagen: 918
-- Con biografía efectiva: 4476/7925 (56.48%)
-- Sin biografía: 3449
+- Con biografía efectiva: 4477/7925 (56.49%)
+- Sin biografía: 3448
 - Galerías ya revisadas: 7864/7925 (99.23%)
 - Artistas con canciones: 7919/7925
 - Canciones totales: 18230
