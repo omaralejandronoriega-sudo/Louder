@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T03:41:24.941111+00:00",
+  "generated_at": "2026-11-30T16:07:51.280007+00:00",
   "source_updates": {
-    "artists": "2026-11-30T03:41:20.333080Z",
-    "galleries": "2026-11-29T22:51:36.521047+00:00",
-    "album_art": "2026-11-30T02:12:07.715857+00:00"
+    "artists": "2026-11-30T16:07:46.400516Z",
+    "galleries": "2026-11-30T14:42:46.055781+00:00",
+    "album_art": "2026-11-30T12:17:55.645312+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-11-30T03:41:20.333080Z"
+      "merged_at": "2026-11-30T16:07:46.400516Z"
     }
   },
   "profile_enrichment": {
@@ -48,8 +48,8 @@
     "real_profile_complete_pct": 55.65,
     "profile_status": {
       "complete": 4166,
-      "partial": 2873,
-      "not_found": 825,
+      "partial": 2874,
+      "not_found": 824,
       "legacy": 61
     },
     "missing_validated_profile_image": 918,
@@ -73,7 +73,7 @@
     "gallery_checked": 7864,
     "gallery_checked_pct": 99.23,
     "gallery_with_images": 7007,
-    "with_social": 4744,
+    "with_social": 4745,
     "with_genre": 3916,
     "with_related": 1599
   },
@@ -83,7 +83,7 @@
     "with_effective_artwork_pct": 75.04,
     "missing_artwork": 4550,
     "grouped_as_otras": 5940,
-    "with_first_and_last_dates": 17888,
+    "with_first_and_last_dates": 17889,
     "album_art_cache_entries": 14911,
     "album_art_cache_found": 10778,
     "album_art_cache_missed": 4133
@@ -1055,6 +1055,44 @@
       "profile_complete": false
     },
     {
+      "name": "Massive Attack/Tracey Thorn",
+      "slug": "massive-attack-tracey-thorn",
+      "plays": 58,
+      "first_played": "26 jul 2022",
+      "last_played": "30 nov 2026 · 09:00",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "New Empire",
       "slug": "new-empire",
       "plays": 58,
@@ -1188,44 +1226,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Massive Attack/Tracey Thorn",
-      "slug": "massive-attack-tracey-thorn",
-      "plays": 57,
-      "first_played": "26 jul 2022",
-      "last_played": "29 nov 2026 · 12:51",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -3705,6 +3705,44 @@
       "profile_complete": false
     },
     {
+      "name": "Massive Attack/Tracey Thorn",
+      "slug": "massive-attack-tracey-thorn",
+      "plays": 58,
+      "first_played": "26 jul 2022",
+      "last_played": "30 nov 2026 · 09:00",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Big Data/Joywave",
       "slug": "big-data-joywave",
       "plays": 57,
@@ -3737,44 +3775,6 @@
       "profile_status": "partial",
       "profile_missing_fields": [
         "image"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Massive Attack/Tracey Thorn",
-      "slug": "massive-attack-tracey-thorn",
-      "plays": 57,
-      "first_played": "26 jul 2022",
-      "last_played": "29 nov 2026 · 12:51",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
       ],
       "profile_complete": false
     },
@@ -4573,6 +4573,41 @@
       "profile_complete": false
     },
     {
+      "name": "The Long Blondes",
+      "slug": "the-long-blondes",
+      "plays": 33,
+      "first_played": "23 sep 2026",
+      "last_played": "30 nov 2026 · 09:37",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "ME and LP",
       "slug": "me-and-lp",
       "plays": 32,
@@ -4602,41 +4637,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Long Blondes",
-      "slug": "the-long-blondes",
-      "plays": 32,
-      "first_played": "23 sep 2026",
-      "last_played": "29 nov 2026 · 17:03",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 3,
-      "tracks_in_otras": 3,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5038,6 +5038,41 @@
       "profile_complete": false
     },
     {
+      "name": "Thirteen Senses",
+      "slug": "thirteen-senses",
+      "plays": 26,
+      "first_played": "12 oct 2026",
+      "last_played": "30 nov 2026 · 02:25",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "De Vito",
       "slug": "de-vito",
       "plays": 25,
@@ -5184,13 +5219,15 @@
       "profile_complete": false
     },
     {
-      "name": "Thirteen Senses",
-      "slug": "thirteen-senses",
+      "name": "Sacred Skin, SRSQ",
+      "slug": "sacred-skin-srsq",
       "plays": 25,
-      "first_played": "12 oct 2026",
-      "last_played": "28 nov 2026 · 16:19",
-      "catalog_status": "live_only",
+      "first_played": "5 sep 2026",
+      "last_played": "30 nov 2026 · 01:58",
+      "catalog_status": "",
       "sources": [
+        "wp_db",
+        "yesstreaming",
         "yesstreaming_live"
       ],
       "tracks": 1,
@@ -5201,17 +5238,17 @@
       "image_source": "",
       "has_bio": false,
       "bio_source": "",
-      "gallery_checked": false,
+      "gallery_checked": true,
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
-      "related": 0,
+      "related": 9,
       "missing_core": [
         "image",
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "legacy",
+      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5316,43 +5353,6 @@
       "has_social": true,
       "has_genre": false,
       "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Sacred Skin, SRSQ",
-      "slug": "sacred-skin-srsq",
-      "plays": 24,
-      "first_played": "5 sep 2026",
-      "last_played": "26 nov 2026 · 02:09",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 9,
       "missing_core": [
         "image",
         "bio"
@@ -5656,6 +5656,44 @@
       "profile_complete": false
     },
     {
+      "name": "Eyedress/Cuco",
+      "slug": "eyedress-cuco",
+      "plays": 22,
+      "first_played": "4 mar 2025",
+      "last_played": "30 nov 2026 · 04:01",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Girl Apocrypha",
       "slug": "girl-apocrypha",
       "plays": 22,
@@ -5828,6 +5866,43 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "The Avalanches / MGMT / Johnny Marr",
+      "slug": "the-avalanches-mgmt-johnny-marr",
+      "plays": 22,
+      "first_played": "10 sep 2022",
+      "last_played": "30 nov 2026 · 06:02",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6086,44 +6161,6 @@
       "profile_complete": false
     },
     {
-      "name": "Eyedress/Cuco",
-      "slug": "eyedress-cuco",
-      "plays": 21,
-      "first_played": "4 mar 2025",
-      "last_played": "20 nov 2026 · 19:16",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Moonface with Siinai",
       "slug": "moonface-with-siinai",
       "plays": 21,
@@ -6183,43 +6220,6 @@
       "has_social": false,
       "has_genre": false,
       "related": 7,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Avalanches / MGMT / Johnny Marr",
-      "slug": "the-avalanches-mgmt-johnny-marr",
-      "plays": 21,
-      "first_played": "10 sep 2022",
-      "last_played": "24 nov 2026 · 05:23",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
       "missing_core": [
         "image",
         "bio"
@@ -6441,6 +6441,41 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Sluice",
+      "slug": "sluice",
+      "plays": 20,
+      "first_played": "20 sep 2026",
+      "last_played": "29 nov 2026 · 22:14",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6805,11 +6840,11 @@
       "profile_complete": false
     },
     {
-      "name": "Robber Robber",
-      "slug": "robber-robber",
+      "name": "Pollyfromthedirt",
+      "slug": "pollyfromthedirt",
       "plays": 19,
-      "first_played": "20 sep 2026",
-      "last_played": "19 nov 2026 · 23:47",
+      "first_played": "23 sep 2026",
+      "last_played": "29 nov 2026 · 23:29",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -6840,11 +6875,11 @@
       "profile_complete": false
     },
     {
-      "name": "Sluice",
-      "slug": "sluice",
+      "name": "Robber Robber",
+      "slug": "robber-robber",
       "plays": 19,
       "first_played": "20 sep 2026",
-      "last_played": "23 nov 2026 · 18:39",
+      "last_played": "19 nov 2026 · 23:47",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -7019,6 +7054,41 @@
       "profile_complete": false
     },
     {
+      "name": "Bye Parula",
+      "slug": "bye-parula",
+      "plays": 18,
+      "first_played": "19 sep 2026",
+      "last_played": "30 nov 2026 · 07:39",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Celista",
       "slug": "celista",
       "plays": 18,
@@ -7138,77 +7208,6 @@
       "tracks_with_artwork": 3,
       "tracks_missing_artwork": 0,
       "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Internet Cafe",
-      "slug": "internet-cafe",
-      "plays": 18,
-      "first_played": "19 sep 2026",
-      "last_played": "27 nov 2026 · 07:14",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "It Hated Silence",
-      "slug": "it-hated-silence",
-      "plays": 18,
-      "first_played": "9 oct 2013",
-      "last_played": "30 oct 2014 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -8099,6 +8098,44 @@
       "profile_complete": false
     },
     {
+      "name": "Massive Attack/Tracey Thorn",
+      "slug": "massive-attack-tracey-thorn",
+      "plays": 58,
+      "first_played": "26 jul 2022",
+      "last_played": "30 nov 2026 · 09:00",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "New Empire",
       "slug": "new-empire",
       "plays": 58,
@@ -8196,44 +8233,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Massive Attack/Tracey Thorn",
-      "slug": "massive-attack-tracey-thorn",
-      "plays": 57,
-      "first_played": "26 jul 2022",
-      "last_played": "29 nov 2026 · 12:51",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
