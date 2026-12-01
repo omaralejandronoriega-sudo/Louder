@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T16:07:51.280007+00:00",
+  "generated_at": "2026-12-01T07:14:46.125285+00:00",
   "source_updates": {
-    "artists": "2026-11-30T16:07:46.400516Z",
-    "galleries": "2026-11-30T14:42:46.055781+00:00",
-    "album_art": "2026-11-30T12:17:55.645312+00:00"
+    "artists": "2026-12-01T07:14:39.993120Z",
+    "galleries": "2026-12-01T05:09:57.885859+00:00",
+    "album_art": "2026-12-01T03:09:34.429166+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,31 +39,31 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-11-30T16:07:46.400516Z"
+      "merged_at": "2026-12-01T07:14:39.993120Z"
     }
   },
   "profile_enrichment": {
-    "real_profile_complete": 4410,
-    "real_profile_missing": 3515,
-    "real_profile_complete_pct": 55.65,
+    "real_profile_complete": 4411,
+    "real_profile_missing": 3514,
+    "real_profile_complete_pct": 55.66,
     "profile_status": {
       "complete": 4166,
-      "partial": 2874,
-      "not_found": 824,
+      "partial": 2875,
+      "not_found": 823,
       "legacy": 61
     },
-    "missing_validated_profile_image": 918,
+    "missing_validated_profile_image": 911,
     "missing_profile_bio": 3448,
     "missing_profile_data": 0,
     "profile_definition": "validated image + bio + identity/profile data",
-    "core_complete": 4390,
-    "core_complete_pct": 55.39,
+    "core_complete": 4391,
+    "core_complete_pct": 55.41,
     "core_definition": "effective image + effective bio + >=1 track + first_played + last_played",
-    "effective_image": 7007,
-    "effective_image_pct": 88.42,
+    "effective_image": 7014,
+    "effective_image_pct": 88.5,
     "image_direct_artist": 1645,
-    "image_gallery_fallback": 5362,
-    "missing_image": 918,
+    "image_gallery_fallback": 5369,
+    "missing_image": 911,
     "effective_bio": 4477,
     "effective_bio_pct": 56.49,
     "bio_direct_artist": 1026,
@@ -72,8 +72,8 @@
     "missing_bio": 3448,
     "gallery_checked": 7864,
     "gallery_checked_pct": 99.23,
-    "gallery_with_images": 7007,
-    "with_social": 4745,
+    "gallery_with_images": 7014,
+    "with_social": 4752,
     "with_genre": 3916,
     "with_related": 1599
   },
@@ -225,9 +225,9 @@
     {
       "name": "Post War Years",
       "slug": "post-war-years",
-      "plays": 146,
+      "plays": 147,
       "first_played": "21 nov 2012",
-      "last_played": "29 nov 2026 · 15:37",
+      "last_played": "30 nov 2026 · 20:51",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -470,9 +470,9 @@
     {
       "name": "Pale Honey",
       "slug": "pale-honey",
-      "plays": 73,
+      "plays": 74,
       "first_played": "29 mar 2016",
-      "last_played": "27 nov 2026 · 19:59",
+      "last_played": "30 nov 2026 · 12:31",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -643,6 +643,41 @@
       "profile_complete": false
     },
     {
+      "name": "Waylayers",
+      "slug": "waylayers",
+      "plays": 69,
+      "first_played": "14 jul 2012",
+      "last_played": "30 nov 2026 · 13:15",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 2,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The London Suede",
       "slug": "the-london-suede",
       "plays": 68,
@@ -668,41 +703,6 @@
       "has_social": false,
       "has_genre": false,
       "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Waylayers",
-      "slug": "waylayers",
-      "plays": 68,
-      "first_played": "14 jul 2012",
-      "last_played": "28 nov 2026 · 09:20",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": false,
-      "related": 0,
       "missing_core": [
         "bio"
       ],
@@ -1007,7 +1007,7 @@
       "bio_source": "artist",
       "gallery_checked": true,
       "gallery_images": 0,
-      "has_social": false,
+      "has_social": true,
       "has_genre": true,
       "related": 10,
       "missing_core": [
@@ -2453,9 +2453,9 @@
     {
       "name": "Edward Sharpe & The Magnetic Zeros",
       "slug": "edward-sharpe-the-magnetic-zeros",
-      "plays": 40,
+      "plays": 41,
       "first_played": "28 dic 2012",
-      "last_played": "27 nov 2026 · 05:06",
+      "last_played": "30 nov 2026 · 16:25",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -3490,6 +3490,42 @@
       "profile_complete": false
     },
     {
+      "name": "Gurriers",
+      "slug": "gurriers",
+      "plays": 35,
+      "first_played": "20 oct 2025",
+      "last_played": "30 nov 2026 · 19:57",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 5,
+      "tracks_with_artwork": 3,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 5,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Little Moe and The Atomic Two-Tones",
       "slug": "little-moe-and-the-atomic-two-tones",
       "plays": 35,
@@ -3594,42 +3630,6 @@
         "bio"
       ],
       "profile_complete": false
-    },
-    {
-      "name": "Gurriers",
-      "slug": "gurriers",
-      "plays": 34,
-      "first_played": "20 oct 2025",
-      "last_played": "26 nov 2026 · 18:37",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 5,
-      "tracks_with_artwork": 3,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 5,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
     }
   ],
   "priority_missing_image": [
@@ -3691,7 +3691,7 @@
       "bio_source": "artist",
       "gallery_checked": true,
       "gallery_images": 0,
-      "has_social": false,
+      "has_social": true,
       "has_genre": true,
       "related": 10,
       "missing_core": [
@@ -4644,46 +4644,11 @@
       "profile_complete": false
     },
     {
-      "name": "Melero",
-      "slug": "melero",
-      "plays": 31,
-      "first_played": "16 jul 2012",
-      "last_played": "11 ago 2013 · 18:20",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "The Holloways",
       "slug": "the-holloways",
-      "plays": 31,
+      "plays": 32,
       "first_played": "22 sep 2026",
-      "last_played": "25 nov 2026 · 21:54",
+      "last_played": "30 nov 2026 · 21:19",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -4716,9 +4681,9 @@
     {
       "name": "CSS",
       "slug": "css",
-      "plays": 30,
+      "plays": 31,
       "first_played": "19 sep 2026",
-      "last_played": "27 nov 2026 · 22:37",
+      "last_played": "30 nov 2026 · 16:18",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -4742,6 +4707,41 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Melero",
+      "slug": "melero",
+      "plays": 31,
+      "first_played": "16 jul 2012",
+      "last_played": "11 ago 2013 · 18:20",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -4820,6 +4820,44 @@
       "profile_complete": false
     },
     {
+      "name": "illuminati hotties/Cavetown",
+      "slug": "illuminati-hotties-cavetown",
+      "plays": 27,
+      "first_played": "4 mar 2025",
+      "last_played": "30 nov 2026 · 19:51",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The Hot Rats",
       "slug": "the-hot-rats",
       "plays": 27,
@@ -4870,44 +4908,6 @@
       "tracks_with_artwork": 0,
       "tracks_missing_artwork": 1,
       "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "illuminati hotties/Cavetown",
-      "slug": "illuminati-hotties-cavetown",
-      "plays": 26,
-      "first_played": "4 mar 2025",
-      "last_played": "28 nov 2026 · 04:05",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -6161,6 +6161,41 @@
       "profile_complete": false
     },
     {
+      "name": "Flight Facilities/ Giselle",
+      "slug": "flight-facilities-giselle",
+      "plays": 21,
+      "first_played": "15 oct 2026",
+      "last_played": "30 nov 2026 · 12:49",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Moonface with Siinai",
       "slug": "moonface-with-siinai",
       "plays": 21,
@@ -6226,6 +6261,41 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "The Itch",
+      "slug": "the-itch",
+      "plays": 21,
+      "first_played": "26 sep 2026",
+      "last_played": "30 nov 2026 · 17:08",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6341,41 +6411,6 @@
       "profile_complete": false
     },
     {
-      "name": "Flight Facilities/ Giselle",
-      "slug": "flight-facilities-giselle",
-      "plays": 20,
-      "first_played": "15 oct 2026",
-      "last_played": "28 nov 2026 · 07:35",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "fthrsn",
       "slug": "fthrsn",
       "plays": 20,
@@ -6399,6 +6434,43 @@
       "has_social": true,
       "has_genre": false,
       "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "JJerome87, alt-J",
+      "slug": "jjerome87-alt-j",
+      "plays": 20,
+      "first_played": "6 sep 2026",
+      "last_played": "30 nov 2026 · 15:28",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 10,
       "missing_core": [
         "image",
         "bio"
@@ -6448,11 +6520,11 @@
       "profile_complete": false
     },
     {
-      "name": "Sluice",
-      "slug": "sluice",
+      "name": "MORN",
+      "slug": "morn",
       "plays": 20,
-      "first_played": "20 sep 2026",
-      "last_played": "29 nov 2026 · 22:14",
+      "first_played": "19 sep 2026",
+      "last_played": "30 nov 2026 · 15:06",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -6483,19 +6555,19 @@
       "profile_complete": false
     },
     {
-      "name": "The Itch",
-      "slug": "the-itch",
+      "name": "Sluice",
+      "slug": "sluice",
       "plays": 20,
-      "first_played": "26 sep 2026",
-      "last_played": "28 nov 2026 · 16:11",
+      "first_played": "20 sep 2026",
+      "last_played": "29 nov 2026 · 22:14",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
       ],
-      "tracks": 2,
+      "tracks": 1,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -6698,56 +6770,19 @@
       "profile_complete": false
     },
     {
-      "name": "JJerome87, alt-J",
-      "slug": "jjerome87-alt-j",
+      "name": "Internet Cafe",
+      "slug": "internet-cafe",
       "plays": 19,
-      "first_played": "6 sep 2026",
-      "last_played": "24 nov 2026 · 17:08",
-      "catalog_status": "",
+      "first_played": "19 sep 2026",
+      "last_played": "30 nov 2026 · 16:35",
+      "catalog_status": "live_only",
       "sources": [
-        "wp_db",
-        "yesstreaming",
         "yesstreaming_live"
       ],
       "tracks": 2,
       "tracks_with_artwork": 0,
       "tracks_missing_artwork": 2,
       "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 10,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Modern Woman",
-      "slug": "modern-woman",
-      "plays": 19,
-      "first_played": "26 sep 2026",
-      "last_played": "28 nov 2026 · 09:53",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -6770,11 +6805,11 @@
       "profile_complete": false
     },
     {
-      "name": "MORN",
-      "slug": "morn",
+      "name": "Modern Woman",
+      "slug": "modern-woman",
       "plays": 19,
-      "first_played": "19 sep 2026",
-      "last_played": "26 nov 2026 · 01:07",
+      "first_played": "26 sep 2026",
+      "last_played": "28 nov 2026 · 09:53",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -7054,6 +7089,41 @@
       "profile_complete": false
     },
     {
+      "name": "Bleech 9:3",
+      "slug": "bleech-9-3",
+      "plays": 18,
+      "first_played": "22 sep 2026",
+      "last_played": "30 nov 2026 · 22:16",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Bye Parula",
       "slug": "bye-parula",
       "plays": 18,
@@ -7157,77 +7227,6 @@
         "bio"
       ],
       "profile_complete": false
-    },
-    {
-      "name": "Doggone",
-      "slug": "doggone",
-      "plays": 18,
-      "first_played": "21 sep 2026",
-      "last_played": "27 nov 2026 · 15:13",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Evil arrows",
-      "slug": "evil-arrows",
-      "plays": 18,
-      "first_played": "16 oct 2014",
-      "last_played": "7 mar 2015 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 3,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
     }
   ],
   "priority_missing_bio": [
@@ -7302,9 +7301,9 @@
     {
       "name": "Post War Years",
       "slug": "post-war-years",
-      "plays": 146,
+      "plays": 147,
       "first_played": "21 nov 2012",
-      "last_played": "29 nov 2026 · 15:37",
+      "last_played": "30 nov 2026 · 20:51",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -7547,9 +7546,9 @@
     {
       "name": "Pale Honey",
       "slug": "pale-honey",
-      "plays": 73,
+      "plays": 74,
       "first_played": "29 mar 2016",
-      "last_played": "27 nov 2026 · 19:59",
+      "last_played": "30 nov 2026 · 12:31",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -7720,6 +7719,41 @@
       "profile_complete": false
     },
     {
+      "name": "Waylayers",
+      "slug": "waylayers",
+      "plays": 69,
+      "first_played": "14 jul 2012",
+      "last_played": "30 nov 2026 · 13:15",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 2,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The London Suede",
       "slug": "the-london-suede",
       "plays": 68,
@@ -7745,41 +7779,6 @@
       "has_social": false,
       "has_genre": false,
       "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Waylayers",
-      "slug": "waylayers",
-      "plays": 68,
-      "first_played": "14 jul 2012",
-      "last_played": "28 nov 2026 · 09:20",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": false,
-      "related": 0,
       "missing_core": [
         "bio"
       ],
@@ -9426,9 +9425,9 @@
     {
       "name": "Edward Sharpe & The Magnetic Zeros",
       "slug": "edward-sharpe-the-magnetic-zeros",
-      "plays": 40,
+      "plays": 41,
       "first_played": "28 dic 2012",
-      "last_played": "27 nov 2026 · 05:06",
+      "last_played": "30 nov 2026 · 16:25",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -10463,6 +10462,42 @@
       "profile_complete": false
     },
     {
+      "name": "Gurriers",
+      "slug": "gurriers",
+      "plays": 35,
+      "first_played": "20 oct 2025",
+      "last_played": "30 nov 2026 · 19:57",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 5,
+      "tracks_with_artwork": 3,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 5,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Little Moe and The Atomic Two-Tones",
       "slug": "little-moe-and-the-atomic-two-tones",
       "plays": 35,
@@ -10564,42 +10599,6 @@
       "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Gurriers",
-      "slug": "gurriers",
-      "plays": 34,
-      "first_played": "20 oct 2025",
-      "last_played": "26 nov 2026 · 18:37",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 5,
-      "tracks_with_artwork": 3,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 5,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
         "bio"
       ],
       "profile_complete": false
