@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-02T02:24:42.093458+00:00",
-  "scan_cursor": 2812,
+  "updated_at": "2026-12-03T07:15:53.040345+00:00",
+  "scan_cursor": 2872,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -10,6 +10,28 @@
     "reject_pre_2026_originals": true
   },
   "tracks": [
+    {
+      "id": "mb:2f21a66d-d1f2-463c-8975-c21912c0708a",
+      "artist": "Andrew Bayer feat. Ane Brun",
+      "title": "Hold On to You (Ryan Davis revisit)",
+      "original_release_date": "2026-12-03",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2f21a66d-d1f2-463c-8975-c21912c0708a"
+      },
+      "discovered_at": "2026-10-24T10:59:41.029726+00:00"
+    },
     {
       "id": "mb:1faa5e26-d8c1-4c29-a613-a6caac457668",
       "artist": "The Rolling Stones",
@@ -3113,6 +3135,50 @@
       "discovered_at": "2026-10-22T04:43:48.704925+00:00"
     },
     {
+      "id": "mb:0f68e605-2c8a-46c7-86db-69e2d5cc1734",
+      "artist": "SOAK",
+      "title": "transmitter park",
+      "original_release_date": "2026-11-17",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0f68e605-2c8a-46c7-86db-69e2d5cc1734"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464435+00:00"
+    },
+    {
+      "id": "mb:348de44e-a6e0-450c-88aa-81cedcdf33a1",
+      "artist": "SOAK",
+      "title": "decembers",
+      "original_release_date": "2026-11-17",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/348de44e-a6e0-450c-88aa-81cedcdf33a1"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464444+00:00"
+    },
+    {
       "id": "mb:dbd45a69-443b-4650-b259-d11bf69059ea",
       "artist": "Julien Baker",
       "title": "⁠Hound",
@@ -3177,6 +3243,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/7667c39a-d0f9-4c4f-b138-0733ceb264ee"
       },
       "discovered_at": "2026-11-18T20:30:21.533362+00:00"
+    },
+    {
+      "id": "mb:880405d6-f973-4ab8-970e-a75c54c3f4c7",
+      "artist": "The Backseat Lovers",
+      "title": "Snowbank Blues",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/880405d6-f973-4ab8-970e-a75c54c3f4c7"
+      },
+      "discovered_at": "2026-12-03T07:14:47.159529+00:00"
     },
     {
       "id": "mb:bd09e138-dc0c-4a9d-9b0d-ffd2be13c43e",
@@ -3707,6 +3795,182 @@
       "discovered_at": "2026-11-22T06:44:48.776238+00:00"
     },
     {
+      "id": "mb:7948d645-b7e5-4f7e-856c-bcc245938ba0",
+      "artist": "Steve Lacy",
+      "title": "The New Duck",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7948d645-b7e5-4f7e-856c-bcc245938ba0"
+      },
+      "discovered_at": "2026-12-03T07:15:15.179584+00:00"
+    },
+    {
+      "id": "mb:53a5ca2e-0399-4755-b4e0-69326de4e914",
+      "artist": "Steve Lacy",
+      "title": "The Crust",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/53a5ca2e-0399-4755-b4e0-69326de4e914"
+      },
+      "discovered_at": "2026-12-03T07:15:15.179535+00:00"
+    },
+    {
+      "id": "mb:377d478c-8e53-4f84-874d-caac3d4aad40",
+      "artist": "Steve Lacy",
+      "title": "Tao Suite (Part 2)",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/377d478c-8e53-4f84-874d-caac3d4aad40"
+      },
+      "discovered_at": "2026-12-03T07:15:15.179551+00:00"
+    },
+    {
+      "id": "mb:a1403b62-d5ea-4bf8-83dc-7007d2eaf833",
+      "artist": "Steve Lacy",
+      "title": "Tao Suite (Part 1)",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a1403b62-d5ea-4bf8-83dc-7007d2eaf833"
+      },
+      "discovered_at": "2026-12-03T07:15:15.179524+00:00"
+    },
+    {
+      "id": "mb:d6839a94-d8a3-496b-afdd-dbd4ea82bf66",
+      "artist": "Steve Lacy",
+      "title": "Oh Yeah?",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d6839a94-d8a3-496b-afdd-dbd4ea82bf66"
+      },
+      "discovered_at": "2026-12-03T07:15:15.179509+00:00"
+    },
+    {
+      "id": "mb:0bdea6a6-0836-4870-b940-65e02db2f4bd",
+      "artist": "Steve Lacy",
+      "title": "Deadline",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0bdea6a6-0836-4870-b940-65e02db2f4bd"
+      },
+      "discovered_at": "2026-12-03T07:15:15.179400+00:00"
+    },
+    {
+      "id": "mb:cda68d3e-45f3-4e60-a494-9b03435c40ee",
+      "artist": "Steve Lacy",
+      "title": "Coastline",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/cda68d3e-45f3-4e60-a494-9b03435c40ee"
+      },
+      "discovered_at": "2026-12-03T07:15:15.179573+00:00"
+    },
+    {
+      "id": "mb:f3efe890-d481-4da0-bbee-111c5bef5216",
+      "artist": "Sparks",
+      "title": "When Do I Get to Sing 'My Way'",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f3efe890-d481-4da0-bbee-111c5bef5216"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700232+00:00"
+    },
+    {
       "id": "mb:8d3ba424-f3f3-48b8-95a7-86eadfe83f9d",
       "artist": "Randy Travis",
       "title": "They Called It a Church",
@@ -3925,6 +4189,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/7383a4a5-a47a-46e6-af48-a2d444011714"
       },
       "discovered_at": "2026-10-18T04:31:28.292678+00:00"
+    },
+    {
+      "id": "mb:22334777-b77d-4a33-989e-258f0d362da1",
+      "artist": "Queen feat. David Bowie / Patrick Topping / Charlie Boon feat. Rileasa Slaves",
+      "title": "Under Pressure / Forget / We Back",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/22334777-b77d-4a33-989e-258f0d362da1"
+      },
+      "discovered_at": "2026-12-03T07:15:33.233444+00:00"
     },
     {
       "id": "mb:351b8ee0-2df9-43b6-a256-e6bd5172e3cc",
@@ -8765,6 +9051,50 @@
         "musicbrainz": "https://musicbrainz.org/recording/61b4bf40-0f91-4c7a-a5d2-366bbce9d1e4"
       },
       "discovered_at": "2026-11-11T14:26:56.984917+00:00"
+    },
+    {
+      "id": "mb:f2a80ade-68d9-4fb2-9890-31c1dd78ca7d",
+      "artist": "Sparks",
+      "title": "This Town Ain't Big Enough for Both of Us",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f2a80ade-68d9-4fb2-9890-31c1dd78ca7d"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700291+00:00"
+    },
+    {
+      "id": "mb:5a53b046-ee35-4642-afb4-df50d4c744c3",
+      "artist": "Sparks",
+      "title": "Looks, Looks, Looks",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5a53b046-ee35-4642-afb4-df50d4c744c3"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700217+00:00"
     },
     {
       "id": "mb:b4588ccc-863d-4cc5-9955-0d9969467231",
@@ -16819,50 +17149,6 @@
       "discovered_at": "2026-10-12T05:56:06.837622+00:00"
     },
     {
-      "id": "mb:05e3f63a-e885-4f9c-9a29-e78b90b97814",
-      "artist": "Radio Free Alice",
-      "title": "Lunch Money",
-      "original_release_date": "2026-10-30",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "released",
-      "download_status": "pending",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/05e3f63a-e885-4f9c-9a29-e78b90b97814"
-      },
-      "discovered_at": "2026-10-12T05:56:06.837492+00:00"
-    },
-    {
-      "id": "mb:2da6dd9c-4f71-479e-a305-8e45776e351e",
-      "artist": "Radio Free Alice",
-      "title": "Kick in the Shins",
-      "original_release_date": "2026-10-30",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "released",
-      "download_status": "pending",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/2da6dd9c-4f71-479e-a305-8e45776e351e"
-      },
-      "discovered_at": "2026-10-12T05:56:06.837587+00:00"
-    },
-    {
       "id": "mb:b1af5d5a-8bb4-4c4a-a187-83689e2ed4fd",
       "artist": "Radio Free Alice",
       "title": "Four Leaf Clover",
@@ -16883,28 +17169,6 @@
         "musicbrainz": "https://musicbrainz.org/recording/b1af5d5a-8bb4-4c4a-a187-83689e2ed4fd"
       },
       "discovered_at": "2026-10-12T05:56:06.837576+00:00"
-    },
-    {
-      "id": "mb:d20478b4-ad19-4416-b9fc-f69767202b4b",
-      "artist": "Radio Free Alice",
-      "title": "Crying With You",
-      "original_release_date": "2026-10-30",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "released",
-      "download_status": "pending",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/d20478b4-ad19-4416-b9fc-f69767202b4b"
-      },
-      "discovered_at": "2026-10-12T05:56:06.837612+00:00"
     },
     {
       "id": "mb:18c9cb08-a788-469f-81f8-7c7fdef818d7",
@@ -21767,6 +22031,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/b1f8c99a-1bee-491e-80c7-451c1c7610a7"
       },
       "discovered_at": "2026-11-25T08:30:38.734835+00:00"
+    },
+    {
+      "id": "mb:84a1bac3-2c25-4391-bb47-8275e79df1a4",
+      "artist": "Saba feat. Noname",
+      "title": "Church",
+      "original_release_date": "2026-10-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/84a1bac3-2c25-4391-bb47-8275e79df1a4"
+      },
+      "discovered_at": "2026-12-03T07:14:40.709609+00:00"
     },
     {
       "id": "mb:4f046630-691c-469d-ab4e-64db6b0db445",
@@ -29357,6 +29643,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/7186bb60-3e3c-4117-b9e8-4e10b7a0bc75"
       },
       "discovered_at": "2026-11-09T22:21:02.189285+00:00"
+    },
+    {
+      "id": "mb:e41d6a2e-d3e6-4a04-b822-adefaaa24ef0",
+      "artist": "No Joy & Morgan Greenwood",
+      "title": "Bamboo",
+      "original_release_date": "2026-10-22",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e41d6a2e-d3e6-4a04-b822-adefaaa24ef0"
+      },
+      "discovered_at": "2026-12-03T07:15:05.226136+00:00"
     },
     {
       "id": "mb:c95c3a8f-5201-48a1-aeb9-17af6241704e",
@@ -40368,6 +40676,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/d0564011-d7c5-4972-b2df-8b3cc69273ef"
       },
       "discovered_at": "2026-10-18T04:31:47.183111+00:00"
+    },
+    {
+      "id": "mb:04cc22cc-e606-4440-b546-e5204686f7ce",
+      "artist": "Sophie Cates",
+      "title": "Eat It Up",
+      "original_release_date": "2026-10-09",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/04cc22cc-e606-4440-b546-e5204686f7ce"
+      },
+      "discovered_at": "2026-12-03T07:15:13.324625+00:00"
     },
     {
       "id": "mb:2417b445-48b9-498f-bf94-de959e93b5f5",
@@ -121229,6 +121559,28 @@
       "discovered_at": "2026-10-31T12:27:02.797020+00:00"
     },
     {
+      "id": "mb:d20478b4-ad19-4416-b9fc-f69767202b4b",
+      "artist": "Radio Free Alice",
+      "title": "Crying With You",
+      "original_release_date": "2026-08-26",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d20478b4-ad19-4416-b9fc-f69767202b4b"
+      },
+      "discovered_at": "2026-10-12T05:56:06.837612+00:00"
+    },
+    {
       "id": "mb:2bf1f223-b27f-4008-9375-3103b57ca533",
       "artist": "Radio Free Alice",
       "title": "Crying With You",
@@ -136389,6 +136741,358 @@
       "discovered_at": "2026-11-10T19:43:05.263267+00:00"
     },
     {
+      "id": "mb:91d748ec-716a-4b21-8620-8a236524c2ad",
+      "artist": "Sparks",
+      "title": "Whippings and Apologies",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/91d748ec-716a-4b21-8620-8a236524c2ad"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700192+00:00"
+    },
+    {
+      "id": "mb:940d8df9-a20a-4174-b278-9121cce141a3",
+      "artist": "Sparks",
+      "title": "When Do I Get to Sing “My Way”",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/940d8df9-a20a-4174-b278-9121cce141a3"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700179+00:00"
+    },
+    {
+      "id": "mb:8e8aa806-0505-40f8-94f2-4603ed23557a",
+      "artist": "Sparks",
+      "title": "This Town Ain’t Big Enough for Both of Us",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8e8aa806-0505-40f8-94f2-4603ed23557a"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700113+00:00"
+    },
+    {
+      "id": "mb:e6f68934-cfa4-41c8-80d0-2c8fcec31577",
+      "artist": "Sparks",
+      "title": "The Number One Song in Heaven",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e6f68934-cfa4-41c8-80d0-2c8fcec31577"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700205+00:00"
+    },
+    {
+      "id": "mb:63cdbeb0-df6c-4fc2-a474-910270345e54",
+      "artist": "Sparks",
+      "title": "The Girl Is Crying in Her Latte",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/63cdbeb0-df6c-4fc2-a474-910270345e54"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700046+00:00"
+    },
+    {
+      "id": "mb:e83e399f-fc5c-47e2-a71b-30b2c4e30157",
+      "artist": "Sparks",
+      "title": "So May We Start",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e83e399f-fc5c-47e2-a71b-30b2c4e30157"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700162+00:00"
+    },
+    {
+      "id": "mb:cd8d4b31-f8a5-470f-82e1-d6864ecb2904",
+      "artist": "Sparks",
+      "title": "Running Up a Tab at the Hotel for the Fab",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/cd8d4b31-f8a5-470f-82e1-d6864ecb2904"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700063+00:00"
+    },
+    {
+      "id": "mb:4b8c8999-b8b7-457c-9fc6-e99230713534",
+      "artist": "Sparks",
+      "title": "Reinforcements",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4b8c8999-b8b7-457c-9fc6-e99230713534"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700084+00:00"
+    },
+    {
+      "id": "mb:c6493e8e-554b-48bf-8397-2c4298c684d1",
+      "artist": "Sparks",
+      "title": "Please Don’t Fuck Up My World",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c6493e8e-554b-48bf-8397-2c4298c684d1"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700031+00:00"
+    },
+    {
+      "id": "mb:19fb947d-a5ca-4583-b6f3-1b02f7d07b78",
+      "artist": "Sparks",
+      "title": "Music That You Can Dance To",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/19fb947d-a5ca-4583-b6f3-1b02f7d07b78"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700011+00:00"
+    },
+    {
+      "id": "mb:6847998c-9b7e-47d2-8b39-709413051e23",
+      "artist": "Sparks",
+      "title": "Lord Have Mercy",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6847998c-9b7e-47d2-8b39-709413051e23"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700136+00:00"
+    },
+    {
+      "id": "mb:1027768b-c5a9-4b87-8d25-5d5e504f9ca1",
+      "artist": "Sparks",
+      "title": "Goofing Off",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1027768b-c5a9-4b87-8d25-5d5e504f9ca1"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700095+00:00"
+    },
+    {
+      "id": "mb:f1a6dfb7-3a9d-4a09-9642-928f11f93392",
+      "artist": "Sparks",
+      "title": "Beat the Clock",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f1a6dfb7-3a9d-4a09-9642-928f11f93392"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700124+00:00"
+    },
+    {
+      "id": "mb:575041fb-390f-4ba1-ac5c-50c01cb3520d",
+      "artist": "Sparks",
+      "title": "All You Ever Think About Is Sex",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/575041fb-390f-4ba1-ac5c-50c01cb3520d"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700259+00:00"
+    },
+    {
+      "id": "mb:d18c982b-fae9-4ebb-93fc-568e3d3b1c79",
+      "artist": "Sparks",
+      "title": "All That",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d18c982b-fae9-4ebb-93fc-568e3d3b1c79"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700269+00:00"
+    },
+    {
+      "id": "mb:7a9e53c4-4877-4589-9fc0-48bfb4978e9f",
+      "artist": "Sparks",
+      "title": "Academy Award Performance",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7a9e53c4-4877-4589-9fc0-48bfb4978e9f"
+      },
+      "discovered_at": "2026-12-03T07:14:45.699945+00:00"
+    },
+    {
       "id": "mb:9ddf15a4-8c5c-4aad-8882-37f28a350ada",
       "artist": "Sorry Ghost",
       "title": "starring me (as myself)",
@@ -148092,6 +148796,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/13e393da-b67d-496d-a540-f920e9293415"
       },
       "discovered_at": "2026-10-27T12:11:20.871188+00:00"
+    },
+    {
+      "id": "mb:bebb85fb-dbf0-45a5-b50e-5f6686a2f772",
+      "artist": "Sophie Cates",
+      "title": "Best You Ever Had",
+      "original_release_date": "2026-08-07",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/bebb85fb-dbf0-45a5-b50e-5f6686a2f772"
+      },
+      "discovered_at": "2026-12-03T07:15:13.324661+00:00"
     },
     {
       "id": "mb:3b5b07fc-25b4-415a-bf75-d47436a12e1b",
@@ -175529,6 +176255,50 @@
       "discovered_at": "2026-10-12T05:56:26.077155+00:00"
     },
     {
+      "id": "mb:dc5dc1c4-d053-44a7-b167-ef3342170e1a",
+      "artist": "Bully Boys",
+      "title": "Storm On The Terraces",
+      "original_release_date": "2026-07-22",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/dc5dc1c4-d053-44a7-b167-ef3342170e1a"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324675+00:00"
+    },
+    {
+      "id": "mb:f4b314af-5249-4b79-a6b8-37af85f3fa16",
+      "artist": "Bully Boys",
+      "title": "Pitch Invasion",
+      "original_release_date": "2026-07-22",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f4b314af-5249-4b79-a6b8-37af85f3fa16"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324701+00:00"
+    },
+    {
       "id": "mb:50763853-619f-4f46-bba4-dc376b22925e",
       "artist": "Bully Boys",
       "title": "Outlaw",
@@ -175549,6 +176319,94 @@
         "musicbrainz": "https://musicbrainz.org/recording/50763853-619f-4f46-bba4-dc376b22925e"
       },
       "discovered_at": "2026-10-12T05:56:26.077135+00:00"
+    },
+    {
+      "id": "mb:77bbc6c6-1764-44d3-84b3-b7fc1265c62b",
+      "artist": "Bully Boys",
+      "title": "Hard Times, Hard Measures",
+      "original_release_date": "2026-07-22",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/77bbc6c6-1764-44d3-84b3-b7fc1265c62b"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324713+00:00"
+    },
+    {
+      "id": "mb:c6628a14-dfc5-4416-90ff-bbd5429c3bed",
+      "artist": "Bully Boys",
+      "title": "Forbidden",
+      "original_release_date": "2026-07-22",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c6628a14-dfc5-4416-90ff-bbd5429c3bed"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324662+00:00"
+    },
+    {
+      "id": "mb:ff569635-8d7a-43e1-be2b-4ba8d3702ac8",
+      "artist": "Bully Boys",
+      "title": "Fight",
+      "original_release_date": "2026-07-22",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ff569635-8d7a-43e1-be2b-4ba8d3702ac8"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324612+00:00"
+    },
+    {
+      "id": "mb:78042c33-bad1-4144-95fa-e1b65d241625",
+      "artist": "Bully Boys",
+      "title": "Dead Man Walking",
+      "original_release_date": "2026-07-22",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/78042c33-bad1-4144-95fa-e1b65d241625"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324623+00:00"
     },
     {
       "id": "mb:ab667880-d5a5-4f48-8a20-d8d43f885c52",
@@ -176144,6 +177002,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/a412d2f7-ac94-4cf1-a8dd-63d57d1c93d4"
       },
       "discovered_at": "2026-11-26T21:30:11.469930+00:00"
+    },
+    {
+      "id": "mb:2da6dd9c-4f71-479e-a305-8e45776e351e",
+      "artist": "Radio Free Alice",
+      "title": "Kick in the Shins",
+      "original_release_date": "2026-07-21",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2da6dd9c-4f71-479e-a305-8e45776e351e"
+      },
+      "discovered_at": "2026-10-12T05:56:06.837587+00:00"
     },
     {
       "id": "mb:de4e2f71-c0df-4eb6-a934-6a6d12111ad4",
@@ -199444,6 +200324,50 @@
       "discovered_at": "2026-10-12T05:56:26.077147+00:00"
     },
     {
+      "id": "mb:0e976737-2c11-427d-aa05-7e835e9dbaa9",
+      "artist": "Bully Boys",
+      "title": "Spine",
+      "original_release_date": "2026-07-09",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0e976737-2c11-427d-aa05-7e835e9dbaa9"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324633+00:00"
+    },
+    {
+      "id": "mb:70dfe9a9-9e3f-42a4-96d2-92d405728560",
+      "artist": "Bully Boys",
+      "title": "Razors in the Night",
+      "original_release_date": "2026-07-09",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/70dfe9a9-9e3f-42a4-96d2-92d405728560"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324650+00:00"
+    },
+    {
       "id": "mb:862948a6-a001-44ba-9504-9be3e36d7901",
       "artist": "Bully Boys",
       "title": "Our Way",
@@ -199486,6 +200410,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/54a3e0f7-ff1c-4397-9dbc-496573304540"
       },
       "discovered_at": "2026-10-12T05:56:26.077001+00:00"
+    },
+    {
+      "id": "mb:581f38a9-bf75-4e8a-bdcc-5a54baacba45",
+      "artist": "Bully Boys",
+      "title": "Millionaire",
+      "original_release_date": "2026-07-09",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/581f38a9-bf75-4e8a-bdcc-5a54baacba45"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324723+00:00"
     },
     {
       "id": "mb:4c6ac6d9-dd19-4523-8c7f-37c88321969a",
@@ -200344,6 +201290,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/934bc890-d560-4d40-b8b1-06634d795416"
       },
       "discovered_at": "2026-10-12T05:56:26.077127+00:00"
+    },
+    {
+      "id": "mb:fe73867d-f1ab-40dc-8bf8-3806486bd270",
+      "artist": "Bully Boys",
+      "title": "Breaking Away",
+      "original_release_date": "2026-07-08",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/fe73867d-f1ab-40dc-8bf8-3806486bd270"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324689+00:00"
     },
     {
       "id": "mb:32bb3cc5-f968-4732-9b65-cb2d09e4f796",
@@ -208573,6 +209541,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/6b0f7086-916a-47cf-b46c-45f8bf862d4c"
       },
       "discovered_at": "2026-11-01T13:23:20.205923+00:00"
+    },
+    {
+      "id": "mb:46c4669e-c9fc-4dd8-b1e2-b7317e893022",
+      "artist": "Todiefor, Vald, Vladimir Cauchemar, Creeds, Vortek's, RDØ, LESSSS, William Luck, NØNAME & Schlass",
+      "title": "DIE HARD - ALL STARS",
+      "original_release_date": "2026-06-30",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/46c4669e-c9fc-4dd8-b1e2-b7317e893022"
+      },
+      "discovered_at": "2026-12-03T07:14:40.709765+00:00"
     },
     {
       "id": "mb:ebbb937f-1be5-40ab-a782-cdb15cd12d18",
@@ -233332,6 +234322,28 @@
       "discovered_at": "2026-10-12T05:56:26.077057+00:00"
     },
     {
+      "id": "mb:192c4069-92be-43e1-b139-7ced7456e0e3",
+      "artist": "Bully Meow",
+      "title": "Fallen Lonely",
+      "original_release_date": "2026-06-19",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/192c4069-92be-43e1-b139-7ced7456e0e3"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324524+00:00"
+    },
+    {
       "id": "mb:f2126e44-a37d-4e5b-b6b6-b9dfe279d586",
       "artist": "Bully Meow",
       "title": "Diggin For Bones",
@@ -239094,6 +240106,138 @@
         "musicbrainz": "https://musicbrainz.org/recording/17919bb4-329e-4725-a599-53e789a720f6"
       },
       "discovered_at": "2026-09-30T12:33:52.515734+00:00"
+    },
+    {
+      "id": "mb:1d803840-a42f-47e7-abcd-3cd0086995ed",
+      "artist": "TODIEFOR, William Luck, NØNAME & Sheng",
+      "title": "RIENRIENRIEN",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1d803840-a42f-47e7-abcd-3cd0086995ed"
+      },
+      "discovered_at": "2026-12-03T07:14:40.709711+00:00"
+    },
+    {
+      "id": "mb:52bd4053-46b6-4560-98b5-a3b577aebee2",
+      "artist": "TODIEFOR, Vald, Vladimir Cauchemar, Creeds, Vortek's, RDØ, LESSSS, William Luck, NØNAME & SCHLASS",
+      "title": "DIE HARD",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/52bd4053-46b6-4560-98b5-a3b577aebee2"
+      },
+      "discovered_at": "2026-12-03T07:14:40.709792+00:00"
+    },
+    {
+      "id": "mb:c64c59c1-5573-4e1a-9b4b-5915b0ec7493",
+      "artist": "TODIEFOR, Malaa & NØNAME",
+      "title": "ZONE",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c64c59c1-5573-4e1a-9b4b-5915b0ec7493"
+      },
+      "discovered_at": "2026-12-03T07:14:40.709693+00:00"
+    },
+    {
+      "id": "mb:b6790a6a-7cc6-4c34-9a2e-f899a2c60d8b",
+      "artist": "TODIEFOR, Kerchak, Von Bikräv & NØNAME",
+      "title": "BIG K.E.R.",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b6790a6a-7cc6-4c34-9a2e-f899a2c60d8b"
+      },
+      "discovered_at": "2026-12-03T07:14:40.709732+00:00"
+    },
+    {
+      "id": "mb:449c49c6-43a9-44d8-96c3-48ccd80c317c",
+      "artist": "TODIEFOR, Creeds & NØNAME",
+      "title": "CALIWEED",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/449c49c6-43a9-44d8-96c3-48ccd80c317c"
+      },
+      "discovered_at": "2026-12-03T07:14:40.709679+00:00"
+    },
+    {
+      "id": "mb:cdc0d8c1-6b10-4a6d-b83a-55eb58b617b3",
+      "artist": "TODIEFOR & NØNAME",
+      "title": "R2D2",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/cdc0d8c1-6b10-4a6d-b83a-55eb58b617b3"
+      },
+      "discovered_at": "2026-12-03T07:14:40.709662+00:00"
     },
     {
       "id": "mb:c75946e2-d4fc-4fe0-93ef-002a03f5df09",
@@ -253312,6 +254456,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/e18275ea-673b-42d8-b67b-6cf090cdc306"
       },
       "discovered_at": "2026-11-03T23:22:41.280934+00:00"
+    },
+    {
+      "id": "mb:05e3f63a-e885-4f9c-9a29-e78b90b97814",
+      "artist": "Radio Free Alice",
+      "title": "Lunch Money",
+      "original_release_date": "2026-06-05",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/05e3f63a-e885-4f9c-9a29-e78b90b97814"
+      },
+      "discovered_at": "2026-10-12T05:56:06.837492+00:00"
     },
     {
       "id": "mb:3c5609ab-97e1-4031-8163-29ca99c25807",
@@ -284306,6 +285472,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/2a6b36a7-6824-4a37-a5cd-5496144298fc"
       },
       "discovered_at": "2026-10-31T12:26:33.270065+00:00"
+    },
+    {
+      "id": "mb:c0290cd0-9cfe-475b-bc13-25dda140e70e",
+      "artist": "Sophie Cates",
+      "title": "Chaos Exposure",
+      "original_release_date": "2026-05-22",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c0290cd0-9cfe-475b-bc13-25dda140e70e"
+      },
+      "discovered_at": "2026-12-03T07:15:13.324676+00:00"
     },
     {
       "id": "mb:0fdda6f4-844d-492c-af7e-6e7b8211f38a",
@@ -400840,6 +402028,28 @@
       "discovered_at": "2026-10-22T17:09:28.881446+00:00"
     },
     {
+      "id": "mb:bdb517f5-b1d5-44eb-acd6-e05f2363aa8d",
+      "artist": "Me As A Girl & Sophie Cates",
+      "title": "lovesong",
+      "original_release_date": "2026-03-30",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/bdb517f5-b1d5-44eb-acd6-e05f2363aa8d"
+      },
+      "discovered_at": "2026-12-03T07:15:13.324693+00:00"
+    },
+    {
       "id": "mb:1964a008-6ea6-4b61-a6db-6c9ae503065f",
       "artist": "Man Man",
       "title": "So It Goes",
@@ -421815,6 +423025,160 @@
       "discovered_at": "2026-10-09T22:37:57.429253+00:00"
     },
     {
+      "id": "mb:6386a5fe-3f02-44d2-b073-d7f8a1461935",
+      "artist": "Witch Post",
+      "title": "Worry Angel",
+      "original_release_date": "2026-03-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6386a5fe-3f02-44d2-b073-d7f8a1461935"
+      },
+      "discovered_at": "2026-12-03T07:15:18.540402+00:00"
+    },
+    {
+      "id": "mb:7f7401a4-6f09-4a27-83c8-60f3f80c637b",
+      "artist": "Witch Post",
+      "title": "Witching Hour",
+      "original_release_date": "2026-03-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7f7401a4-6f09-4a27-83c8-60f3f80c637b"
+      },
+      "discovered_at": "2026-12-03T07:15:18.540345+00:00"
+    },
+    {
+      "id": "mb:1add47fc-c442-4fdf-9d71-9beeebf4e2e8",
+      "artist": "Witch Post",
+      "title": "Twin Fawn",
+      "original_release_date": "2026-03-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1add47fc-c442-4fdf-9d71-9beeebf4e2e8"
+      },
+      "discovered_at": "2026-12-03T07:15:18.540424+00:00"
+    },
+    {
+      "id": "mb:76e1f3e6-889e-4fdd-97bd-b5c9c41405b2",
+      "artist": "Witch Post",
+      "title": "Tilt-a-Whirl",
+      "original_release_date": "2026-03-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/76e1f3e6-889e-4fdd-97bd-b5c9c41405b2"
+      },
+      "discovered_at": "2026-12-03T07:15:18.540379+00:00"
+    },
+    {
+      "id": "mb:f811fc7e-e5ef-4180-bab4-d3b3a6abd355",
+      "artist": "Witch Post",
+      "title": "Something to Give",
+      "original_release_date": "2026-03-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f811fc7e-e5ef-4180-bab4-d3b3a6abd355"
+      },
+      "discovered_at": "2026-12-03T07:15:18.540436+00:00"
+    },
+    {
+      "id": "mb:2ebf2020-54ee-4177-9170-637f303237a4",
+      "artist": "Witch Post",
+      "title": "Country Sour",
+      "original_release_date": "2026-03-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2ebf2020-54ee-4177-9170-637f303237a4"
+      },
+      "discovered_at": "2026-12-03T07:15:18.540414+00:00"
+    },
+    {
+      "id": "mb:0a7472f7-01eb-4788-ae2e-aba87f6c9e92",
+      "artist": "Witch Post",
+      "title": "Changeling",
+      "original_release_date": "2026-03-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0a7472f7-01eb-4788-ae2e-aba87f6c9e92"
+      },
+      "discovered_at": "2026-12-03T07:15:18.540391+00:00"
+    },
+    {
       "id": "mb:a8eaa197-277b-4c9c-874c-3e737969ba7e",
       "artist": "Wine Lips",
       "title": "Lou's Got the Flu",
@@ -436405,6 +437769,28 @@
       "discovered_at": "2026-10-17T15:33:53.552447+00:00"
     },
     {
+      "id": "mb:3ce00081-81c6-4b22-9057-9f8638d1685c",
+      "artist": "Sparks",
+      "title": "Beat the Clock",
+      "original_release_date": "2026-03-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/3ce00081-81c6-4b22-9057-9f8638d1685c"
+      },
+      "discovered_at": "2026-12-03T07:14:45.700246+00:00"
+    },
+    {
       "id": "mb:de873b82-9b2c-4b95-ae0f-26fb37ca1ac7",
       "artist": "Spandau Ballet",
       "title": "To Cut a Long Story Short",
@@ -446834,6 +448220,28 @@
       "discovered_at": "2026-10-16T16:39:30.687161+00:00"
     },
     {
+      "id": "mb:6ad50fa6-005c-4a38-b01b-1555d65a7777",
+      "artist": "Bully Meow",
+      "title": "Summer Days",
+      "original_release_date": "2026-03-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6ad50fa6-005c-4a38-b01b-1555d65a7777"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324513+00:00"
+    },
+    {
       "id": "mb:8257380c-f3ea-4219-bca9-c72de2eced96",
       "artist": "Art School Girlfriend",
       "title": "The Field",
@@ -453457,6 +454865,72 @@
       "discovered_at": "2026-10-06T06:19:36.875232+00:00"
     },
     {
+      "id": "mb:aae2fe27-8a0a-40ec-94fc-5c01171ac84d",
+      "artist": "Joseph Aurora",
+      "title": "2",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/aae2fe27-8a0a-40ec-94fc-5c01171ac84d"
+      },
+      "discovered_at": "2026-12-03T07:14:37.767097+00:00"
+    },
+    {
+      "id": "mb:67e97f91-0fda-4f57-9aa6-99083483d447",
+      "artist": "Joseph Aurora",
+      "title": "1",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/67e97f91-0fda-4f57-9aa6-99083483d447"
+      },
+      "discovered_at": "2026-12-03T07:14:37.767086+00:00"
+    },
+    {
+      "id": "mb:49082ac2-0b6d-418c-969f-455c56a0ed84",
+      "artist": "Joseph Aurora",
+      "title": "1",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/49082ac2-0b6d-418c-969f-455c56a0ed84"
+      },
+      "discovered_at": "2026-12-03T07:14:37.767106+00:00"
+    },
+    {
       "id": "mb:2974683c-f127-498f-8bec-8cdc9b5687f1",
       "artist": "Joon",
       "title": "Tellme",
@@ -456317,6 +457791,116 @@
       "discovered_at": "2026-10-12T05:56:26.077067+00:00"
     },
     {
+      "id": "mb:95d1bbc2-665b-4cee-ac87-790e0fa8ea30",
+      "artist": "Bully Meow",
+      "title": "Pink Pixels",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/95d1bbc2-665b-4cee-ac87-790e0fa8ea30"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324556+00:00"
+    },
+    {
+      "id": "mb:9a2fe13b-b3df-49d8-b5f6-55bebde0bf1b",
+      "artist": "Bully Meow",
+      "title": "Hey Man",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/9a2fe13b-b3df-49d8-b5f6-55bebde0bf1b"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324578+00:00"
+    },
+    {
+      "id": "mb:a8310e81-8b2d-4e16-8071-a6305c31dd6e",
+      "artist": "Bully Meow",
+      "title": "Crazy Blue Eyes",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a8310e81-8b2d-4e16-8071-a6305c31dd6e"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324589+00:00"
+    },
+    {
+      "id": "mb:18f2a3a5-53b5-42fe-8d48-610ad5c65be2",
+      "artist": "Bully Meow",
+      "title": "Blue Bandana and a Mohawk",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/18f2a3a5-53b5-42fe-8d48-610ad5c65be2"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324602+00:00"
+    },
+    {
+      "id": "mb:0226067d-3417-4338-851e-a02d1c2c98d4",
+      "artist": "Bully Meow",
+      "title": "Bankless Betty",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0226067d-3417-4338-851e-a02d1c2c98d4"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324567+00:00"
+    },
+    {
       "id": "mb:d81bbf80-ab36-4ca4-a283-c099ee47e614",
       "artist": "Bully Meow",
       "title": "0x1b",
@@ -457107,6 +458691,50 @@
         "musicbrainz": "https://musicbrainz.org/recording/6164f995-d9c7-44a7-b65e-e442d58ff60f"
       },
       "discovered_at": "2026-09-29T12:51:15.797272+00:00"
+    },
+    {
+      "id": "mb:1347ec15-75d1-4454-b57a-5ba6f31fd861",
+      "artist": "Andrew Wasylyk feat. Gruff Rhys",
+      "title": "The Cold Collar",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1347ec15-75d1-4454-b57a-5ba6f31fd861"
+      },
+      "discovered_at": "2026-12-03T07:15:01.484474+00:00"
+    },
+    {
+      "id": "mb:db87a3da-abbf-4045-bb14-bdb03e33bbf2",
+      "artist": "Andrew Wasylyk feat. Gruff Rhys",
+      "title": "The Cold Collar",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/db87a3da-abbf-4045-bb14-bdb03e33bbf2"
+      },
+      "discovered_at": "2026-12-03T07:15:01.484510+00:00"
     },
     {
       "id": "mb:6a7d6374-fee8-4412-8633-a4b84006393a",
@@ -471282,28 +472910,6 @@
       "availability": "released"
     },
     {
-      "id": "mb:110a2570-b213-4b94-8abf-9005d7633ea9",
-      "artist": "Gorillaz feat. Asha Bhosle, Gruff Rhys, Ajay Prasanna, Aaman Ali Bangash and Ayaan Ali Bangash",
-      "title": "The Shadowy Light",
-      "original_release_date": "2026-02-27",
-      "original_release_year": 2026,
-      "originality": "verified_2026",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "download_status": "review",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/110a2570-b213-4b94-8abf-9005d7633ea9"
-      },
-      "discovered_at": "2026-09-25T21:31:28.521856+00:00",
-      "availability": "released"
-    },
-    {
       "id": "mb:5870c236-fd20-46bf-91a1-1ebe965f1962",
       "artist": "Gorillaz feat. Anoushka Shankar and Pamela Jain",
       "title": "Noah’s Descendants",
@@ -476408,6 +478014,116 @@
       "discovered_at": "2026-10-24T15:56:57.567636+00:00"
     },
     {
+      "id": "mb:8b12ad24-5ae0-4da0-8909-4aac6e1815eb",
+      "artist": "Bully Meow",
+      "title": "toddtate",
+      "original_release_date": "2026-02-26",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8b12ad24-5ae0-4da0-8909-4aac6e1815eb"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324477+00:00"
+    },
+    {
+      "id": "mb:8181d8b9-2270-4582-b49a-44d4415b51bf",
+      "artist": "Bully Meow",
+      "title": "Station Called Love",
+      "original_release_date": "2026-02-26",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8181d8b9-2270-4582-b49a-44d4415b51bf"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324502+00:00"
+    },
+    {
+      "id": "mb:013b866d-465f-4835-a332-6acdd40d8311",
+      "artist": "Bully Meow",
+      "title": "So Lucky",
+      "original_release_date": "2026-02-26",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/013b866d-465f-4835-a332-6acdd40d8311"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324489+00:00"
+    },
+    {
+      "id": "mb:970f5604-0794-42af-b97b-af266ad7d196",
+      "artist": "Bully Meow",
+      "title": "Shake It",
+      "original_release_date": "2026-02-26",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/970f5604-0794-42af-b97b-af266ad7d196"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324534+00:00"
+    },
+    {
+      "id": "mb:2c8bac88-9c7b-485b-be25-1f2e69a2893b",
+      "artist": "Bully Meow",
+      "title": "Home",
+      "original_release_date": "2026-02-26",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2c8bac88-9c7b-485b-be25-1f2e69a2893b"
+      },
+      "discovered_at": "2026-12-03T07:15:27.324544+00:00"
+    },
+    {
       "id": "mb:780703ee-5435-42df-bbbc-216315fc4fb9",
       "artist": "Bully Meow",
       "title": "AFTERBURN",
@@ -477638,6 +479354,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/e90c1bf2-5c89-46f1-9f86-bcd5782bd35c"
       },
       "discovered_at": "2026-09-25T21:31:28.521834+00:00"
+    },
+    {
+      "id": "mb:110a2570-b213-4b94-8abf-9005d7633ea9",
+      "artist": "Gorillaz feat. Asha Bhosle, Gruff Rhys, Ajay Prasanna, Aaman Ali Bangash and Ayaan Ali Bangash",
+      "title": "The Shadowy Light",
+      "original_release_date": "2026-02-24",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/110a2570-b213-4b94-8abf-9005d7633ea9"
+      },
+      "discovered_at": "2026-09-25T21:31:28.521856+00:00"
     },
     {
       "id": "mb:7a5088e2-c4a4-42d4-807b-3613e8ddf79d",
@@ -582576,6 +584314,160 @@
       "discovered_at": "2026-10-15T04:37:17.350112+00:00"
     },
     {
+      "id": "mb:7405c2a0-63fd-42d5-ab94-a2f687b31c34",
+      "artist": "SOAK",
+      "title": "woodstock",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "upcoming",
+      "download_status": "upcoming",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7405c2a0-63fd-42d5-ab94-a2f687b31c34"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464422+00:00"
+    },
+    {
+      "id": "mb:e02c7896-da52-4fe8-9e42-37a03bd22e20",
+      "artist": "SOAK",
+      "title": "subaru",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "upcoming",
+      "download_status": "upcoming",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e02c7896-da52-4fe8-9e42-37a03bd22e20"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464397+00:00"
+    },
+    {
+      "id": "mb:e4a0fc71-fdef-4659-bd75-9133d856bd8c",
+      "artist": "SOAK",
+      "title": "speed",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "upcoming",
+      "download_status": "upcoming",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e4a0fc71-fdef-4659-bd75-9133d856bd8c"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464478+00:00"
+    },
+    {
+      "id": "mb:f8139efd-b162-44f8-a76e-984a557436c4",
+      "artist": "SOAK",
+      "title": "minus 3",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "upcoming",
+      "download_status": "upcoming",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f8139efd-b162-44f8-a76e-984a557436c4"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464385+00:00"
+    },
+    {
+      "id": "mb:a9679d4c-f6fe-4155-b403-4d0785a2f376",
+      "artist": "SOAK",
+      "title": "death valley fridge magnet",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "upcoming",
+      "download_status": "upcoming",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a9679d4c-f6fe-4155-b403-4d0785a2f376"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464412+00:00"
+    },
+    {
+      "id": "mb:ccaed083-8d54-4193-9639-fa288677185d",
+      "artist": "SOAK",
+      "title": "closing down",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "upcoming",
+      "download_status": "upcoming",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ccaed083-8d54-4193-9639-fa288677185d"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464469+00:00"
+    },
+    {
+      "id": "mb:ced5e7b7-2dd0-49af-adda-ee384bb55d63",
+      "artist": "SOAK",
+      "title": "backroads",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "upcoming",
+      "download_status": "upcoming",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ced5e7b7-2dd0-49af-adda-ee384bb55d63"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464488+00:00"
+    },
+    {
       "id": "mb:cb59b83a-30b0-4592-9c69-2d1936498fe8",
       "artist": "Self Esteem & Moonchild Sanelly",
       "title": "In Plain Sight",
@@ -582838,40 +584730,18 @@
         "musicbrainz": "https://musicbrainz.org/recording/666b076c-8f24-40f6-8a83-57ba8509b283"
       },
       "discovered_at": "2026-11-27T08:28:36.043183+00:00"
-    },
-    {
-      "id": "mb:2f21a66d-d1f2-463c-8975-c21912c0708a",
-      "artist": "Andrew Bayer feat. Ane Brun",
-      "title": "Hold On to You (Ryan Davis revisit)",
-      "original_release_date": "2026-12-03",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/2f21a66d-d1f2-463c-8975-c21912c0708a"
-      },
-      "discovered_at": "2026-10-24T10:59:41.029726+00:00"
     }
   ],
   "stats": {
-    "total": 26487,
-    "released": 26360,
-    "upcoming": 127,
-    "pending": 14624,
+    "total": 26572,
+    "released": 26439,
+    "upcoming": 133,
+    "pending": 14664,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 11736,
+    "review_queue": 11775,
     "discarded": 0,
-    "louder_yes": 14724,
-    "review": 11763
+    "louder_yes": 14771,
+    "review": 11801
   }
 }
