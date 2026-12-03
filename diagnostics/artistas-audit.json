@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T06:07:24.671051+00:00",
+  "generated_at": "2026-12-03T08:11:19.684514+00:00",
   "source_updates": {
-    "artists": "2026-12-02T06:07:17.530739Z",
-    "galleries": "2026-12-01T23:50:40.965526+00:00",
-    "album_art": "2026-12-01T21:00:17.329401+00:00"
+    "artists": "2026-12-03T08:11:14.777244Z",
+    "galleries": "2026-12-02T18:39:52.772164+00:00",
+    "album_art": "2026-12-02T16:47:10.411708+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-02T06:07:17.530739Z"
+      "merged_at": "2026-12-03T08:11:14.777244Z"
     }
   },
   "profile_enrichment": {
@@ -48,22 +48,22 @@
     "real_profile_complete_pct": 55.66,
     "profile_status": {
       "complete": 4166,
-      "partial": 2879,
-      "not_found": 819,
+      "partial": 2885,
+      "not_found": 813,
       "legacy": 61
     },
-    "missing_validated_profile_image": 904,
+    "missing_validated_profile_image": 893,
     "missing_profile_bio": 3448,
     "missing_profile_data": 0,
     "profile_definition": "validated image + bio + identity/profile data",
     "core_complete": 4391,
     "core_complete_pct": 55.41,
     "core_definition": "effective image + effective bio + >=1 track + first_played + last_played",
-    "effective_image": 7021,
-    "effective_image_pct": 88.59,
+    "effective_image": 7032,
+    "effective_image_pct": 88.73,
     "image_direct_artist": 1645,
-    "image_gallery_fallback": 5376,
-    "missing_image": 904,
+    "image_gallery_fallback": 5387,
+    "missing_image": 893,
     "effective_bio": 4477,
     "effective_bio_pct": 56.49,
     "bio_direct_artist": 1026,
@@ -72,9 +72,9 @@
     "missing_bio": 3448,
     "gallery_checked": 7864,
     "gallery_checked_pct": 99.23,
-    "gallery_with_images": 7021,
-    "with_social": 4752,
-    "with_genre": 3916,
+    "gallery_with_images": 7032,
+    "with_social": 4753,
+    "with_genre": 3915,
     "with_related": 1599
   },
   "tracks": {
@@ -92,9 +92,9 @@
     "boylife": {
       "name": "boylife",
       "slug": "boylife",
-      "plays": 21,
+      "plays": 22,
       "first_played": "16 mar 2025",
-      "last_played": "26 nov 2026 · 10:34",
+      "last_played": "2 dic 2026 · 11:52",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -225,9 +225,9 @@
     {
       "name": "Post War Years",
       "slug": "post-war-years",
-      "plays": 147,
+      "plays": 148,
       "first_played": "21 nov 2012",
-      "last_played": "30 nov 2026 · 20:51",
+      "last_played": "2 dic 2026 · 16:42",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -255,6 +255,43 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Nick Murphy / Chet Faker",
+      "slug": "nick-murphy-chet-faker",
+      "plays": 117,
+      "first_played": "14 jul 2022",
+      "last_played": "2 dic 2026 · 21:47",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 4,
+      "tracks_with_artwork": 4,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
         "bio"
       ],
       "profile_complete": false
@@ -289,43 +326,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Nick Murphy / Chet Faker",
-      "slug": "nick-murphy-chet-faker",
-      "plays": 116,
-      "first_played": "14 jul 2022",
-      "last_played": "22 nov 2026 · 09:42",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 4,
-      "tracks_with_artwork": 4,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -645,9 +645,9 @@
     {
       "name": "The London Suede",
       "slug": "the-london-suede",
-      "plays": 69,
+      "plays": 70,
       "first_played": "17 jul 2022",
-      "last_played": "1 dic 2026 · 12:15",
+      "last_played": "2 dic 2026 · 11:05",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -1233,9 +1233,9 @@
     {
       "name": "Jamiroquai/David Morales",
       "slug": "jamiroquai-david-morales",
-      "plays": 55,
+      "plays": 56,
       "first_played": "25 jul 2022",
-      "last_played": "29 nov 2026 · 06:05",
+      "last_played": "2 dic 2026 · 15:31",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -1371,6 +1371,43 @@
       "profile_complete": false
     },
     {
+      "name": "Primal Scream/George Drakoulias/David Bianco",
+      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "plays": 54,
+      "first_played": "15 jul 2022",
+      "last_played": "2 dic 2026 · 13:45",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Hey Sholay",
       "slug": "hey-sholay",
       "plays": 53,
@@ -1400,43 +1437,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Primal Scream/George Drakoulias/David Bianco",
-      "slug": "primal-scream-george-drakoulias-david-bianco",
-      "plays": 53,
-      "first_played": "15 jul 2022",
-      "last_played": "27 nov 2026 · 12:12",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -2279,6 +2279,42 @@
       "profile_complete": false
     },
     {
+      "name": "Strangejuice",
+      "slug": "strangejuice",
+      "plays": 44,
+      "first_played": "3 abr 2013",
+      "last_played": "2 dic 2026 · 23:54",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 7,
+      "tracks_with_artwork": 7,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": false,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Bonsur",
       "slug": "bonsur",
       "plays": 43,
@@ -2336,42 +2372,6 @@
       "has_social": false,
       "has_genre": false,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Strangejuice",
-      "slug": "strangejuice",
-      "plays": 43,
-      "first_played": "3 abr 2013",
-      "last_played": "25 nov 2026 · 18:22",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 7,
-      "tracks_with_artwork": 7,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 1,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": false,
-      "has_genre": true,
-      "related": 10,
       "missing_core": [
         "bio"
       ],
@@ -2970,6 +2970,42 @@
       "profile_complete": false
     },
     {
+      "name": "Gurriers",
+      "slug": "gurriers",
+      "plays": 37,
+      "first_played": "20 oct 2025",
+      "last_played": "2 dic 2026 · 18:41",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 5,
+      "tracks_with_artwork": 3,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 5,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "LULS",
       "slug": "luls",
       "plays": 37,
@@ -3199,42 +3235,6 @@
       "has_social": true,
       "has_genre": false,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Gurriers",
-      "slug": "gurriers",
-      "plays": 36,
-      "first_played": "20 oct 2025",
-      "last_played": "1 dic 2026 · 10:53",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 5,
-      "tracks_with_artwork": 3,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 5,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
       "missing_core": [
         "bio"
       ],
@@ -3634,9 +3634,9 @@
     {
       "name": "Nick Murphy / Chet Faker",
       "slug": "nick-murphy-chet-faker",
-      "plays": 116,
+      "plays": 117,
       "first_played": "14 jul 2022",
-      "last_played": "22 nov 2026 · 09:42",
+      "last_played": "2 dic 2026 · 21:47",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -3779,9 +3779,9 @@
     {
       "name": "Jamiroquai/David Morales",
       "slug": "jamiroquai-david-morales",
-      "plays": 55,
+      "plays": 56,
       "first_played": "25 jul 2022",
-      "last_played": "29 nov 2026 · 06:05",
+      "last_played": "2 dic 2026 · 15:31",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -3851,9 +3851,9 @@
     {
       "name": "Primal Scream/George Drakoulias/David Bianco",
       "slug": "primal-scream-george-drakoulias-david-bianco",
-      "plays": 53,
+      "plays": 54,
       "first_played": "15 jul 2022",
-      "last_played": "27 nov 2026 · 12:12",
+      "last_played": "2 dic 2026 · 13:45",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -4535,11 +4535,81 @@
       "profile_complete": false
     },
     {
+      "name": "The Holloways",
+      "slug": "the-holloways",
+      "plays": 33,
+      "first_played": "22 sep 2026",
+      "last_played": "2 dic 2026 · 05:29",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The Long Blondes",
       "slug": "the-long-blondes",
       "plays": 33,
       "first_played": "23 sep 2026",
       "last_played": "30 nov 2026 · 09:37",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "CSS",
+      "slug": "css",
+      "plays": 32,
+      "first_played": "19 sep 2026",
+      "last_played": "2 dic 2026 · 10:34",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -4599,76 +4669,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Holloways",
-      "slug": "the-holloways",
-      "plays": 32,
-      "first_played": "22 sep 2026",
-      "last_played": "30 nov 2026 · 21:19",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "CSS",
-      "slug": "css",
-      "plays": 31,
-      "first_played": "19 sep 2026",
-      "last_played": "30 nov 2026 · 16:18",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 3,
-      "tracks_in_otras": 3,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -4749,9 +4749,44 @@
     {
       "name": "The Delays",
       "slug": "the-delays",
-      "plays": 28,
+      "plays": 29,
       "first_played": "10 oct 2026",
-      "last_played": "26 nov 2026 · 12:10",
+      "last_played": "2 dic 2026 · 07:30",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Thirteen Senses",
+      "slug": "thirteen-senses",
+      "plays": 28,
+      "first_played": "12 oct 2026",
+      "last_played": "2 dic 2026 · 18:32",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -4849,41 +4884,6 @@
       ],
       "core_complete": false,
       "profile_status": "partial",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Thirteen Senses",
-      "slug": "thirteen-senses",
-      "plays": 27,
-      "first_played": "12 oct 2026",
-      "last_played": "1 dic 2026 · 22:13",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5218,6 +5218,41 @@
       "profile_complete": false
     },
     {
+      "name": "UNKLE/Ian Brown",
+      "slug": "unkle-ian-brown",
+      "plays": 25,
+      "first_played": "13 oct 2026",
+      "last_played": "2 dic 2026 · 11:19",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Iron & Wine/Fiona Apple",
       "slug": "iron-wine-fiona-apple",
       "plays": 24,
@@ -5357,41 +5392,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "UNKLE/Ian Brown",
-      "slug": "unkle-ian-brown",
-      "plays": 24,
-      "first_played": "13 oct 2026",
-      "last_played": "1 dic 2026 · 16:03",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5580,6 +5580,111 @@
       "profile_complete": false
     },
     {
+      "name": "Sean Solomon",
+      "slug": "sean-solomon",
+      "plays": 23,
+      "first_played": "20 sep 2026",
+      "last_played": "2 dic 2026 · 12:10",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "The Itch",
+      "slug": "the-itch",
+      "plays": 23,
+      "first_played": "26 sep 2026",
+      "last_played": "2 dic 2026 · 08:13",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "The Youth Play",
+      "slug": "the-youth-play",
+      "plays": 23,
+      "first_played": "22 sep 2026",
+      "last_played": "2 dic 2026 · 15:53",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Bombay Bicycle Club/Matilda Mann",
       "slug": "bombay-bicycle-club-matilda-mann",
       "plays": 22,
@@ -5596,6 +5701,44 @@
       "tracks_with_artwork": 0,
       "tracks_missing_artwork": 2,
       "tracks_in_otras": 2,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Dent May/Jordana",
+      "slug": "dent-may-jordana",
+      "plays": 22,
+      "first_played": "4 mar 2025",
+      "last_played": "2 dic 2026 · 18:17",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -5800,34 +5943,36 @@
       "profile_complete": false
     },
     {
-      "name": "Sean Solomon",
-      "slug": "sean-solomon",
+      "name": "Orla Gartland, Matt Maltese",
+      "slug": "orla-gartland-matt-maltese",
       "plays": 22,
-      "first_played": "20 sep 2026",
-      "last_played": "26 nov 2026 · 14:55",
-      "catalog_status": "live_only",
+      "first_played": "7 sep 2026",
+      "last_played": "2 dic 2026 · 12:49",
+      "catalog_status": "",
       "sources": [
+        "wp_db",
+        "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 1,
+      "tracks": 2,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
       "bio_source": "",
-      "gallery_checked": false,
+      "gallery_checked": true,
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
-      "related": 0,
+      "related": 7,
       "missing_core": [
         "image",
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "legacy",
+      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5908,41 +6053,6 @@
       "profile_complete": false
     },
     {
-      "name": "The Itch",
-      "slug": "the-itch",
-      "plays": 22,
-      "first_played": "26 sep 2026",
-      "last_played": "1 dic 2026 · 15:05",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "the sound chalk makes",
       "slug": "the-sound-chalk-makes",
       "plays": 22,
@@ -5978,13 +6088,14 @@
       "profile_complete": false
     },
     {
-      "name": "The Youth Play",
-      "slug": "the-youth-play",
+      "name": "True Faith, Sculpture Club",
+      "slug": "true-faith-sculpture-club",
       "plays": 22,
-      "first_played": "22 sep 2026",
-      "last_played": "28 nov 2026 · 19:51",
-      "catalog_status": "live_only",
+      "first_played": "28 sep 2026",
+      "last_played": "2 dic 2026 · 04:00",
+      "catalog_status": "programmed_only",
       "sources": [
+        "yesstreaming",
         "yesstreaming_live"
       ],
       "tracks": 1,
@@ -5995,7 +6106,7 @@
       "image_source": "",
       "has_bio": false,
       "bio_source": "",
-      "gallery_checked": false,
+      "gallery_checked": true,
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
@@ -6005,7 +6116,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "legacy",
+      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6084,27 +6195,24 @@
       "profile_complete": false
     },
     {
-      "name": "Dent May/Jordana",
-      "slug": "dent-may-jordana",
+      "name": "Dour",
+      "slug": "dour",
       "plays": 21,
-      "first_played": "4 mar 2025",
-      "last_played": "26 nov 2026 · 03:04",
-      "catalog_status": "wp_draft",
+      "first_played": "20 sep 2026",
+      "last_played": "2 dic 2026 · 12:30",
+      "catalog_status": "live_only",
       "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
         "yesstreaming_live"
       ],
       "tracks": 1,
       "tracks_with_artwork": 0,
       "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
+      "tracks_in_otras": 1,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
       "bio_source": "",
-      "gallery_checked": true,
+      "gallery_checked": false,
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
@@ -6114,7 +6222,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "not_found",
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6228,51 +6336,13 @@
       "profile_complete": false
     },
     {
-      "name": "Orla Gartland, Matt Maltese",
-      "slug": "orla-gartland-matt-maltese",
+      "name": "Sluice",
+      "slug": "sluice",
       "plays": 21,
-      "first_played": "7 sep 2026",
-      "last_played": "29 nov 2026 · 13:34",
-      "catalog_status": "",
+      "first_played": "20 sep 2026",
+      "last_played": "2 dic 2026 · 08:22",
+      "catalog_status": "live_only",
       "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 7,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "True Faith, Sculpture Club",
-      "slug": "true-faith-sculpture-club",
-      "plays": 21,
-      "first_played": "28 sep 2026",
-      "last_played": "29 nov 2026 · 05:16",
-      "catalog_status": "programmed_only",
-      "sources": [
-        "yesstreaming",
         "yesstreaming_live"
       ],
       "tracks": 1,
@@ -6283,7 +6353,7 @@
       "image_source": "",
       "has_bio": false,
       "bio_source": "",
-      "gallery_checked": true,
+      "gallery_checked": false,
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
@@ -6293,7 +6363,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "not_found",
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6338,41 +6408,6 @@
       "profile_complete": false
     },
     {
-      "name": "Dour",
-      "slug": "dour",
-      "plays": 20,
-      "first_played": "20 sep 2026",
-      "last_played": "27 nov 2026 · 21:34",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "fthrsn",
       "slug": "fthrsn",
       "plays": 20,
@@ -6402,6 +6437,41 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Internet Cafe",
+      "slug": "internet-cafe",
+      "plays": 20,
+      "first_played": "19 sep 2026",
+      "last_played": "3 dic 2026 · 01:00",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6517,11 +6587,11 @@
       "profile_complete": false
     },
     {
-      "name": "Sluice",
-      "slug": "sluice",
+      "name": "Pollyfromthedirt",
+      "slug": "pollyfromthedirt",
       "plays": 20,
-      "first_played": "20 sep 2026",
-      "last_played": "29 nov 2026 · 22:14",
+      "first_played": "23 sep 2026",
+      "last_played": "2 dic 2026 · 02:04",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -6545,6 +6615,44 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "The Decemberists/James Mercer",
+      "slug": "the-decemberists-james-mercer",
+      "plays": 20,
+      "first_played": "3 mar 2025",
+      "last_played": "2 dic 2026 · 19:49",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6767,41 +6875,6 @@
       "profile_complete": false
     },
     {
-      "name": "Internet Cafe",
-      "slug": "internet-cafe",
-      "plays": 19,
-      "first_played": "19 sep 2026",
-      "last_played": "30 nov 2026 · 16:35",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Modern Woman",
       "slug": "modern-woman",
       "plays": 19,
@@ -6837,11 +6910,11 @@
       "profile_complete": false
     },
     {
-      "name": "Opus Kink, The New Eves",
-      "slug": "opus-kink-the-new-eves",
+      "name": "Nina Winder-Lind",
+      "slug": "nina-winder-lind",
       "plays": 19,
-      "first_played": "20 sep 2026",
-      "last_played": "24 nov 2026 · 18:02",
+      "first_played": "4 oct 2026",
+      "last_played": "2 dic 2026 · 23:32",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -6872,11 +6945,11 @@
       "profile_complete": false
     },
     {
-      "name": "Pollyfromthedirt",
-      "slug": "pollyfromthedirt",
+      "name": "Opus Kink, The New Eves",
+      "slug": "opus-kink-the-new-eves",
       "plays": 19,
-      "first_played": "23 sep 2026",
-      "last_played": "29 nov 2026 · 23:29",
+      "first_played": "20 sep 2026",
+      "last_played": "24 nov 2026 · 18:02",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -6951,44 +7024,6 @@
       "sources": [
         "wp_db",
         "lastfm"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Decemberists/James Mercer",
-      "slug": "the-decemberists-james-mercer",
-      "plays": 19,
-      "first_played": "3 mar 2025",
-      "last_played": "29 nov 2026 · 17:46",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
       ],
       "tracks": 1,
       "tracks_with_artwork": 0,
@@ -7189,41 +7224,6 @@
         "bio"
       ],
       "profile_complete": false
-    },
-    {
-      "name": "Doggone",
-      "slug": "doggone",
-      "plays": 18,
-      "first_played": "21 sep 2026",
-      "last_played": "27 nov 2026 · 15:13",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
     }
   ],
   "priority_missing_bio": [
@@ -7298,9 +7298,9 @@
     {
       "name": "Post War Years",
       "slug": "post-war-years",
-      "plays": 147,
+      "plays": 148,
       "first_played": "21 nov 2012",
-      "last_played": "30 nov 2026 · 20:51",
+      "last_played": "2 dic 2026 · 16:42",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -7328,6 +7328,43 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Nick Murphy / Chet Faker",
+      "slug": "nick-murphy-chet-faker",
+      "plays": 117,
+      "first_played": "14 jul 2022",
+      "last_played": "2 dic 2026 · 21:47",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 4,
+      "tracks_with_artwork": 4,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
         "bio"
       ],
       "profile_complete": false
@@ -7362,43 +7399,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Nick Murphy / Chet Faker",
-      "slug": "nick-murphy-chet-faker",
-      "plays": 116,
-      "first_played": "14 jul 2022",
-      "last_played": "22 nov 2026 · 09:42",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 4,
-      "tracks_with_artwork": 4,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -7718,9 +7718,9 @@
     {
       "name": "The London Suede",
       "slug": "the-london-suede",
-      "plays": 69,
+      "plays": 70,
       "first_played": "17 jul 2022",
-      "last_played": "1 dic 2026 · 12:15",
+      "last_played": "2 dic 2026 · 11:05",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -8236,9 +8236,9 @@
     {
       "name": "Jamiroquai/David Morales",
       "slug": "jamiroquai-david-morales",
-      "plays": 55,
+      "plays": 56,
       "first_played": "25 jul 2022",
-      "last_played": "29 nov 2026 · 06:05",
+      "last_played": "2 dic 2026 · 15:31",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -8340,6 +8340,43 @@
       "profile_complete": false
     },
     {
+      "name": "Primal Scream/George Drakoulias/David Bianco",
+      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "plays": 54,
+      "first_played": "15 jul 2022",
+      "last_played": "2 dic 2026 · 13:45",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Hey Sholay",
       "slug": "hey-sholay",
       "plays": 53,
@@ -8369,43 +8406,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Primal Scream/George Drakoulias/David Bianco",
-      "slug": "primal-scream-george-drakoulias-david-bianco",
-      "plays": 53,
-      "first_played": "15 jul 2022",
-      "last_played": "27 nov 2026 · 12:12",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -9248,6 +9248,42 @@
       "profile_complete": false
     },
     {
+      "name": "Strangejuice",
+      "slug": "strangejuice",
+      "plays": 44,
+      "first_played": "3 abr 2013",
+      "last_played": "2 dic 2026 · 23:54",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 7,
+      "tracks_with_artwork": 7,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": false,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Bonsur",
       "slug": "bonsur",
       "plays": 43,
@@ -9305,42 +9341,6 @@
       "has_social": false,
       "has_genre": false,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Strangejuice",
-      "slug": "strangejuice",
-      "plays": 43,
-      "first_played": "3 abr 2013",
-      "last_played": "25 nov 2026 · 18:22",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 7,
-      "tracks_with_artwork": 7,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 1,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": false,
-      "has_genre": true,
-      "related": 10,
       "missing_core": [
         "bio"
       ],
@@ -9939,6 +9939,42 @@
       "profile_complete": false
     },
     {
+      "name": "Gurriers",
+      "slug": "gurriers",
+      "plays": 37,
+      "first_played": "20 oct 2025",
+      "last_played": "2 dic 2026 · 18:41",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 5,
+      "tracks_with_artwork": 3,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 5,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "LULS",
       "slug": "luls",
       "plays": 37,
@@ -10168,42 +10204,6 @@
       "has_social": true,
       "has_genre": false,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Gurriers",
-      "slug": "gurriers",
-      "plays": 36,
-      "first_played": "20 oct 2025",
-      "last_played": "1 dic 2026 · 10:53",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 5,
-      "tracks_with_artwork": 3,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 5,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
       "missing_core": [
         "bio"
       ],
