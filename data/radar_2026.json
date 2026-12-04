@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-03T07:15:53.040345+00:00",
-  "scan_cursor": 2872,
+  "updated_at": "2026-12-04T07:56:22.716724+00:00",
+  "scan_cursor": 2932,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -10,6 +10,644 @@
     "reject_pre_2026_originals": true
   },
   "tracks": [
+    {
+      "id": "mb:04d98d75-e5ab-4fef-b136-6d77bbee70eb",
+      "artist": "yeule",
+      "title": "Tatu",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/04d98d75-e5ab-4fef-b136-6d77bbee70eb"
+      },
+      "discovered_at": "2026-11-23T07:35:31.906327+00:00"
+    },
+    {
+      "id": "mb:f15a9c0e-d1b8-4993-aaf3-11ec340718f6",
+      "artist": "yeule",
+      "title": "Lovepill",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f15a9c0e-d1b8-4993-aaf3-11ec340718f6"
+      },
+      "discovered_at": "2026-11-23T07:35:31.906361+00:00"
+    },
+    {
+      "id": "mb:2a60ce4c-0e03-452b-888a-d765b35695a5",
+      "artist": "yeule",
+      "title": "Fake Plastic",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2a60ce4c-0e03-452b-888a-d765b35695a5"
+      },
+      "discovered_at": "2026-11-23T07:35:31.906351+00:00"
+    },
+    {
+      "id": "mb:0206cf3d-214c-4329-8a0d-595dc6135e5d",
+      "artist": "yeule",
+      "title": "Click",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0206cf3d-214c-4329-8a0d-595dc6135e5d"
+      },
+      "discovered_at": "2026-11-23T07:35:31.906297+00:00"
+    },
+    {
+      "id": "mb:0eb37678-457c-4d57-b8fa-cafd3a124536",
+      "artist": "Why Patterns",
+      "title": "Violence",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0eb37678-457c-4d57-b8fa-cafd3a124536"
+      },
+      "discovered_at": "2026-10-15T04:37:17.350127+00:00"
+    },
+    {
+      "id": "mb:4d697c0c-ff6a-45cd-972c-816982aeccea",
+      "artist": "Why Patterns",
+      "title": "Unicycle Emptiness",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4d697c0c-ff6a-45cd-972c-816982aeccea"
+      },
+      "discovered_at": "2026-10-15T04:37:17.350095+00:00"
+    },
+    {
+      "id": "mb:eeb6c64f-017a-40d0-bfb1-8251d75e5eec",
+      "artist": "Why Patterns",
+      "title": "Love Me Tender",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/eeb6c64f-017a-40d0-bfb1-8251d75e5eec"
+      },
+      "discovered_at": "2026-10-15T04:37:17.350136+00:00"
+    },
+    {
+      "id": "mb:a68fff8d-6c5f-4b9b-a701-6a255bb4b22a",
+      "artist": "Why Patterns",
+      "title": "Hotwheels sisyphus",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a68fff8d-6c5f-4b9b-a701-6a255bb4b22a"
+      },
+      "discovered_at": "2026-10-15T04:37:17.350104+00:00"
+    },
+    {
+      "id": "mb:9172b339-eb40-49a9-9053-e4695dd568dd",
+      "artist": "Why Patterns",
+      "title": "Hoch Hech",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/9172b339-eb40-49a9-9053-e4695dd568dd"
+      },
+      "discovered_at": "2026-10-15T04:37:17.350120+00:00"
+    },
+    {
+      "id": "mb:ee1288d9-11eb-49dd-a629-545752196e4f",
+      "artist": "Why Patterns",
+      "title": "Comic Sans",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ee1288d9-11eb-49dd-a629-545752196e4f"
+      },
+      "discovered_at": "2026-10-15T04:37:17.350112+00:00"
+    },
+    {
+      "id": "mb:7405c2a0-63fd-42d5-ab94-a2f687b31c34",
+      "artist": "SOAK",
+      "title": "woodstock",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7405c2a0-63fd-42d5-ab94-a2f687b31c34"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464422+00:00"
+    },
+    {
+      "id": "mb:e02c7896-da52-4fe8-9e42-37a03bd22e20",
+      "artist": "SOAK",
+      "title": "subaru",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e02c7896-da52-4fe8-9e42-37a03bd22e20"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464397+00:00"
+    },
+    {
+      "id": "mb:e4a0fc71-fdef-4659-bd75-9133d856bd8c",
+      "artist": "SOAK",
+      "title": "speed",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e4a0fc71-fdef-4659-bd75-9133d856bd8c"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464478+00:00"
+    },
+    {
+      "id": "mb:f8139efd-b162-44f8-a76e-984a557436c4",
+      "artist": "SOAK",
+      "title": "minus 3",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f8139efd-b162-44f8-a76e-984a557436c4"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464385+00:00"
+    },
+    {
+      "id": "mb:a9679d4c-f6fe-4155-b403-4d0785a2f376",
+      "artist": "SOAK",
+      "title": "death valley fridge magnet",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a9679d4c-f6fe-4155-b403-4d0785a2f376"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464412+00:00"
+    },
+    {
+      "id": "mb:ccaed083-8d54-4193-9639-fa288677185d",
+      "artist": "SOAK",
+      "title": "closing down",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ccaed083-8d54-4193-9639-fa288677185d"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464469+00:00"
+    },
+    {
+      "id": "mb:ced5e7b7-2dd0-49af-adda-ee384bb55d63",
+      "artist": "SOAK",
+      "title": "backroads",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ced5e7b7-2dd0-49af-adda-ee384bb55d63"
+      },
+      "discovered_at": "2026-12-03T07:15:25.464488+00:00"
+    },
+    {
+      "id": "mb:cb59b83a-30b0-4592-9c69-2d1936498fe8",
+      "artist": "Self Esteem & Moonchild Sanelly",
+      "title": "In Plain Sight",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/cb59b83a-30b0-4592-9c69-2d1936498fe8"
+      },
+      "discovered_at": "2026-10-27T12:12:04.882681+00:00"
+    },
+    {
+      "id": "mb:36b7ba63-ad9f-4be9-94ad-e2c76666aea6",
+      "artist": "Morphine",
+      "title": "Wig",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/36b7ba63-ad9f-4be9-94ad-e2c76666aea6"
+      },
+      "discovered_at": "2026-10-06T06:19:51.741735+00:00"
+    },
+    {
+      "id": "mb:9e18a654-b738-4dfd-ac1a-355c1e89753a",
+      "artist": "Morphine",
+      "title": "Tomorrow",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/9e18a654-b738-4dfd-ac1a-355c1e89753a"
+      },
+      "discovered_at": "2026-10-06T06:19:51.741715+00:00"
+    },
+    {
+      "id": "mb:896275f3-4050-430c-9ae5-62b04f888b7c",
+      "artist": "Morphine",
+      "title": "Spaceman Charm",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/896275f3-4050-430c-9ae5-62b04f888b7c"
+      },
+      "discovered_at": "2026-10-06T06:19:51.741706+00:00"
+    },
+    {
+      "id": "mb:655c2f96-7388-4eec-952e-129076892edf",
+      "artist": "Morphine",
+      "title": "Pretty Face",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/655c2f96-7388-4eec-952e-129076892edf"
+      },
+      "discovered_at": "2026-10-06T06:19:51.741684+00:00"
+    },
+    {
+      "id": "mb:4a8bf5a0-afcd-44be-8fd4-dea0ec48456c",
+      "artist": "Morphine",
+      "title": "Patience",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4a8bf5a0-afcd-44be-8fd4-dea0ec48456c"
+      },
+      "discovered_at": "2026-10-06T06:19:51.741744+00:00"
+    },
+    {
+      "id": "mb:980f8d2b-6fa4-46b3-a230-81c69be14221",
+      "artist": "Morphine",
+      "title": "Moons of Jupiter",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/980f8d2b-6fa4-46b3-a230-81c69be14221"
+      },
+      "discovered_at": "2026-10-06T06:19:51.741726+00:00"
+    },
+    {
+      "id": "mb:4885733d-6806-4fd8-a986-1c59b6050ded",
+      "artist": "Morphine",
+      "title": "Justine",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4885733d-6806-4fd8-a986-1c59b6050ded"
+      },
+      "discovered_at": "2026-10-06T06:19:51.741695+00:00"
+    },
+    {
+      "id": "mb:d491a707-8c06-4a0e-bf5c-dcbc01a86da7",
+      "artist": "Morphine",
+      "title": "Cocoon",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d491a707-8c06-4a0e-bf5c-dcbc01a86da7"
+      },
+      "discovered_at": "2026-10-06T06:19:51.741650+00:00"
+    },
+    {
+      "id": "mb:f14535e6-2100-478c-b40c-63740d16e8f0",
+      "artist": "Julie Ant",
+      "title": "turnista x sempre",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f14535e6-2100-478c-b40c-63740d16e8f0"
+      },
+      "discovered_at": "2026-11-27T08:28:36.043192+00:00"
+    },
+    {
+      "id": "mb:b4f08fb2-4509-4c94-a962-84c4969a9c09",
+      "artist": "Julie Ant",
+      "title": "sirat",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b4f08fb2-4509-4c94-a962-84c4969a9c09"
+      },
+      "discovered_at": "2026-11-27T08:28:36.043201+00:00"
+    },
+    {
+      "id": "mb:666b076c-8f24-40f6-8a83-57ba8509b283",
+      "artist": "Julie Ant",
+      "title": "senza retorica",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/666b076c-8f24-40f6-8a83-57ba8509b283"
+      },
+      "discovered_at": "2026-11-27T08:28:36.043183+00:00"
+    },
     {
       "id": "mb:2f21a66d-d1f2-463c-8975-c21912c0708a",
       "artist": "Andrew Bayer feat. Ane Brun",
@@ -17567,6 +18205,28 @@
       "discovered_at": "2026-11-13T06:43:18.265593+00:00"
     },
     {
+      "id": "mb:fcca44ed-e4af-4ac6-a246-53136cc0c2f9",
+      "artist": "Pet Cop",
+      "title": "Youth Pastor",
+      "original_release_date": "2026-10-30",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/fcca44ed-e4af-4ac6-a246-53136cc0c2f9"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936342+00:00"
+    },
+    {
       "id": "mb:72759169-d754-43b5-8e96-6a87c18231a1",
       "artist": "Nickelback",
       "title": "Technicolor Steamboat",
@@ -25553,6 +26213,182 @@
       "discovered_at": "2026-10-12T05:56:54.898624+00:00"
     },
     {
+      "id": "mb:4c6bfca0-17e7-405b-8219-cc28a9604a3e",
+      "artist": "Pet Fox",
+      "title": "Redo Everything",
+      "original_release_date": "2026-10-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4c6bfca0-17e7-405b-8219-cc28a9604a3e"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936400+00:00"
+    },
+    {
+      "id": "mb:945a00d3-9973-4104-a6f6-ca1bbd81b52e",
+      "artist": "Pet Fox",
+      "title": "My Only Virtue",
+      "original_release_date": "2026-10-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/945a00d3-9973-4104-a6f6-ca1bbd81b52e"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936392+00:00"
+    },
+    {
+      "id": "mb:db483946-e475-4222-a298-66c7d582f184",
+      "artist": "Pet Fox",
+      "title": "Moving Along",
+      "original_release_date": "2026-10-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/db483946-e475-4222-a298-66c7d582f184"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936326+00:00"
+    },
+    {
+      "id": "mb:647291b9-8af7-48b0-a620-d5921b8dd3f5",
+      "artist": "Pet Fox",
+      "title": "Leveled Out",
+      "original_release_date": "2026-10-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/647291b9-8af7-48b0-a620-d5921b8dd3f5"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936408+00:00"
+    },
+    {
+      "id": "mb:6bd53f33-e303-4bc1-a5ae-8ea5ba3b7ced",
+      "artist": "Pet Fox",
+      "title": "I'll Wait",
+      "original_release_date": "2026-10-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6bd53f33-e303-4bc1-a5ae-8ea5ba3b7ced"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936334+00:00"
+    },
+    {
+      "id": "mb:7c03e857-299b-4b79-a69b-4f67f71e9791",
+      "artist": "Pet Fox",
+      "title": "Holding On",
+      "original_release_date": "2026-10-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7c03e857-299b-4b79-a69b-4f67f71e9791"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936430+00:00"
+    },
+    {
+      "id": "mb:347566c7-b0be-4f5f-9004-47ed033948fa",
+      "artist": "Pet Fox",
+      "title": "For Sale",
+      "original_release_date": "2026-10-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/347566c7-b0be-4f5f-9004-47ed033948fa"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936422+00:00"
+    },
+    {
+      "id": "mb:a77cc7da-5909-499e-8b4a-fd4d2e3b9a13",
+      "artist": "Pet Fox",
+      "title": "Avoidant",
+      "original_release_date": "2026-10-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a77cc7da-5909-499e-8b4a-fd4d2e3b9a13"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936415+00:00"
+    },
+    {
       "id": "mb:869f4df1-df27-433c-a643-6c9a213c268f",
       "artist": "Perfect Outfit",
       "title": "Anytime Exists",
@@ -29401,6 +30237,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/4929304f-02ce-430b-a63f-edcc161e7086"
       },
       "discovered_at": "2026-09-27T21:21:24.249400+00:00"
+    },
+    {
+      "id": "mb:6d033b8e-8339-4eb0-b1c9-501fecc49d43",
+      "artist": "Allie X",
+      "title": "Midnight for the Masses",
+      "original_release_date": "2026-10-23",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6d033b8e-8339-4eb0-b1c9-501fecc49d43"
+      },
+      "discovered_at": "2026-12-04T07:55:25.607338+00:00"
     },
     {
       "id": "mb:8154b65a-7c6d-4e9d-8ad1-6a4dc3ec3c3a",
@@ -38212,6 +39070,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/b7dd5f83-09bd-4c96-a751-ac05412b49dc"
       },
       "discovered_at": "2026-11-20T20:16:01.920406+00:00"
+    },
+    {
+      "id": "mb:83b5211d-e8ee-4b34-a49b-8af2cd14ec81",
+      "artist": "Allie X",
+      "title": "Presentation Destination",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/83b5211d-e8ee-4b34-a49b-8af2cd14ec81"
+      },
+      "discovered_at": "2026-12-04T07:55:25.607366+00:00"
     },
     {
       "id": "mb:710a2357-f769-4c22-88d2-4ed4838ccf43",
@@ -69938,6 +70818,50 @@
         "musicbrainz": "https://musicbrainz.org/recording/560ee73c-2a78-46da-aea8-a60dca5fc892"
       },
       "discovered_at": "2026-10-13T00:39:24.735020+00:00"
+    },
+    {
+      "id": "mb:e429d946-29e8-4f23-b871-13e74f34c0c1",
+      "artist": "Brother Bird",
+      "title": "Evaporate",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e429d946-29e8-4f23-b871-13e74f34c0c1"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499350+00:00"
+    },
+    {
+      "id": "mb:89c12ba7-71f0-4640-aa67-dd1c6f81f88a",
+      "artist": "Brother Bird",
+      "title": "Chameleon",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/89c12ba7-71f0-4640-aa67-dd1c6f81f88a"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499360+00:00"
     },
     {
       "id": "mb:9e4070ab-ba3d-4510-bbad-da32545a9905",
@@ -107697,6 +108621,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/12b37b36-2e5c-4eb3-b882-948a7b9964df"
       },
       "discovered_at": "2026-11-08T13:23:51.219056+00:00"
+    },
+    {
+      "id": "mb:0f07b138-512c-4a75-8ea5-c2725cecde7d",
+      "artist": "Pet Fox",
+      "title": "Balance",
+      "original_release_date": "2026-09-01",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0f07b138-512c-4a75-8ea5-c2725cecde7d"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936318+00:00"
     },
     {
       "id": "mb:2d410aa8-4835-4724-a143-7e704246d049",
@@ -312673,6 +313619,28 @@
       "discovered_at": "2026-10-22T11:51:17.056997+00:00"
     },
     {
+      "id": "mb:11a6f078-6ed8-4257-bd91-a05bd340a521",
+      "artist": "Summer's Brother",
+      "title": "Solid Ground",
+      "original_release_date": "2026-05-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/11a6f078-6ed8-4257-bd91-a05bd340a521"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499284+00:00"
+    },
+    {
       "id": "mb:bc8206dc-0b23-41ef-a8bb-1276e3d7bb59",
       "artist": "Rostam feat. Clairo",
       "title": "Hardy",
@@ -321429,6 +322397,28 @@
       "discovered_at": "2026-09-27T12:01:23.590022+00:00"
     },
     {
+      "id": "mb:7c7e6a86-16ef-4f66-b568-d05a6a582428",
+      "artist": "Brother Wallace",
+      "title": "You’re the Man",
+      "original_release_date": "2026-05-08",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7c7e6a86-16ef-4f66-b568-d05a6a582428"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499485+00:00"
+    },
+    {
       "id": "mb:e3b108ff-ac60-4d31-8594-20d73c03cfa1",
       "artist": "Brother Wallace",
       "title": "Who’s That?",
@@ -321473,6 +322463,28 @@
       "discovered_at": "2026-10-13T00:39:24.734921+00:00"
     },
     {
+      "id": "mb:486d210c-52df-4f78-be77-36b9cdac405f",
+      "artist": "Brother Wallace",
+      "title": "No God in This Town",
+      "original_release_date": "2026-05-08",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/486d210c-52df-4f78-be77-36b9cdac405f"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499458+00:00"
+    },
+    {
       "id": "mb:51449fc0-0474-4f8c-83bc-5341d8beb588",
       "artist": "Brother Wallace",
       "title": "Jealous",
@@ -321495,6 +322507,28 @@
       "discovered_at": "2026-10-13T00:39:24.735055+00:00"
     },
     {
+      "id": "mb:fe4ced93-d33c-409d-8b0e-d4d9a4f6bf4a",
+      "artist": "Brother Wallace",
+      "title": "Hope of Fools",
+      "original_release_date": "2026-05-08",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/fe4ced93-d33c-409d-8b0e-d4d9a4f6bf4a"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499467+00:00"
+    },
+    {
       "id": "mb:8efc5b85-13a1-4284-bd2e-a7e72301fa50",
       "artist": "Brother Wallace",
       "title": "Gone With the Wind",
@@ -321515,6 +322549,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/8efc5b85-13a1-4284-bd2e-a7e72301fa50"
       },
       "discovered_at": "2026-10-13T00:39:24.735063+00:00"
+    },
+    {
+      "id": "mb:570aa9e4-fecb-44a4-aacc-ab25d5c1b128",
+      "artist": "Brother Wallace",
+      "title": "Electric Love",
+      "original_release_date": "2026-05-08",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/570aa9e4-fecb-44a4-aacc-ab25d5c1b128"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499447+00:00"
     },
     {
       "id": "mb:b7b7f582-ffc6-4d67-b3f5-3e81670336a0",
@@ -327149,6 +328205,28 @@
       "discovered_at": "2026-10-13T00:39:24.735013+00:00"
     },
     {
+      "id": "mb:5fddb52c-959c-48d6-8a52-2f0a9a304e6f",
+      "artist": "Younger Brother",
+      "title": "Ticking in the Attic",
+      "original_release_date": "2026-05-01",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5fddb52c-959c-48d6-8a52-2f0a9a304e6f"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499428+00:00"
+    },
+    {
       "id": "mb:8ddb85b2-c5f0-499c-ba5e-8d81afd64ce7",
       "artist": "Younger Brother",
       "title": "Tetrachromat",
@@ -327169,6 +328247,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/8ddb85b2-c5f0-499c-ba5e-8d81afd64ce7"
       },
       "discovered_at": "2026-10-13T00:39:24.735005+00:00"
+    },
+    {
+      "id": "mb:94c2c1f3-f342-48ea-b4fc-f33afec27eba",
+      "artist": "Younger Brother",
+      "title": "Caravanserai",
+      "original_release_date": "2026-05-01",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/94c2c1f3-f342-48ea-b4fc-f33afec27eba"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499437+00:00"
     },
     {
       "id": "mb:f416faa6-f8b2-4918-b134-86cb362842dc",
@@ -376474,6 +377574,28 @@
       "discovered_at": "2026-10-05T14:37:04.689400+00:00"
     },
     {
+      "id": "mb:666a30f5-7ad0-4d40-9449-20b9333b3b08",
+      "artist": "Brother Cane",
+      "title": "Your Cross to Bear",
+      "original_release_date": "2026-04-17",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/666a30f5-7ad0-4d40-9449-20b9333b3b08"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499370+00:00"
+    },
+    {
       "id": "mb:6c6607ac-49df-45d5-8a1f-43df9ee575bd",
       "artist": "Brother Cane",
       "title": "Take a Chance",
@@ -409646,6 +410768,204 @@
       "discovered_at": "2026-09-30T12:33:57.564590+00:00"
     },
     {
+      "id": "mb:8a0b2dc4-1ac5-4d43-82d5-841bb78bce66",
+      "artist": "PET NEEDS",
+      "title": "Tour Worn",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8a0b2dc4-1ac5-4d43-82d5-841bb78bce66"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936360+00:00"
+    },
+    {
+      "id": "mb:b3bf19a4-bf92-4bc2-b24a-4e2e53abdd15",
+      "artist": "PET NEEDS",
+      "title": "Top Score",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b3bf19a4-bf92-4bc2-b24a-4e2e53abdd15"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936367+00:00"
+    },
+    {
+      "id": "mb:c8250664-d4c4-4662-86c4-0e65048ca883",
+      "artist": "PET NEEDS",
+      "title": "The Wardrobe Song",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c8250664-d4c4-4662-86c4-0e65048ca883"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936352+00:00"
+    },
+    {
+      "id": "mb:1e6b9adb-85e9-450d-9fdf-22eac2e09ff5",
+      "artist": "PET NEEDS",
+      "title": "Party With a Hard T",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1e6b9adb-85e9-450d-9fdf-22eac2e09ff5"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936194+00:00"
+    },
+    {
+      "id": "mb:84c2eecf-2ed1-4e2c-ae92-65dfb32c8f52",
+      "artist": "PET NEEDS",
+      "title": "Paintballs",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/84c2eecf-2ed1-4e2c-ae92-65dfb32c8f52"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936260+00:00"
+    },
+    {
+      "id": "mb:a1f6b0fc-1000-49a3-a320-7d17c2586519",
+      "artist": "PET NEEDS",
+      "title": "Listening",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a1f6b0fc-1000-49a3-a320-7d17c2586519"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936252+00:00"
+    },
+    {
+      "id": "mb:6ec38ffa-20a0-4741-8fb3-fdb9d2ec918b",
+      "artist": "PET NEEDS",
+      "title": "Hey You Hey You (Are You Are You OK OK?)",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6ec38ffa-20a0-4741-8fb3-fdb9d2ec918b"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936234+00:00"
+    },
+    {
+      "id": "mb:2df97d4d-eff7-470b-adcf-2a966b716a34",
+      "artist": "PET NEEDS",
+      "title": "Ducklings",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2df97d4d-eff7-470b-adcf-2a966b716a34"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936244+00:00"
+    },
+    {
+      "id": "mb:afeec9a9-4748-43ab-9390-8a20055ade07",
+      "artist": "PET NEEDS",
+      "title": "Can We Get This Straight?",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/afeec9a9-4748-43ab-9390-8a20055ade07"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936275+00:00"
+    },
+    {
       "id": "mb:fed43da5-1ee0-49c1-a47a-ff0ea74c4cc8",
       "artist": "Paperwhite & RIMENY",
       "title": "Hyperlight",
@@ -417059,6 +418379,94 @@
         "musicbrainz": "https://musicbrainz.org/recording/e3e36047-70e3-42c5-9a85-2051ce1d568a"
       },
       "discovered_at": "2026-10-06T06:19:24.672309+00:00"
+    },
+    {
+      "id": "mb:56156ea2-82f9-4d62-a9af-ebe92ab24f9d",
+      "artist": "Alpha Pet",
+      "title": "Wow",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/56156ea2-82f9-4d62-a9af-ebe92ab24f9d"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936308+00:00"
+    },
+    {
+      "id": "mb:6ad63b62-7546-448b-9743-3b1c139a212d",
+      "artist": "Alpha Pet",
+      "title": "Time",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6ad63b62-7546-448b-9743-3b1c139a212d"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936292+00:00"
+    },
+    {
+      "id": "mb:4df8403d-0fd4-4155-889d-c402daea657d",
+      "artist": "Alpha Pet",
+      "title": "Mind vs Evolution",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4df8403d-0fd4-4155-889d-c402daea657d"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936301+00:00"
+    },
+    {
+      "id": "mb:ba335038-fd66-4f2f-a2e3-0af17768aba0",
+      "artist": "Alpha Pet",
+      "title": "Mall of Death",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ba335038-fd66-4f2f-a2e3-0af17768aba0"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936385+00:00"
     },
     {
       "id": "mb:4fadf811-f65a-493c-b538-8e2f2c14a852",
@@ -444964,6 +446372,72 @@
       "discovered_at": "2026-10-13T00:39:24.735034+00:00"
     },
     {
+      "id": "mb:decf0385-bbe7-48b6-ab43-9a034857c4bd",
+      "artist": "Brother Culture",
+      "title": "Jah Well",
+      "original_release_date": "2026-03-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/decf0385-bbe7-48b6-ab43-9a034857c4bd"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499379+00:00"
+    },
+    {
+      "id": "mb:644d5535-c6ba-42b3-afd6-158a797bc745",
+      "artist": "Brother Culture",
+      "title": "International Dance",
+      "original_release_date": "2026-03-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/644d5535-c6ba-42b3-afd6-158a797bc745"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499416+00:00"
+    },
+    {
+      "id": "mb:758b4123-674c-438d-a1e6-bd8a0d5638f1",
+      "artist": "Brother Culture",
+      "title": "History Session",
+      "original_release_date": "2026-03-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/758b4123-674c-438d-a1e6-bd8a0d5638f1"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499389+00:00"
+    },
+    {
       "id": "mb:325ef0b7-a58f-4e6c-b496-bc8453f5f029",
       "artist": "Brother Culture",
       "title": "Dubplate King",
@@ -445006,6 +446480,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/eca224b1-85bc-4c6f-9fc3-518d6bdcdcb4"
       },
       "discovered_at": "2026-10-13T00:39:24.734945+00:00"
+    },
+    {
+      "id": "mb:f5d0eb3c-a444-402b-ba1a-a43361ebf95e",
+      "artist": "Brother Culture",
+      "title": "Behold The Dub",
+      "original_release_date": "2026-03-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f5d0eb3c-a444-402b-ba1a-a43361ebf95e"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499399+00:00"
     },
     {
       "id": "mb:5e293c64-8247-4cb8-9072-668b40ad62ae",
@@ -558566,6 +560062,72 @@
       "discovered_at": "2026-09-25T21:32:06.194438+00:00"
     },
     {
+      "id": "mb:62a9aad8-d5d0-4cfd-9c2d-7273daeec051",
+      "artist": "Brother Jon",
+      "title": "To Look At All Things With Love",
+      "original_release_date": "2026-01-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/62a9aad8-d5d0-4cfd-9c2d-7273daeec051"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499317+00:00"
+    },
+    {
+      "id": "mb:dde36818-651b-4d9e-a4e1-61c385184034",
+      "artist": "Brother Jon",
+      "title": "My Station Will Be Changed After While",
+      "original_release_date": "2026-01-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/dde36818-651b-4d9e-a4e1-61c385184034"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499341+00:00"
+    },
+    {
+      "id": "mb:a61e285e-4bac-4794-a445-8c118fd19f98",
+      "artist": "Brother Jon",
+      "title": "Edgewood",
+      "original_release_date": "2026-01-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a61e285e-4bac-4794-a445-8c118fd19f98"
+      },
+      "discovered_at": "2026-12-04T07:55:54.499327+00:00"
+    },
+    {
       "id": "mb:0c2c7acc-5153-4ed5-aba1-687bf1deed27",
       "artist": "Band of Horses",
       "title": "(Biding Time Is a) Boat to Row",
@@ -573688,6 +575250,50 @@
       "discovered_at": "2026-10-02T22:13:26.737639+00:00"
     },
     {
+      "id": "mb:5cf39445-a27d-4fad-a10d-d65540dde93b",
+      "artist": "Pet Deity",
+      "title": "Patient for Your Ear",
+      "original_release_date": "2026",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5cf39445-a27d-4fad-a10d-d65540dde93b"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936377+00:00"
+    },
+    {
+      "id": "mb:13cf5747-978c-419e-a8e2-14f75ba7b638",
+      "artist": "Pet Deity",
+      "title": "Dogma",
+      "original_release_date": "2026",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/13cf5747-978c-419e-a8e2-14f75ba7b638"
+      },
+      "discovered_at": "2026-12-04T07:55:27.936285+00:00"
+    },
+    {
       "id": "mb:29ba457e-288b-4d31-9b01-3f2135050c0b",
       "artist": "Oscar Blue",
       "title": "Where We Left Off",
@@ -584092,656 +585698,18 @@
         "musicbrainz": "https://musicbrainz.org/recording/9c8edbc6-54eb-4464-9663-9c293c8b8458"
       },
       "discovered_at": "2026-10-04T12:20:41.004464+00:00"
-    },
-    {
-      "id": "mb:04d98d75-e5ab-4fef-b136-6d77bbee70eb",
-      "artist": "yeule",
-      "title": "Tatu",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/04d98d75-e5ab-4fef-b136-6d77bbee70eb"
-      },
-      "discovered_at": "2026-11-23T07:35:31.906327+00:00"
-    },
-    {
-      "id": "mb:f15a9c0e-d1b8-4993-aaf3-11ec340718f6",
-      "artist": "yeule",
-      "title": "Lovepill",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/f15a9c0e-d1b8-4993-aaf3-11ec340718f6"
-      },
-      "discovered_at": "2026-11-23T07:35:31.906361+00:00"
-    },
-    {
-      "id": "mb:2a60ce4c-0e03-452b-888a-d765b35695a5",
-      "artist": "yeule",
-      "title": "Fake Plastic",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/2a60ce4c-0e03-452b-888a-d765b35695a5"
-      },
-      "discovered_at": "2026-11-23T07:35:31.906351+00:00"
-    },
-    {
-      "id": "mb:0206cf3d-214c-4329-8a0d-595dc6135e5d",
-      "artist": "yeule",
-      "title": "Click",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/0206cf3d-214c-4329-8a0d-595dc6135e5d"
-      },
-      "discovered_at": "2026-11-23T07:35:31.906297+00:00"
-    },
-    {
-      "id": "mb:0eb37678-457c-4d57-b8fa-cafd3a124536",
-      "artist": "Why Patterns",
-      "title": "Violence",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/0eb37678-457c-4d57-b8fa-cafd3a124536"
-      },
-      "discovered_at": "2026-10-15T04:37:17.350127+00:00"
-    },
-    {
-      "id": "mb:4d697c0c-ff6a-45cd-972c-816982aeccea",
-      "artist": "Why Patterns",
-      "title": "Unicycle Emptiness",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/4d697c0c-ff6a-45cd-972c-816982aeccea"
-      },
-      "discovered_at": "2026-10-15T04:37:17.350095+00:00"
-    },
-    {
-      "id": "mb:eeb6c64f-017a-40d0-bfb1-8251d75e5eec",
-      "artist": "Why Patterns",
-      "title": "Love Me Tender",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/eeb6c64f-017a-40d0-bfb1-8251d75e5eec"
-      },
-      "discovered_at": "2026-10-15T04:37:17.350136+00:00"
-    },
-    {
-      "id": "mb:a68fff8d-6c5f-4b9b-a701-6a255bb4b22a",
-      "artist": "Why Patterns",
-      "title": "Hotwheels sisyphus",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/a68fff8d-6c5f-4b9b-a701-6a255bb4b22a"
-      },
-      "discovered_at": "2026-10-15T04:37:17.350104+00:00"
-    },
-    {
-      "id": "mb:9172b339-eb40-49a9-9053-e4695dd568dd",
-      "artist": "Why Patterns",
-      "title": "Hoch Hech",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/9172b339-eb40-49a9-9053-e4695dd568dd"
-      },
-      "discovered_at": "2026-10-15T04:37:17.350120+00:00"
-    },
-    {
-      "id": "mb:ee1288d9-11eb-49dd-a629-545752196e4f",
-      "artist": "Why Patterns",
-      "title": "Comic Sans",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/ee1288d9-11eb-49dd-a629-545752196e4f"
-      },
-      "discovered_at": "2026-10-15T04:37:17.350112+00:00"
-    },
-    {
-      "id": "mb:7405c2a0-63fd-42d5-ab94-a2f687b31c34",
-      "artist": "SOAK",
-      "title": "woodstock",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/7405c2a0-63fd-42d5-ab94-a2f687b31c34"
-      },
-      "discovered_at": "2026-12-03T07:15:25.464422+00:00"
-    },
-    {
-      "id": "mb:e02c7896-da52-4fe8-9e42-37a03bd22e20",
-      "artist": "SOAK",
-      "title": "subaru",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/e02c7896-da52-4fe8-9e42-37a03bd22e20"
-      },
-      "discovered_at": "2026-12-03T07:15:25.464397+00:00"
-    },
-    {
-      "id": "mb:e4a0fc71-fdef-4659-bd75-9133d856bd8c",
-      "artist": "SOAK",
-      "title": "speed",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/e4a0fc71-fdef-4659-bd75-9133d856bd8c"
-      },
-      "discovered_at": "2026-12-03T07:15:25.464478+00:00"
-    },
-    {
-      "id": "mb:f8139efd-b162-44f8-a76e-984a557436c4",
-      "artist": "SOAK",
-      "title": "minus 3",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/f8139efd-b162-44f8-a76e-984a557436c4"
-      },
-      "discovered_at": "2026-12-03T07:15:25.464385+00:00"
-    },
-    {
-      "id": "mb:a9679d4c-f6fe-4155-b403-4d0785a2f376",
-      "artist": "SOAK",
-      "title": "death valley fridge magnet",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/a9679d4c-f6fe-4155-b403-4d0785a2f376"
-      },
-      "discovered_at": "2026-12-03T07:15:25.464412+00:00"
-    },
-    {
-      "id": "mb:ccaed083-8d54-4193-9639-fa288677185d",
-      "artist": "SOAK",
-      "title": "closing down",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/ccaed083-8d54-4193-9639-fa288677185d"
-      },
-      "discovered_at": "2026-12-03T07:15:25.464469+00:00"
-    },
-    {
-      "id": "mb:ced5e7b7-2dd0-49af-adda-ee384bb55d63",
-      "artist": "SOAK",
-      "title": "backroads",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/ced5e7b7-2dd0-49af-adda-ee384bb55d63"
-      },
-      "discovered_at": "2026-12-03T07:15:25.464488+00:00"
-    },
-    {
-      "id": "mb:cb59b83a-30b0-4592-9c69-2d1936498fe8",
-      "artist": "Self Esteem & Moonchild Sanelly",
-      "title": "In Plain Sight",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/cb59b83a-30b0-4592-9c69-2d1936498fe8"
-      },
-      "discovered_at": "2026-10-27T12:12:04.882681+00:00"
-    },
-    {
-      "id": "mb:36b7ba63-ad9f-4be9-94ad-e2c76666aea6",
-      "artist": "Morphine",
-      "title": "Wig",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/36b7ba63-ad9f-4be9-94ad-e2c76666aea6"
-      },
-      "discovered_at": "2026-10-06T06:19:51.741735+00:00"
-    },
-    {
-      "id": "mb:9e18a654-b738-4dfd-ac1a-355c1e89753a",
-      "artist": "Morphine",
-      "title": "Tomorrow",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/9e18a654-b738-4dfd-ac1a-355c1e89753a"
-      },
-      "discovered_at": "2026-10-06T06:19:51.741715+00:00"
-    },
-    {
-      "id": "mb:896275f3-4050-430c-9ae5-62b04f888b7c",
-      "artist": "Morphine",
-      "title": "Spaceman Charm",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/896275f3-4050-430c-9ae5-62b04f888b7c"
-      },
-      "discovered_at": "2026-10-06T06:19:51.741706+00:00"
-    },
-    {
-      "id": "mb:655c2f96-7388-4eec-952e-129076892edf",
-      "artist": "Morphine",
-      "title": "Pretty Face",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/655c2f96-7388-4eec-952e-129076892edf"
-      },
-      "discovered_at": "2026-10-06T06:19:51.741684+00:00"
-    },
-    {
-      "id": "mb:4a8bf5a0-afcd-44be-8fd4-dea0ec48456c",
-      "artist": "Morphine",
-      "title": "Patience",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/4a8bf5a0-afcd-44be-8fd4-dea0ec48456c"
-      },
-      "discovered_at": "2026-10-06T06:19:51.741744+00:00"
-    },
-    {
-      "id": "mb:980f8d2b-6fa4-46b3-a230-81c69be14221",
-      "artist": "Morphine",
-      "title": "Moons of Jupiter",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/980f8d2b-6fa4-46b3-a230-81c69be14221"
-      },
-      "discovered_at": "2026-10-06T06:19:51.741726+00:00"
-    },
-    {
-      "id": "mb:4885733d-6806-4fd8-a986-1c59b6050ded",
-      "artist": "Morphine",
-      "title": "Justine",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/4885733d-6806-4fd8-a986-1c59b6050ded"
-      },
-      "discovered_at": "2026-10-06T06:19:51.741695+00:00"
-    },
-    {
-      "id": "mb:d491a707-8c06-4a0e-bf5c-dcbc01a86da7",
-      "artist": "Morphine",
-      "title": "Cocoon",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/d491a707-8c06-4a0e-bf5c-dcbc01a86da7"
-      },
-      "discovered_at": "2026-10-06T06:19:51.741650+00:00"
-    },
-    {
-      "id": "mb:f14535e6-2100-478c-b40c-63740d16e8f0",
-      "artist": "Julie Ant",
-      "title": "turnista x sempre",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/f14535e6-2100-478c-b40c-63740d16e8f0"
-      },
-      "discovered_at": "2026-11-27T08:28:36.043192+00:00"
-    },
-    {
-      "id": "mb:b4f08fb2-4509-4c94-a962-84c4969a9c09",
-      "artist": "Julie Ant",
-      "title": "sirat",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/b4f08fb2-4509-4c94-a962-84c4969a9c09"
-      },
-      "discovered_at": "2026-11-27T08:28:36.043201+00:00"
-    },
-    {
-      "id": "mb:666b076c-8f24-40f6-8a83-57ba8509b283",
-      "artist": "Julie Ant",
-      "title": "senza retorica",
-      "original_release_date": "2026-12-04",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/666b076c-8f24-40f6-8a83-57ba8509b283"
-      },
-      "discovered_at": "2026-11-27T08:28:36.043183+00:00"
     }
   ],
   "stats": {
-    "total": 26572,
-    "released": 26439,
-    "upcoming": 133,
-    "pending": 14664,
+    "total": 26616,
+    "released": 26512,
+    "upcoming": 104,
+    "pending": 14685,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 11775,
+    "review_queue": 11827,
     "discarded": 0,
-    "louder_yes": 14771,
-    "review": 11801
+    "louder_yes": 14773,
+    "review": 11843
   }
 }
