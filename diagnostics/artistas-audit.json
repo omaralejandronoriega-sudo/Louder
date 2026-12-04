@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T06:53:25.435865+00:00",
+  "generated_at": "2026-12-04T17:23:59.096178+00:00",
   "source_updates": {
-    "artists": "2026-12-04T06:53:19.884636Z",
-    "galleries": "2026-12-03T20:03:53.757414+00:00",
-    "album_art": "2026-12-03T18:49:03.552915+00:00"
+    "artists": "2026-12-04T17:23:53.355140Z",
+    "galleries": "2026-12-04T10:19:03.150691+00:00",
+    "album_art": "2026-12-04T09:57:25.561170+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-04T06:53:19.884636Z"
+      "merged_at": "2026-12-04T17:23:53.355140Z"
     }
   },
   "profile_enrichment": {
@@ -73,8 +73,8 @@
     "gallery_checked": 7864,
     "gallery_checked_pct": 99.23,
     "gallery_with_images": 7040,
-    "with_social": 4761,
-    "with_genre": 3918,
+    "with_social": 4760,
+    "with_genre": 3917,
     "with_related": 1599
   },
   "tracks": {
@@ -399,6 +399,41 @@
       "profile_complete": false
     },
     {
+      "name": "No Ceremony",
+      "slug": "no-ceremony",
+      "plays": 76,
+      "first_played": "29 jul 2012",
+      "last_played": "4 dic 2026 · 07:24",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming_live"
+      ],
+      "tracks": 4,
+      "tracks_with_artwork": 4,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Pale Honey",
       "slug": "pale-honey",
       "plays": 76,
@@ -422,41 +457,6 @@
       "bio_source": "",
       "gallery_checked": true,
       "gallery_images": 4,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "No Ceremony",
-      "slug": "no-ceremony",
-      "plays": 75,
-      "first_played": "29 jul 2012",
-      "last_played": "28 nov 2026 · 15:59",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming_live"
-      ],
-      "tracks": 4,
-      "tracks_with_artwork": 4,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
       "has_social": true,
       "has_genre": true,
       "related": 10,
@@ -529,6 +529,42 @@
       "gallery_images": 1,
       "has_social": true,
       "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "The London Suede",
+      "slug": "the-london-suede",
+      "plays": 71,
+      "first_played": "17 jul 2022",
+      "last_played": "4 dic 2026 · 04:05",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 2,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": false,
+      "has_genre": false,
       "related": 10,
       "missing_core": [
         "bio"
@@ -631,42 +667,6 @@
       "gallery_images": 1,
       "has_social": true,
       "has_genre": true,
-      "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The London Suede",
-      "slug": "the-london-suede",
-      "plays": 70,
-      "first_played": "17 jul 2022",
-      "last_played": "2 dic 2026 · 11:05",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": false,
-      "has_genre": false,
       "related": 10,
       "missing_core": [
         "bio"
@@ -1271,9 +1271,9 @@
     {
       "name": "Primal Scream/George Drakoulias/David Bianco",
       "slug": "primal-scream-george-drakoulias-david-bianco",
-      "plays": 55,
+      "plays": 56,
       "first_played": "15 jul 2022",
-      "last_played": "3 dic 2026 · 13:02",
+      "last_played": "4 dic 2026 · 09:47",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -1444,9 +1444,9 @@
     {
       "name": "Nick Murphy / Chet Faker/BANKS",
       "slug": "nick-murphy-chet-faker-banks",
-      "plays": 52,
+      "plays": 53,
       "first_played": "25 jul 2022",
-      "last_played": "3 dic 2026 · 09:30",
+      "last_played": "4 dic 2026 · 04:24",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -3817,9 +3817,9 @@
     {
       "name": "Primal Scream/George Drakoulias/David Bianco",
       "slug": "primal-scream-george-drakoulias-david-bianco",
-      "plays": 55,
+      "plays": 56,
       "first_played": "15 jul 2022",
-      "last_played": "3 dic 2026 · 13:02",
+      "last_played": "4 dic 2026 · 09:47",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -3888,9 +3888,9 @@
     {
       "name": "Nick Murphy / Chet Faker/BANKS",
       "slug": "nick-murphy-chet-faker-banks",
-      "plays": 52,
+      "plays": 53,
       "first_played": "25 jul 2022",
-      "last_played": "3 dic 2026 · 09:30",
+      "last_played": "4 dic 2026 · 04:24",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -5218,6 +5218,43 @@
       "profile_complete": false
     },
     {
+      "name": "Yannis & The Yaw/Tony Allen/Yannis",
+      "slug": "yannis-the-yaw-tony-allen-yannis",
+      "plays": 25,
+      "first_played": "15 mar 2025",
+      "last_played": "4 dic 2026 · 02:43",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Iron & Wine/Fiona Apple",
       "slug": "iron-wine-fiona-apple",
       "plays": 24,
@@ -5434,26 +5471,24 @@
       "profile_complete": false
     },
     {
-      "name": "Yannis & The Yaw/Tony Allen/Yannis",
-      "slug": "yannis-the-yaw-tony-allen-yannis",
+      "name": "The Youth Play",
+      "slug": "the-youth-play",
       "plays": 24,
-      "first_played": "15 mar 2025",
-      "last_played": "25 nov 2026 · 20:57",
-      "catalog_status": "programmed_history",
+      "first_played": "22 sep 2026",
+      "last_played": "4 dic 2026 · 01:30",
+      "catalog_status": "live_only",
       "sources": [
-        "megaseg",
-        "yesstreaming",
         "yesstreaming_live"
       ],
       "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
       "tracks_in_otras": 1,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
       "bio_source": "",
-      "gallery_checked": true,
+      "gallery_checked": false,
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
@@ -5463,7 +5498,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "not_found",
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5721,41 +5756,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Youth Play",
-      "slug": "the-youth-play",
-      "plays": 23,
-      "first_played": "22 sep 2026",
-      "last_played": "2 dic 2026 · 15:53",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6266,6 +6266,41 @@
       "profile_complete": false
     },
     {
+      "name": "Internet Cafe",
+      "slug": "internet-cafe",
+      "plays": 21,
+      "first_played": "19 sep 2026",
+      "last_played": "4 dic 2026 · 11:08",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "JJerome87, alt-J",
       "slug": "jjerome87-alt-j",
       "plays": 21,
@@ -6439,41 +6474,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Internet Cafe",
-      "slug": "internet-cafe",
-      "plays": 20,
-      "first_played": "19 sep 2026",
-      "last_played": "3 dic 2026 · 01:00",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -7086,6 +7086,41 @@
       "profile_complete": false
     },
     {
+      "name": "The Klittens",
+      "slug": "the-klittens",
+      "plays": 19,
+      "first_played": "22 sep 2026",
+      "last_played": "4 dic 2026 · 01:37",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The Novellos",
       "slug": "the-novellos",
       "plays": 19,
@@ -7120,20 +7155,20 @@
       "profile_complete": false
     },
     {
-      "name": "Water Moccasins",
-      "slug": "water-moccasins",
+      "name": "WARFIELD, The KVB",
+      "slug": "warfield-the-kvb",
       "plays": 19,
-      "first_played": "28 mar 2013",
-      "last_played": "1 feb 2014 · 23:59",
-      "catalog_status": "wp_draft",
+      "first_played": "13 sep 2026",
+      "last_played": "4 dic 2026 · 03:06",
+      "catalog_status": "",
       "sources": [
         "wp_db",
-        "lastfm"
+        "yesstreaming_live"
       ],
       "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -7142,7 +7177,7 @@
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
-      "related": 0,
+      "related": 2,
       "missing_core": [
         "image",
         "bio"
@@ -7156,45 +7191,11 @@
       "profile_complete": false
     },
     {
-      "name": "Celista",
-      "slug": "celista",
-      "plays": 18,
-      "first_played": "14 jul 2012",
-      "last_played": "12 mar 2013 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": true,
-      "bio_source": "gallery_en",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "image"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Coast Jumper",
-      "slug": "coast-jumper",
-      "plays": 18,
-      "first_played": "22 jul 2012",
-      "last_played": "1 ene 2013 · 23:59",
+      "name": "Water Moccasins",
+      "slug": "water-moccasins",
+      "plays": 19,
+      "first_played": "28 mar 2013",
+      "last_played": "1 feb 2014 · 23:59",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -7472,6 +7473,41 @@
       "profile_complete": false
     },
     {
+      "name": "No Ceremony",
+      "slug": "no-ceremony",
+      "plays": 76,
+      "first_played": "29 jul 2012",
+      "last_played": "4 dic 2026 · 07:24",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming_live"
+      ],
+      "tracks": 4,
+      "tracks_with_artwork": 4,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Pale Honey",
       "slug": "pale-honey",
       "plays": 76,
@@ -7495,41 +7531,6 @@
       "bio_source": "",
       "gallery_checked": true,
       "gallery_images": 4,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "No Ceremony",
-      "slug": "no-ceremony",
-      "plays": 75,
-      "first_played": "29 jul 2012",
-      "last_played": "28 nov 2026 · 15:59",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming_live"
-      ],
-      "tracks": 4,
-      "tracks_with_artwork": 4,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
       "has_social": true,
       "has_genre": true,
       "related": 10,
@@ -7602,6 +7603,42 @@
       "gallery_images": 1,
       "has_social": true,
       "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "The London Suede",
+      "slug": "the-london-suede",
+      "plays": 71,
+      "first_played": "17 jul 2022",
+      "last_played": "4 dic 2026 · 04:05",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 2,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": false,
+      "has_genre": false,
       "related": 10,
       "missing_core": [
         "bio"
@@ -7704,42 +7741,6 @@
       "gallery_images": 1,
       "has_social": true,
       "has_genre": true,
-      "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The London Suede",
-      "slug": "the-london-suede",
-      "plays": 70,
-      "first_played": "17 jul 2022",
-      "last_played": "2 dic 2026 · 11:05",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": false,
-      "has_genre": false,
       "related": 10,
       "missing_core": [
         "bio"
@@ -8274,9 +8275,9 @@
     {
       "name": "Primal Scream/George Drakoulias/David Bianco",
       "slug": "primal-scream-george-drakoulias-david-bianco",
-      "plays": 55,
+      "plays": 56,
       "first_played": "15 jul 2022",
-      "last_played": "3 dic 2026 · 13:02",
+      "last_played": "4 dic 2026 · 09:47",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -8413,9 +8414,9 @@
     {
       "name": "Nick Murphy / Chet Faker/BANKS",
       "slug": "nick-murphy-chet-faker-banks",
-      "plays": 52,
+      "plays": 53,
       "first_played": "25 jul 2022",
-      "last_played": "3 dic 2026 · 09:30",
+      "last_played": "4 dic 2026 · 04:24",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
