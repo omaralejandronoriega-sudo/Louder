@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T11:08:33.798195+00:00",
+  "generated_at": "2026-12-05T20:51:53.163420+00:00",
   "source_updates": {
-    "artists": "2026-12-05T11:08:26.903651Z",
-    "galleries": "2026-12-05T10:13:50.498219+00:00",
-    "album_art": "2026-12-05T10:39:08.085820+00:00"
+    "artists": "2026-12-05T20:51:46.314777Z",
+    "galleries": "2026-12-05T18:54:20.408994+00:00",
+    "album_art": "2026-12-05T18:58:35.425419+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -26,7 +26,7 @@
       "lastfm": 5319,
       "megaseg": 2356,
       "yesstreaming": 1550,
-      "yesstreaming_live": 1467
+      "yesstreaming_live": 1468
     },
     "history_merge": {
       "strategy": "preserve_migrated_else_max_lastfm_megaseg_with_snapshot_cutoff",
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-05T11:08:26.903651Z"
+      "merged_at": "2026-12-05T20:51:46.314777Z"
     }
   },
   "profile_enrichment": {
@@ -48,22 +48,22 @@
     "real_profile_complete_pct": 55.68,
     "profile_status": {
       "complete": 4166,
-      "partial": 2890,
-      "not_found": 808,
+      "partial": 2891,
+      "not_found": 807,
       "legacy": 61
     },
-    "missing_validated_profile_image": 883,
+    "missing_validated_profile_image": 881,
     "missing_profile_bio": 3446,
     "missing_profile_data": 0,
     "profile_definition": "validated image + bio + identity/profile data",
     "core_complete": 4393,
     "core_complete_pct": 55.43,
     "core_definition": "effective image + effective bio + >=1 track + first_played + last_played",
-    "effective_image": 7042,
-    "effective_image_pct": 88.86,
+    "effective_image": 7044,
+    "effective_image_pct": 88.88,
     "image_direct_artist": 1645,
-    "image_gallery_fallback": 5397,
-    "missing_image": 883,
+    "image_gallery_fallback": 5399,
+    "missing_image": 881,
     "effective_bio": 4479,
     "effective_bio_pct": 56.52,
     "bio_direct_artist": 1026,
@@ -72,21 +72,21 @@
     "missing_bio": 3446,
     "gallery_checked": 7864,
     "gallery_checked_pct": 99.23,
-    "gallery_with_images": 7042,
-    "with_social": 4763,
-    "with_genre": 3916,
+    "gallery_with_images": 7044,
+    "with_social": 4765,
+    "with_genre": 3917,
     "with_related": 1599
   },
   "tracks": {
     "total": 18230,
-    "with_effective_artwork": 13708,
-    "with_effective_artwork_pct": 75.19,
-    "missing_artwork": 4522,
+    "with_effective_artwork": 13715,
+    "with_effective_artwork_pct": 75.23,
+    "missing_artwork": 4515,
     "grouped_as_otras": 5940,
     "with_first_and_last_dates": 17890,
     "album_art_cache_entries": 14911,
-    "album_art_cache_found": 10806,
-    "album_art_cache_missed": 4105
+    "album_art_cache_found": 10813,
+    "album_art_cache_missed": 4098
   },
   "focus": {
     "boylife": {
@@ -401,9 +401,9 @@
     {
       "name": "No Ceremony",
       "slug": "no-ceremony",
-      "plays": 76,
+      "plays": 77,
       "first_played": "29 jul 2012",
-      "last_played": "4 dic 2026 · 07:24",
+      "last_played": "5 dic 2026 · 09:19",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -1549,6 +1549,44 @@
       "profile_complete": false
     },
     {
+      "name": "Gorillaz/Neneh Cherry",
+      "slug": "gorillaz-neneh-cherry",
+      "plays": 51,
+      "first_played": "22 ago 2022",
+      "last_played": "5 dic 2026 · 12:15",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Kristoffer Ragnstam",
       "slug": "kristoffer-ragnstam",
       "plays": 51,
@@ -1646,44 +1684,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Gorillaz/Neneh Cherry",
-      "slug": "gorillaz-neneh-cherry",
-      "plays": 50,
-      "first_played": "22 ago 2022",
-      "last_played": "26 nov 2026 · 10:42",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -2349,6 +2349,42 @@
       "profile_complete": false
     },
     {
+      "name": "Edward Sharpe & The Magnetic Zeros",
+      "slug": "edward-sharpe-the-magnetic-zeros",
+      "plays": 43,
+      "first_played": "28 dic 2012",
+      "last_played": "5 dic 2026 · 12:06",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "megaseg",
+        "yesstreaming_live"
+      ],
+      "tracks": 7,
+      "tracks_with_artwork": 4,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
+      "has_image": true,
+      "image_source": "gallery",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 5,
+      "has_social": true,
+      "has_genre": true,
+      "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Marina & the Diamonds",
       "slug": "marina-the-diamonds",
       "plays": 43,
@@ -2405,42 +2441,6 @@
       "gallery_images": 2,
       "has_social": true,
       "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Edward Sharpe & The Magnetic Zeros",
-      "slug": "edward-sharpe-the-magnetic-zeros",
-      "plays": 42,
-      "first_played": "28 dic 2012",
-      "last_played": "3 dic 2026 · 20:43",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "megaseg",
-        "yesstreaming_live"
-      ],
-      "tracks": 7,
-      "tracks_with_artwork": 4,
-      "tracks_missing_artwork": 3,
-      "tracks_in_otras": 3,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 5,
-      "has_social": true,
-      "has_genre": true,
       "related": 0,
       "missing_core": [
         "bio"
@@ -3212,6 +3212,42 @@
       "profile_complete": false
     },
     {
+      "name": "The Sweet Serenades",
+      "slug": "the-sweet-serenades",
+      "plays": 37,
+      "first_played": "28 dic 2012",
+      "last_played": "5 dic 2026 · 13:18",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 2,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 7,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "City of Glass",
       "slug": "city-of-glass",
       "plays": 36,
@@ -3452,42 +3488,6 @@
       "profile_complete": false
     },
     {
-      "name": "The Sweet Serenades",
-      "slug": "the-sweet-serenades",
-      "plays": 36,
-      "first_played": "28 dic 2012",
-      "last_played": "21 nov 2026 · 09:08",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 1,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 7,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Disdente",
       "slug": "disdente",
       "plays": 35,
@@ -3594,25 +3594,24 @@
       "profile_complete": false
     },
     {
-      "name": "The Moth And The Mirror",
-      "slug": "the-moth-and-the-mirror",
+      "name": "The Long Blondes",
+      "slug": "the-long-blondes",
       "plays": 35,
-      "first_played": "23 jul 2012",
-      "last_played": "21 feb 2013 · 23:59",
-      "catalog_status": "wp_draft",
+      "first_played": "23 sep 2026",
+      "last_played": "5 dic 2026 · 08:35",
+      "catalog_status": "live_only",
       "sources": [
-        "wp_db",
-        "lastfm"
+        "yesstreaming_live"
       ],
-      "tracks": 1,
+      "tracks": 3,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
       "bio_source": "",
-      "gallery_checked": true,
+      "gallery_checked": false,
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
@@ -3622,7 +3621,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "not_found",
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -3961,9 +3960,9 @@
     {
       "name": "Gorillaz/Neneh Cherry",
       "slug": "gorillaz-neneh-cherry",
-      "plays": 50,
+      "plays": 51,
       "first_played": "22 ago 2022",
-      "last_played": "26 nov 2026 · 10:42",
+      "last_played": "5 dic 2026 · 12:15",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -4393,6 +4392,41 @@
       "profile_complete": false
     },
     {
+      "name": "The Long Blondes",
+      "slug": "the-long-blondes",
+      "plays": 35,
+      "first_played": "23 sep 2026",
+      "last_played": "5 dic 2026 · 08:35",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The Moth And The Mirror",
       "slug": "the-moth-and-the-mirror",
       "plays": 35,
@@ -4512,41 +4546,6 @@
       "tracks_with_artwork": 0,
       "tracks_missing_artwork": 1,
       "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Long Blondes",
-      "slug": "the-long-blondes",
-      "plays": 34,
-      "first_played": "23 sep 2026",
-      "last_played": "4 dic 2026 · 12:20",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 3,
-      "tracks_in_otras": 3,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -5146,6 +5145,43 @@
       "profile_complete": false
     },
     {
+      "name": "Yannis & The Yaw/Tony Allen/Yannis",
+      "slug": "yannis-the-yaw-tony-allen-yannis",
+      "plays": 26,
+      "first_played": "15 mar 2025",
+      "last_played": "5 dic 2026 · 13:15",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "De Vito",
       "slug": "de-vito",
       "plays": 25,
@@ -5253,21 +5289,21 @@
       "profile_complete": false
     },
     {
-      "name": "Yannis & The Yaw/Tony Allen/Yannis",
-      "slug": "yannis-the-yaw-tony-allen-yannis",
-      "plays": 25,
-      "first_played": "15 mar 2025",
-      "last_played": "4 dic 2026 · 02:43",
-      "catalog_status": "programmed_history",
+      "name": "Bragolin/Adam Tristar",
+      "slug": "bragolin-adam-tristar",
+      "plays": 24,
+      "first_played": "4 sep 2026",
+      "last_played": "5 dic 2026 · 05:27",
+      "catalog_status": "wp_draft",
       "sources": [
-        "megaseg",
+        "wp_db",
         "yesstreaming",
         "yesstreaming_live"
       ],
       "tracks": 1,
       "tracks_with_artwork": 1,
       "tracks_missing_artwork": 0,
-      "tracks_in_otras": 1,
+      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -5522,43 +5558,6 @@
       "tracks_with_artwork": 0,
       "tracks_missing_artwork": 2,
       "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Bragolin/Adam Tristar",
-      "slug": "bragolin-adam-tristar",
-      "plays": 23,
-      "first_played": "4 sep 2026",
-      "last_played": "25 nov 2026 · 05:31",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -6518,6 +6517,41 @@
       "profile_complete": false
     },
     {
+      "name": "Bleech 9:3",
+      "slug": "bleech-9-3",
+      "plays": 20,
+      "first_played": "22 sep 2026",
+      "last_played": "5 dic 2026 · 06:36",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "fthrsn",
       "slug": "fthrsn",
       "plays": 20,
@@ -6625,11 +6659,11 @@
       "profile_complete": false
     },
     {
-      "name": "Pollyfromthedirt",
-      "slug": "pollyfromthedirt",
+      "name": "Opus Kink, The New Eves",
+      "slug": "opus-kink-the-new-eves",
       "plays": 20,
-      "first_played": "23 sep 2026",
-      "last_played": "2 dic 2026 · 02:04",
+      "first_played": "20 sep 2026",
+      "last_played": "5 dic 2026 · 07:30",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -6660,11 +6694,11 @@
       "profile_complete": false
     },
     {
-      "name": "Bleech 9:3",
-      "slug": "bleech-9-3",
-      "plays": 19,
-      "first_played": "22 sep 2026",
-      "last_played": "3 dic 2026 · 13:47",
+      "name": "Pollyfromthedirt",
+      "slug": "pollyfromthedirt",
+      "plays": 20,
+      "first_played": "23 sep 2026",
+      "last_played": "2 dic 2026 · 02:04",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -6950,41 +6984,6 @@
       "plays": 19,
       "first_played": "4 oct 2026",
       "last_played": "2 dic 2026 · 23:32",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Opus Kink, The New Eves",
-      "slug": "opus-kink-the-new-eves",
-      "plays": 19,
-      "first_played": "20 sep 2026",
-      "last_played": "24 nov 2026 · 18:02",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -7475,9 +7474,9 @@
     {
       "name": "No Ceremony",
       "slug": "no-ceremony",
-      "plays": 76,
+      "plays": 77,
       "first_played": "29 jul 2012",
-      "last_played": "4 dic 2026 · 07:24",
+      "last_played": "5 dic 2026 · 09:19",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -8519,6 +8518,44 @@
       "profile_complete": false
     },
     {
+      "name": "Gorillaz/Neneh Cherry",
+      "slug": "gorillaz-neneh-cherry",
+      "plays": 51,
+      "first_played": "22 ago 2022",
+      "last_played": "5 dic 2026 · 12:15",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Kristoffer Ragnstam",
       "slug": "kristoffer-ragnstam",
       "plays": 51,
@@ -8616,44 +8653,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Gorillaz/Neneh Cherry",
-      "slug": "gorillaz-neneh-cherry",
-      "plays": 50,
-      "first_played": "22 ago 2022",
-      "last_played": "26 nov 2026 · 10:42",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -9319,6 +9318,42 @@
       "profile_complete": false
     },
     {
+      "name": "Edward Sharpe & The Magnetic Zeros",
+      "slug": "edward-sharpe-the-magnetic-zeros",
+      "plays": 43,
+      "first_played": "28 dic 2012",
+      "last_played": "5 dic 2026 · 12:06",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "megaseg",
+        "yesstreaming_live"
+      ],
+      "tracks": 7,
+      "tracks_with_artwork": 4,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
+      "has_image": true,
+      "image_source": "gallery",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 5,
+      "has_social": true,
+      "has_genre": true,
+      "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Marina & the Diamonds",
       "slug": "marina-the-diamonds",
       "plays": 43,
@@ -9375,42 +9410,6 @@
       "gallery_images": 2,
       "has_social": true,
       "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Edward Sharpe & The Magnetic Zeros",
-      "slug": "edward-sharpe-the-magnetic-zeros",
-      "plays": 42,
-      "first_played": "28 dic 2012",
-      "last_played": "3 dic 2026 · 20:43",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "megaseg",
-        "yesstreaming_live"
-      ],
-      "tracks": 7,
-      "tracks_with_artwork": 4,
-      "tracks_missing_artwork": 3,
-      "tracks_in_otras": 3,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 5,
-      "has_social": true,
-      "has_genre": true,
       "related": 0,
       "missing_core": [
         "bio"
@@ -10182,6 +10181,42 @@
       "profile_complete": false
     },
     {
+      "name": "The Sweet Serenades",
+      "slug": "the-sweet-serenades",
+      "plays": 37,
+      "first_played": "28 dic 2012",
+      "last_played": "5 dic 2026 · 13:18",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 2,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 7,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "City of Glass",
       "slug": "city-of-glass",
       "plays": 36,
@@ -10422,42 +10457,6 @@
       "profile_complete": false
     },
     {
-      "name": "The Sweet Serenades",
-      "slug": "the-sweet-serenades",
-      "plays": 36,
-      "first_played": "28 dic 2012",
-      "last_played": "21 nov 2026 · 09:08",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 1,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 7,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Disdente",
       "slug": "disdente",
       "plays": 35,
@@ -10564,6 +10563,41 @@
       "profile_complete": false
     },
     {
+      "name": "The Long Blondes",
+      "slug": "the-long-blondes",
+      "plays": 35,
+      "first_played": "23 sep 2026",
+      "last_played": "5 dic 2026 · 08:35",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The Moth And The Mirror",
       "slug": "the-moth-and-the-mirror",
       "plays": 35,
@@ -10641,41 +10675,6 @@
       "plays": 34,
       "first_played": "27 jul 2012",
       "last_played": "27 feb 2013 · 23:59",
-      "catalog_status": "history_only",
-      "sources": [
-        "lastfm"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "MSTRKRFT feat. John Legend",
-      "slug": "mstrkrft-feat-john-legend",
-      "plays": 34,
-      "first_played": "22 jul 2012",
-      "last_played": "29 ago 2014 · 23:59",
       "catalog_status": "history_only",
       "sources": [
         "lastfm"
