@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T22:03:21.920932+00:00",
+  "generated_at": "2026-12-07T03:46:45.304112+00:00",
   "source_updates": {
-    "artists": "2026-12-06T22:03:14.697541Z",
-    "galleries": "2026-12-06T17:27:04.550083+00:00",
-    "album_art": "2026-12-06T17:50:04.371695+00:00"
+    "artists": "2026-12-07T03:46:39.390599Z",
+    "galleries": "2026-12-06T23:37:55.366010+00:00",
+    "album_art": "2026-12-07T00:09:04.959368+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,42 +39,42 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-06T22:03:14.697541Z"
+      "merged_at": "2026-12-07T03:46:39.390599Z"
     }
   },
   "profile_enrichment": {
-    "real_profile_complete": 4413,
-    "real_profile_missing": 3512,
-    "real_profile_complete_pct": 55.68,
+    "real_profile_complete": 4414,
+    "real_profile_missing": 3511,
+    "real_profile_complete_pct": 55.7,
     "profile_status": {
       "complete": 4166,
       "partial": 2895,
       "not_found": 803,
       "legacy": 61
     },
-    "missing_validated_profile_image": 876,
-    "missing_profile_bio": 3446,
+    "missing_validated_profile_image": 877,
+    "missing_profile_bio": 3445,
     "missing_profile_data": 0,
     "profile_definition": "validated image + bio + identity/profile data",
-    "core_complete": 4393,
-    "core_complete_pct": 55.43,
+    "core_complete": 4394,
+    "core_complete_pct": 55.44,
     "core_definition": "effective image + effective bio + >=1 track + first_played + last_played",
-    "effective_image": 7049,
-    "effective_image_pct": 88.95,
+    "effective_image": 7048,
+    "effective_image_pct": 88.93,
     "image_direct_artist": 1645,
-    "image_gallery_fallback": 5404,
-    "missing_image": 876,
-    "effective_bio": 4479,
-    "effective_bio_pct": 56.52,
+    "image_gallery_fallback": 5403,
+    "missing_image": 877,
+    "effective_bio": 4480,
+    "effective_bio_pct": 56.53,
     "bio_direct_artist": 1026,
     "bio_gallery_es": 255,
-    "bio_gallery_en": 3198,
-    "missing_bio": 3446,
+    "bio_gallery_en": 3199,
+    "missing_bio": 3445,
     "gallery_checked": 7864,
     "gallery_checked_pct": 99.23,
-    "gallery_with_images": 7049,
+    "gallery_with_images": 7048,
     "with_social": 4766,
-    "with_genre": 3918,
+    "with_genre": 3917,
     "with_related": 1599
   },
   "tracks": {
@@ -401,9 +401,9 @@
     {
       "name": "No Ceremony",
       "slug": "no-ceremony",
-      "plays": 77,
+      "plays": 78,
       "first_played": "29 jul 2012",
-      "last_played": "5 dic 2026 · 09:19",
+      "last_played": "6 dic 2026 · 21:18",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -885,6 +885,44 @@
       "profile_complete": false
     },
     {
+      "name": "Massive Attack/Tracey Thorn",
+      "slug": "massive-attack-tracey-thorn",
+      "plays": 61,
+      "first_played": "26 jul 2022",
+      "last_played": "6 dic 2026 · 21:06",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Misty Miller",
       "slug": "misty-miller",
       "plays": 61,
@@ -914,44 +952,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Massive Attack/Tracey Thorn",
-      "slug": "massive-attack-tracey-thorn",
-      "plays": 60,
-      "first_played": "26 jul 2022",
-      "last_played": "3 dic 2026 · 19:14",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -1231,22 +1231,21 @@
       "profile_complete": false
     },
     {
-      "name": "Jamiroquai/David Morales",
-      "slug": "jamiroquai-david-morales",
-      "plays": 56,
-      "first_played": "25 jul 2022",
-      "last_played": "2 dic 2026 · 15:31",
-      "catalog_status": "wp_draft",
+      "name": "Primal Scream/George Drakoulias/David Bianco",
+      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "plays": 57,
+      "first_played": "15 jul 2022",
+      "last_played": "6 dic 2026 · 20:33",
+      "catalog_status": "programmed_history",
       "sources": [
-        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 2,
+      "tracks": 1,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -1269,21 +1268,22 @@
       "profile_complete": false
     },
     {
-      "name": "Primal Scream/George Drakoulias/David Bianco",
-      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "name": "Jamiroquai/David Morales",
+      "slug": "jamiroquai-david-morales",
       "plays": 56,
-      "first_played": "15 jul 2022",
-      "last_played": "4 dic 2026 · 09:47",
-      "catalog_status": "programmed_history",
+      "first_played": "25 jul 2022",
+      "last_played": "2 dic 2026 · 15:31",
+      "catalog_status": "wp_draft",
       "sources": [
+        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 1,
+      "tracks": 2,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -1513,6 +1513,41 @@
       "profile_complete": false
     },
     {
+      "name": "The Organ",
+      "slug": "the-organ",
+      "plays": 52,
+      "first_played": "17 mar 2013",
+      "last_played": "6 dic 2026 · 17:30",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming_live"
+      ],
+      "tracks": 4,
+      "tracks_with_artwork": 3,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "gallery",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 3,
+      "has_social": false,
+      "has_genre": true,
+      "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "A Freudian Slip",
       "slug": "a-freudian-slip",
       "plays": 51,
@@ -1609,41 +1644,6 @@
       "gallery_images": 1,
       "has_social": true,
       "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Organ",
-      "slug": "the-organ",
-      "plays": 51,
-      "first_played": "17 mar 2013",
-      "last_played": "5 dic 2026 · 18:50",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming_live"
-      ],
-      "tracks": 4,
-      "tracks_with_artwork": 3,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 3,
-      "has_social": false,
-      "has_genre": true,
       "related": 0,
       "missing_core": [
         "bio"
@@ -3670,9 +3670,9 @@
     {
       "name": "Massive Attack/Tracey Thorn",
       "slug": "massive-attack-tracey-thorn",
-      "plays": 60,
+      "plays": 61,
       "first_played": "26 jul 2022",
-      "last_played": "3 dic 2026 · 19:14",
+      "last_played": "6 dic 2026 · 21:06",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -3776,22 +3776,21 @@
       "profile_complete": false
     },
     {
-      "name": "Jamiroquai/David Morales",
-      "slug": "jamiroquai-david-morales",
-      "plays": 56,
-      "first_played": "25 jul 2022",
-      "last_played": "2 dic 2026 · 15:31",
-      "catalog_status": "wp_draft",
+      "name": "Primal Scream/George Drakoulias/David Bianco",
+      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "plays": 57,
+      "first_played": "15 jul 2022",
+      "last_played": "6 dic 2026 · 20:33",
+      "catalog_status": "programmed_history",
       "sources": [
-        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 2,
+      "tracks": 1,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -3814,21 +3813,22 @@
       "profile_complete": false
     },
     {
-      "name": "Primal Scream/George Drakoulias/David Bianco",
-      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "name": "Jamiroquai/David Morales",
+      "slug": "jamiroquai-david-morales",
       "plays": 56,
-      "first_played": "15 jul 2022",
-      "last_played": "4 dic 2026 · 09:47",
-      "catalog_status": "programmed_history",
+      "first_played": "25 jul 2022",
+      "last_played": "2 dic 2026 · 15:31",
+      "catalog_status": "wp_draft",
       "sources": [
+        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 1,
+      "tracks": 2,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -5943,6 +5943,43 @@
       "profile_complete": false
     },
     {
+      "name": "JJerome87, alt-J",
+      "slug": "jjerome87-alt-j",
+      "plays": 22,
+      "first_played": "6 sep 2026",
+      "last_played": "6 dic 2026 · 19:07",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 10,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Louds",
       "slug": "louds",
       "plays": 22,
@@ -6403,43 +6440,6 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "JJerome87, alt-J",
-      "slug": "jjerome87-alt-j",
-      "plays": 21,
-      "first_played": "6 sep 2026",
-      "last_played": "3 dic 2026 · 03:47",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 10,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -7475,9 +7475,9 @@
     {
       "name": "No Ceremony",
       "slug": "no-ceremony",
-      "plays": 77,
+      "plays": 78,
       "first_played": "29 jul 2012",
-      "last_played": "5 dic 2026 · 09:19",
+      "last_played": "6 dic 2026 · 21:18",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -7959,6 +7959,44 @@
       "profile_complete": false
     },
     {
+      "name": "Massive Attack/Tracey Thorn",
+      "slug": "massive-attack-tracey-thorn",
+      "plays": 61,
+      "first_played": "26 jul 2022",
+      "last_played": "6 dic 2026 · 21:06",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Misty Miller",
       "slug": "misty-miller",
       "plays": 61,
@@ -7988,44 +8026,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Massive Attack/Tracey Thorn",
-      "slug": "massive-attack-tracey-thorn",
-      "plays": 60,
-      "first_played": "26 jul 2022",
-      "last_played": "3 dic 2026 · 19:14",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -8235,22 +8235,21 @@
       "profile_complete": false
     },
     {
-      "name": "Jamiroquai/David Morales",
-      "slug": "jamiroquai-david-morales",
-      "plays": 56,
-      "first_played": "25 jul 2022",
-      "last_played": "2 dic 2026 · 15:31",
-      "catalog_status": "wp_draft",
+      "name": "Primal Scream/George Drakoulias/David Bianco",
+      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "plays": 57,
+      "first_played": "15 jul 2022",
+      "last_played": "6 dic 2026 · 20:33",
+      "catalog_status": "programmed_history",
       "sources": [
-        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 2,
+      "tracks": 1,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -8273,21 +8272,22 @@
       "profile_complete": false
     },
     {
-      "name": "Primal Scream/George Drakoulias/David Bianco",
-      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "name": "Jamiroquai/David Morales",
+      "slug": "jamiroquai-david-morales",
       "plays": 56,
-      "first_played": "15 jul 2022",
-      "last_played": "4 dic 2026 · 09:47",
-      "catalog_status": "programmed_history",
+      "first_played": "25 jul 2022",
+      "last_played": "2 dic 2026 · 15:31",
+      "catalog_status": "wp_draft",
       "sources": [
+        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 1,
+      "tracks": 2,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -8483,6 +8483,41 @@
       "profile_complete": false
     },
     {
+      "name": "The Organ",
+      "slug": "the-organ",
+      "plays": 52,
+      "first_played": "17 mar 2013",
+      "last_played": "6 dic 2026 · 17:30",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming_live"
+      ],
+      "tracks": 4,
+      "tracks_with_artwork": 3,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "gallery",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 3,
+      "has_social": false,
+      "has_genre": true,
+      "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "A Freudian Slip",
       "slug": "a-freudian-slip",
       "plays": 51,
@@ -8579,41 +8614,6 @@
       "gallery_images": 1,
       "has_social": true,
       "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Organ",
-      "slug": "the-organ",
-      "plays": 51,
-      "first_played": "17 mar 2013",
-      "last_played": "5 dic 2026 · 18:50",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming_live"
-      ],
-      "tracks": 4,
-      "tracks_with_artwork": 3,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 3,
-      "has_social": false,
-      "has_genre": true,
       "related": 0,
       "missing_core": [
         "bio"
