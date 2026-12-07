@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T03:46:45.304112+00:00",
+  "generated_at": "2026-12-07T16:11:49.620632+00:00",
   "source_updates": {
-    "artists": "2026-12-07T03:46:39.390599Z",
-    "galleries": "2026-12-06T23:37:55.366010+00:00",
-    "album_art": "2026-12-07T00:09:04.959368+00:00"
+    "artists": "2026-12-07T16:11:43.873137Z",
+    "galleries": "2026-12-07T04:38:59.485917+00:00",
+    "album_art": "2026-12-07T08:03:34.015548+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,42 +39,42 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-07T03:46:39.390599Z"
+      "merged_at": "2026-12-07T16:11:43.873137Z"
     }
   },
   "profile_enrichment": {
-    "real_profile_complete": 4414,
-    "real_profile_missing": 3511,
-    "real_profile_complete_pct": 55.7,
+    "real_profile_complete": 4415,
+    "real_profile_missing": 3510,
+    "real_profile_complete_pct": 55.71,
     "profile_status": {
       "complete": 4166,
-      "partial": 2895,
-      "not_found": 803,
+      "partial": 2899,
+      "not_found": 799,
       "legacy": 61
     },
     "missing_validated_profile_image": 877,
-    "missing_profile_bio": 3445,
+    "missing_profile_bio": 3444,
     "missing_profile_data": 0,
     "profile_definition": "validated image + bio + identity/profile data",
-    "core_complete": 4394,
-    "core_complete_pct": 55.44,
+    "core_complete": 4395,
+    "core_complete_pct": 55.46,
     "core_definition": "effective image + effective bio + >=1 track + first_played + last_played",
     "effective_image": 7048,
     "effective_image_pct": 88.93,
     "image_direct_artist": 1645,
     "image_gallery_fallback": 5403,
     "missing_image": 877,
-    "effective_bio": 4480,
-    "effective_bio_pct": 56.53,
+    "effective_bio": 4481,
+    "effective_bio_pct": 56.54,
     "bio_direct_artist": 1026,
     "bio_gallery_es": 255,
-    "bio_gallery_en": 3199,
-    "missing_bio": 3445,
+    "bio_gallery_en": 3200,
+    "missing_bio": 3444,
     "gallery_checked": 7864,
     "gallery_checked_pct": 99.23,
     "gallery_with_images": 7048,
-    "with_social": 4766,
-    "with_genre": 3917,
+    "with_social": 4762,
+    "with_genre": 3916,
     "with_related": 1599
   },
   "tracks": {
@@ -92,9 +92,9 @@
     "boylife": {
       "name": "boylife",
       "slug": "boylife",
-      "plays": 24,
+      "plays": 25,
       "first_played": "16 mar 2025",
-      "last_played": "4 dic 2026 · 21:45",
+      "last_played": "7 dic 2026 · 04:12",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -1045,7 +1045,7 @@
       "bio_source": "artist",
       "gallery_checked": true,
       "gallery_images": 0,
-      "has_social": true,
+      "has_social": false,
       "has_genre": true,
       "related": 10,
       "missing_core": [
@@ -1231,21 +1231,22 @@
       "profile_complete": false
     },
     {
-      "name": "Primal Scream/George Drakoulias/David Bianco",
-      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "name": "Jamiroquai/David Morales",
+      "slug": "jamiroquai-david-morales",
       "plays": 57,
-      "first_played": "15 jul 2022",
-      "last_played": "6 dic 2026 · 20:33",
-      "catalog_status": "programmed_history",
+      "first_played": "25 jul 2022",
+      "last_played": "7 dic 2026 · 09:52",
+      "catalog_status": "wp_draft",
       "sources": [
+        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 1,
+      "tracks": 2,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -1268,22 +1269,21 @@
       "profile_complete": false
     },
     {
-      "name": "Jamiroquai/David Morales",
-      "slug": "jamiroquai-david-morales",
-      "plays": 56,
-      "first_played": "25 jul 2022",
-      "last_played": "2 dic 2026 · 15:31",
-      "catalog_status": "wp_draft",
+      "name": "Primal Scream/George Drakoulias/David Bianco",
+      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "plays": 57,
+      "first_played": "15 jul 2022",
+      "last_played": "6 dic 2026 · 20:33",
+      "catalog_status": "programmed_history",
       "sources": [
-        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 2,
+      "tracks": 1,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -1408,6 +1408,43 @@
       "profile_complete": false
     },
     {
+      "name": "Nick Murphy / Chet Faker/BANKS",
+      "slug": "nick-murphy-chet-faker-banks",
+      "plays": 54,
+      "first_played": "25 jul 2022",
+      "last_played": "7 dic 2026 · 05:14",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Hey Sholay",
       "slug": "hey-sholay",
       "plays": 53,
@@ -1437,43 +1474,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Nick Murphy / Chet Faker/BANKS",
-      "slug": "nick-murphy-chet-faker-banks",
-      "plays": 53,
-      "first_played": "25 jul 2022",
-      "last_played": "4 dic 2026 · 04:24",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -2385,6 +2385,43 @@
       "profile_complete": false
     },
     {
+      "name": "Flume/Nick Murphy / Chet Faker",
+      "slug": "flume-nick-murphy-chet-faker",
+      "plays": 43,
+      "first_played": "25 jul 2022",
+      "last_played": "7 dic 2026 · 06:27",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Marina & the Diamonds",
       "slug": "marina-the-diamonds",
       "plays": 43,
@@ -2448,43 +2485,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Flume/Nick Murphy / Chet Faker",
-      "slug": "flume-nick-murphy-chet-faker",
-      "plays": 42,
-      "first_played": "25 jul 2022",
-      "last_played": "5 dic 2026 · 15:48",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -3726,7 +3726,7 @@
       "bio_source": "artist",
       "gallery_checked": true,
       "gallery_images": 0,
-      "has_social": true,
+      "has_social": false,
       "has_genre": true,
       "related": 10,
       "missing_core": [
@@ -3776,21 +3776,22 @@
       "profile_complete": false
     },
     {
-      "name": "Primal Scream/George Drakoulias/David Bianco",
-      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "name": "Jamiroquai/David Morales",
+      "slug": "jamiroquai-david-morales",
       "plays": 57,
-      "first_played": "15 jul 2022",
-      "last_played": "6 dic 2026 · 20:33",
-      "catalog_status": "programmed_history",
+      "first_played": "25 jul 2022",
+      "last_played": "7 dic 2026 · 09:52",
+      "catalog_status": "wp_draft",
       "sources": [
+        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 1,
+      "tracks": 2,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -3813,22 +3814,21 @@
       "profile_complete": false
     },
     {
-      "name": "Jamiroquai/David Morales",
-      "slug": "jamiroquai-david-morales",
-      "plays": 56,
-      "first_played": "25 jul 2022",
-      "last_played": "2 dic 2026 · 15:31",
-      "catalog_status": "wp_draft",
+      "name": "Primal Scream/George Drakoulias/David Bianco",
+      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "plays": 57,
+      "first_played": "15 jul 2022",
+      "last_played": "6 dic 2026 · 20:33",
+      "catalog_status": "programmed_history",
       "sources": [
-        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 2,
+      "tracks": 1,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -3887,9 +3887,9 @@
     {
       "name": "Nick Murphy / Chet Faker/BANKS",
       "slug": "nick-murphy-chet-faker-banks",
-      "plays": 53,
+      "plays": 54,
       "first_played": "25 jul 2022",
-      "last_played": "4 dic 2026 · 04:24",
+      "last_played": "7 dic 2026 · 05:14",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -4106,9 +4106,9 @@
     {
       "name": "Flume/Nick Murphy / Chet Faker",
       "slug": "flume-nick-murphy-chet-faker",
-      "plays": 42,
+      "plays": 43,
       "first_played": "25 jul 2022",
-      "last_played": "5 dic 2026 · 15:48",
+      "last_played": "7 dic 2026 · 06:27",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -5218,6 +5218,44 @@
       "profile_complete": false
     },
     {
+      "name": "Iron & Wine/Fiona Apple",
+      "slug": "iron-wine-fiona-apple",
+      "plays": 25,
+      "first_played": "28 feb 2025",
+      "last_played": "7 dic 2026 · 06:18",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Lo mejor del 2013",
       "slug": "lo-mejor-del-2013",
       "plays": 25,
@@ -5424,44 +5462,6 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Iron & Wine/Fiona Apple",
-      "slug": "iron-wine-fiona-apple",
-      "plays": 24,
-      "first_played": "28 feb 2025",
-      "last_played": "13 nov 2026 · 11:14",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5808,6 +5808,43 @@
       ],
       "tracks": 1,
       "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "CHVRCHES / Robert Smith",
+      "slug": "chvrches-robert-smith",
+      "plays": 22,
+      "first_played": "2 sep 2022",
+      "last_played": "7 dic 2026 · 07:33",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 2,
       "tracks_missing_artwork": 1,
       "tracks_in_otras": 1,
       "has_image": false,
@@ -6304,43 +6341,6 @@
       "profile_complete": false
     },
     {
-      "name": "CHVRCHES / Robert Smith",
-      "slug": "chvrches-robert-smith",
-      "plays": 21,
-      "first_played": "2 sep 2022",
-      "last_played": "4 dic 2026 · 20:45",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Dour",
       "slug": "dour",
       "plays": 21,
@@ -6482,6 +6482,41 @@
       "profile_complete": false
     },
     {
+      "name": "Opus Kink, The New Eves",
+      "slug": "opus-kink-the-new-eves",
+      "plays": 21,
+      "first_played": "20 sep 2026",
+      "last_played": "7 dic 2026 · 10:06",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Sluice",
       "slug": "sluice",
       "plays": 21,
@@ -6545,6 +6580,44 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Bullion/Carly Rae Jepsen",
+      "slug": "bullion-carly-rae-jepsen",
+      "plays": 20,
+      "first_played": "4 mar 2025",
+      "last_played": "7 dic 2026 · 05:50",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6729,41 +6802,6 @@
       "profile_complete": false
     },
     {
-      "name": "Opus Kink, The New Eves",
-      "slug": "opus-kink-the-new-eves",
-      "plays": 20,
-      "first_played": "20 sep 2026",
-      "last_played": "5 dic 2026 · 07:30",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Pollyfromthedirt",
       "slug": "pollyfromthedirt",
       "plays": 20,
@@ -6792,44 +6830,6 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Bullion/Carly Rae Jepsen",
-      "slug": "bullion-carly-rae-jepsen",
-      "plays": 19,
-      "first_played": "4 mar 2025",
-      "last_played": "29 nov 2026 · 02:38",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -8235,21 +8235,22 @@
       "profile_complete": false
     },
     {
-      "name": "Primal Scream/George Drakoulias/David Bianco",
-      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "name": "Jamiroquai/David Morales",
+      "slug": "jamiroquai-david-morales",
       "plays": 57,
-      "first_played": "15 jul 2022",
-      "last_played": "6 dic 2026 · 20:33",
-      "catalog_status": "programmed_history",
+      "first_played": "25 jul 2022",
+      "last_played": "7 dic 2026 · 09:52",
+      "catalog_status": "wp_draft",
       "sources": [
+        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 1,
+      "tracks": 2,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -8272,22 +8273,21 @@
       "profile_complete": false
     },
     {
-      "name": "Jamiroquai/David Morales",
-      "slug": "jamiroquai-david-morales",
-      "plays": 56,
-      "first_played": "25 jul 2022",
-      "last_played": "2 dic 2026 · 15:31",
-      "catalog_status": "wp_draft",
+      "name": "Primal Scream/George Drakoulias/David Bianco",
+      "slug": "primal-scream-george-drakoulias-david-bianco",
+      "plays": 57,
+      "first_played": "15 jul 2022",
+      "last_played": "6 dic 2026 · 20:33",
+      "catalog_status": "programmed_history",
       "sources": [
-        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 2,
+      "tracks": 1,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -8378,6 +8378,43 @@
       "profile_complete": false
     },
     {
+      "name": "Nick Murphy / Chet Faker/BANKS",
+      "slug": "nick-murphy-chet-faker-banks",
+      "plays": 54,
+      "first_played": "25 jul 2022",
+      "last_played": "7 dic 2026 · 05:14",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Hey Sholay",
       "slug": "hey-sholay",
       "plays": 53,
@@ -8407,43 +8444,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Nick Murphy / Chet Faker/BANKS",
-      "slug": "nick-murphy-chet-faker-banks",
-      "plays": 53,
-      "first_played": "25 jul 2022",
-      "last_played": "4 dic 2026 · 04:24",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -9355,6 +9355,43 @@
       "profile_complete": false
     },
     {
+      "name": "Flume/Nick Murphy / Chet Faker",
+      "slug": "flume-nick-murphy-chet-faker",
+      "plays": 43,
+      "first_played": "25 jul 2022",
+      "last_played": "7 dic 2026 · 06:27",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Marina & the Diamonds",
       "slug": "marina-the-diamonds",
       "plays": 43,
@@ -9418,43 +9455,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Flume/Nick Murphy / Chet Faker",
-      "slug": "flume-nick-murphy-chet-faker",
-      "plays": 42,
-      "first_played": "25 jul 2022",
-      "last_played": "5 dic 2026 · 15:48",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
