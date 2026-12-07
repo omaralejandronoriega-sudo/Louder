@@ -1,7 +1,7 @@
 {
-  "cursor": 4340,
+  "cursor": 4360,
   "total_catalog": 7988,
-  "updated_at": "2026-12-06T22:56:27.122947+00:00",
+  "updated_at": "2026-12-07T04:13:56.853053+00:00",
   "artists": {
     "(((s)))": {
       "name": "(((S)))",
@@ -71745,6 +71745,241 @@
       "name": "Mary",
       "status": "retry",
       "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "mary in the junkyard": {
+      "name": "mary in the junkyard",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "mary timony": {
+      "name": "Mary Timony",
+      "status": "identity_candidate_only",
+      "mbid": "d9c8dc3c-15b8-40d5-8153-ae9214aeef55",
+      "type": "Person",
+      "country": "US",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/d9c8dc3c-15b8-40d5-8153-ae9214aeef55",
+      "evidence_links": [
+        {
+          "type": "bandcamp",
+          "url": "https://marytimony.bandcamp.com/"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6780839"
+        }
+      ],
+      "life_span": {
+        "end": null,
+        "begin": "1970-10-17",
+        "ended": false
+      }
+    },
+    "mashmellow": {
+      "name": "Mashmellow",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "masquer": {
+      "name": "Masquer",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "mass minor": {
+      "name": "Mass Minor",
+      "status": "identity_candidate_only",
+      "mbid": "47f01094-4fbb-433a-880c-78b5c3bf2758",
+      "type": "",
+      "country": "",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/47f01094-4fbb-433a-880c-78b5c3bf2758",
+      "evidence_links": [],
+      "life_span": {
+        "end": null,
+        "begin": null,
+        "ended": false
+      }
+    },
+    "mass sky raid": {
+      "name": "Mass Sky Raid",
+      "status": "identity_candidate_only",
+      "mbid": "2bbd35cf-e684-449f-b3ad-633cfb45f725",
+      "type": "Group",
+      "country": "",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/2bbd35cf-e684-449f-b3ad-633cfb45f725",
+      "evidence_links": [
+        {
+          "type": "social network",
+          "url": "https://www.facebook.com/massskyraid"
+        }
+      ],
+      "life_span": {
+        "begin": "2011",
+        "ended": false,
+        "end": null
+      }
+    },
+    "massage": {
+      "name": "Massage",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 5
+    },
+    "massive attack": {
+      "name": "Massive Attack",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "massive attack/tracey thorn": {
+      "name": "Massive Attack/Tracey Thorn",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 0
+    },
+    "master peace": {
+      "name": "Master Peace",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "masters in france": {
+      "name": "Masters in France",
+      "status": "identity_candidate_only",
+      "mbid": "c73159bf-a97a-461e-a9f5-f5b90ebcca3b",
+      "type": "Group",
+      "country": "GB",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/c73159bf-a97a-461e-a9f5-f5b90ebcca3b",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "masters of the hemisphere": {
+      "name": "Masters Of The Hemisphere",
+      "status": "identity_candidate_only",
+      "mbid": "14b4fdc5-fe91-4eaf-8010-3033d4a20d95",
+      "type": "Group",
+      "country": "US",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/14b4fdc5-fe91-4eaf-8010-3033d4a20d95",
+      "evidence_links": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6785479"
+        }
+      ],
+      "life_span": {
+        "end": null,
+        "ended": false,
+        "begin": "1996"
+      }
+    },
+    "mastodon": {
+      "name": "Mastodon",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 3
+    },
+    "maston": {
+      "name": "Maston",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "matchbook romance": {
+      "name": "Matchbook Romance",
+      "status": "identity_candidate_only",
+      "mbid": "71bd1152-5ee2-4919-80d7-d269dfd48a55",
+      "type": "Group",
+      "country": "US",
+      "disambiguation": "",
+      "genres": [
+        "alternative rock",
+        "emo",
+        "indie rock",
+        "pop punk",
+        "post-hardcore"
+      ],
+      "source": "https://musicbrainz.org/artist/71bd1152-5ee2-4919-80d7-d269dfd48a55",
+      "evidence_links": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1113018"
+        }
+      ],
+      "life_span": {
+        "begin": "1997",
+        "ended": true,
+        "end": "2007"
+      }
+    },
+    "matchbox twenty": {
+      "name": "Matchbox Twenty",
+      "status": "identity_candidate_only",
+      "mbid": "75af9d25-cf32-49c0-9192-60bd8e9784e6",
+      "type": "Group",
+      "country": "US",
+      "disambiguation": "",
+      "genres": [
+        "alternative rock",
+        "pop",
+        "pop rock",
+        "post-grunge",
+        "rock"
+      ],
+      "source": "https://musicbrainz.org/artist/75af9d25-cf32-49c0-9192-60bd8e9784e6",
+      "evidence_links": [
+        {
+          "type": "social network",
+          "url": "https://www.facebook.com/matchboxtwenty"
+        },
+        {
+          "type": "soundcloud",
+          "url": "https://soundcloud.com/matchbox-twenty"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q482444"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/channel/UC3Xu7mc5Zzep3lV17hqbs5A"
+        }
+      ],
+      "life_span": {
+        "end": null,
+        "begin": "1996",
+        "ended": false
+      }
+    },
+    "mates of state": {
+      "name": "Mates of State",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "math the band": {
+      "name": "Math the Band",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "matias aguayo": {
+      "name": "Matias Aguayo",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 0
+    },
+    "matilda mann": {
+      "name": "Matilda Mann",
+      "status": "identity_candidate_only",
+      "mbid": "f02cf5ec-81b7-4558-9946-354ebac1a525",
+      "type": "Person",
+      "country": "GB",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/f02cf5ec-81b7-4558-9946-354ebac1a525",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
     }
   }
 }
