@@ -1,6 +1,6 @@
 # Auditoría Louder Artistas
 
-Generada: 2026-12-11T06:08:32.010074+00:00
+Generada: 2026-12-11T23:54:34.260904+00:00
 
 ## Resumen
 
@@ -27,5 +27,5 @@ Generada: 2026-12-11T06:08:32.010074+00:00
 ## Casos solicitados
 
 - boylife: plays=25, tracks=1, imagen=sí, bio=sí, portadas faltantes=0, Otras=1, faltantes core=ninguno.
-- Monsune: plays=26, tracks=1, imagen=sí, bio=sí, portadas faltantes=0, Otras=1, faltantes core=ninguno.
+- Monsune: plays=27, tracks=1, imagen=sí, bio=sí, portadas faltantes=0, Otras=1, faltantes core=ninguno.
 - monsun: no localizado entre perfiles públicos normalizados.
