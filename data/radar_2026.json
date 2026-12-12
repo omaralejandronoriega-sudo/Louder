@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-11T15:03:18.557427+00:00",
-  "scan_cursor": 3652,
+  "updated_at": "2026-12-12T09:34:55.750439+00:00",
+  "scan_cursor": 3712,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -137112,6 +137112,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/0dafff0e-506c-457e-9b63-43f3af2e5a39"
       },
       "discovered_at": "2026-10-17T15:33:47.363447+00:00"
+    },
+    {
+      "id": "mb:0b8aeb0d-3a61-48ef-a512-be1c103088f5",
+      "artist": "Savage Hands",
+      "title": "Bruise",
+      "original_release_date": "2026-08-21",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0b8aeb0d-3a61-48ef-a512-be1c103088f5"
+      },
+      "discovered_at": "2026-12-12T09:34:39.394254+00:00"
     },
     {
       "id": "mb:e57b6049-7449-4562-91cc-32a5c7529f13",
@@ -600947,15 +600969,15 @@
     }
   ],
   "stats": {
-    "total": 27309,
-    "released": 27307,
+    "total": 27310,
+    "released": 27308,
     "upcoming": 2,
     "pending": 15102,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 12205,
+    "review_queue": 12206,
     "discarded": 0,
     "louder_yes": 15103,
-    "review": 12206
+    "review": 12207
   }
 }
