@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-13T04:24:28.389879+00:00",
-  "scan_cursor": 3772,
+  "updated_at": "2026-12-13T21:31:51.249381+00:00",
+  "scan_cursor": 3832,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -2885,7 +2885,8 @@
       "programmed_at": null,
       "notes": "",
       "source_signals": [
-        "musicbrainz:louder-artist"
+        "musicbrainz:louder-artist",
+        "musicbrainz:tag:alternative rock"
       ],
       "sources": {
         "musicbrainz": "https://musicbrainz.org/recording/4a8bf5a0-afcd-44be-8fd4-dea0ec48456c"
@@ -5093,9 +5094,9 @@
       "discovered_at": "2026-11-03T14:11:40.017234+00:00"
     },
     {
-      "id": "mb:e20b12e4-7266-4ab7-bc49-8f431a75855d",
+      "id": "mb:2b017cfd-4edc-411b-a033-fcb2d42e4dbe",
       "artist": "Rammstein",
-      "title": "Deutschland",
+      "title": "Zick Zack",
       "original_release_date": "2026-11-20",
       "original_release_year": 2026,
       "originality": "probable_2026",
@@ -5110,9 +5111,581 @@
         "musicbrainz:louder-artist"
       ],
       "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/e20b12e4-7266-4ab7-bc49-8f431a75855d"
+        "musicbrainz": "https://musicbrainz.org/recording/2b017cfd-4edc-411b-a033-fcb2d42e4dbe"
       },
-      "discovered_at": "2026-10-17T04:24:03.746288+00:00"
+      "discovered_at": "2026-12-13T21:31:12.843826+00:00"
+    },
+    {
+      "id": "mb:7b0b002d-2cfd-43d8-9cd5-68fe561da318",
+      "artist": "Rammstein",
+      "title": "Te quiero puta!",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7b0b002d-2cfd-43d8-9cd5-68fe561da318"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843845+00:00"
+    },
+    {
+      "id": "mb:5aef61a7-2e56-4bfe-8f86-042af39a0e25",
+      "artist": "Rammstein",
+      "title": "Sehnsucht",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5aef61a7-2e56-4bfe-8f86-042af39a0e25"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843808+00:00"
+    },
+    {
+      "id": "mb:dd1bc253-5e9a-45b4-a48e-b6843c5f6cc8",
+      "artist": "Rammstein",
+      "title": "Rammstein",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/dd1bc253-5e9a-45b4-a48e-b6843c5f6cc8"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843955+00:00"
+    },
+    {
+      "id": "mb:d25de9c2-74fd-4ab0-a4fa-88a68c594ac3",
+      "artist": "Rammstein",
+      "title": "Pussy",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d25de9c2-74fd-4ab0-a4fa-88a68c594ac3"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843785+00:00"
+    },
+    {
+      "id": "mb:b578b25b-0a16-4342-9678-07c3d14a0b3e",
+      "artist": "Rammstein",
+      "title": "Pussy",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b578b25b-0a16-4342-9678-07c3d14a0b3e"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843992+00:00"
+    },
+    {
+      "id": "mb:5342fac4-9027-44d5-a7e3-7ef169bbd241",
+      "artist": "Rammstein",
+      "title": "Puppe",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5342fac4-9027-44d5-a7e3-7ef169bbd241"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843773+00:00"
+    },
+    {
+      "id": "mb:10a86ed1-525d-49b0-9f0f-92448bf2c5c5",
+      "artist": "Rammstein",
+      "title": "Mein Herz brennt",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/10a86ed1-525d-49b0-9f0f-92448bf2c5c5"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843946+00:00"
+    },
+    {
+      "id": "mb:fdbaf2ee-2e14-4952-aa1c-e855d6da4a0d",
+      "artist": "Rammstein",
+      "title": "Links 2 3 4",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/fdbaf2ee-2e14-4952-aa1c-e855d6da4a0d"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843740+00:00"
+    },
+    {
+      "id": "mb:284ca835-832d-4592-b276-4497b878fa01",
+      "artist": "Rammstein",
+      "title": "Intro",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/284ca835-832d-4592-b276-4497b878fa01"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843835+00:00"
+    },
+    {
+      "id": "mb:79173fa1-10be-4560-9c2f-c6f2ad8e3b21",
+      "artist": "Rammstein",
+      "title": "Ich will",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/79173fa1-10be-4560-9c2f-c6f2ad8e3b21"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843854+00:00"
+    },
+    {
+      "id": "mb:e28d67a9-d355-4711-85d6-618ecc3a3920",
+      "artist": "Rammstein",
+      "title": "Du riechst so gut",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e28d67a9-d355-4711-85d6-618ecc3a3920"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843798+00:00"
+    },
+    {
+      "id": "mb:9a21a936-ede3-43a0-88b3-d846b057fd9e",
+      "artist": "Rammstein",
+      "title": "Credits",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/9a21a936-ede3-43a0-88b3-d846b057fd9e"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843817+00:00"
+    },
+    {
+      "id": "mb:5fae4dc9-f8ff-4483-bc3c-66bfb6460396",
+      "artist": "Rammstein",
+      "title": "Ausländer",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5fae4dc9-f8ff-4483-bc3c-66bfb6460396"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843984+00:00"
+    },
+    {
+      "id": "mb:00a42d82-c2ed-428e-aa31-7d252c4aee64",
+      "artist": "Pierre Henry",
+      "title": "Variance, Part 7",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/00a42d82-c2ed-428e-aa31-7d252c4aee64"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883356+00:00"
+    },
+    {
+      "id": "mb:2b3e935a-3282-4fcd-a58f-3cffd3985d10",
+      "artist": "Pierre Henry",
+      "title": "Variance, Part 6",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2b3e935a-3282-4fcd-a58f-3cffd3985d10"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883376+00:00"
+    },
+    {
+      "id": "mb:475f8a69-85f6-4b7a-b55a-7b642ddda387",
+      "artist": "Pierre Henry",
+      "title": "Variance, Part 5",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/475f8a69-85f6-4b7a-b55a-7b642ddda387"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883335+00:00"
+    },
+    {
+      "id": "mb:62a92f69-bf3a-4b64-9f41-02978aef47ea",
+      "artist": "Pierre Henry",
+      "title": "Variance, Part 4",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/62a92f69-bf3a-4b64-9f41-02978aef47ea"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883286+00:00"
+    },
+    {
+      "id": "mb:f9993070-8abe-4389-adc6-9d5c004927f4",
+      "artist": "Pierre Henry",
+      "title": "Variance, Part 3",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f9993070-8abe-4389-adc6-9d5c004927f4"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883345+00:00"
+    },
+    {
+      "id": "mb:d32220c3-1517-48db-b028-79b030cf3fe9",
+      "artist": "Pierre Henry",
+      "title": "Variance, Part 2",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d32220c3-1517-48db-b028-79b030cf3fe9"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883275+00:00"
+    },
+    {
+      "id": "mb:2daaa45e-dfe1-4af7-a15b-2d552ff92e0f",
+      "artist": "Pierre Henry",
+      "title": "Variance, Part 1",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2daaa45e-dfe1-4af7-a15b-2d552ff92e0f"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883233+00:00"
+    },
+    {
+      "id": "mb:e2f6c17a-ae95-40cb-a70e-484ed1a0f431",
+      "artist": "Pierre Henry",
+      "title": "Duo, Tournoiement",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e2f6c17a-ae95-40cb-a70e-484ed1a0f431"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883385+00:00"
+    },
+    {
+      "id": "mb:38525f0c-cc24-440a-aafb-2b0ab432ffcf",
+      "artist": "Pierre Henry",
+      "title": "Duo, Péroraison",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/38525f0c-cc24-440a-aafb-2b0ab432ffcf"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883313+00:00"
+    },
+    {
+      "id": "mb:22d188e0-2304-46cf-90e2-e50a8dc44541",
+      "artist": "Pierre Henry",
+      "title": "Duo, Chanson",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/22d188e0-2304-46cf-90e2-e50a8dc44541"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883366+00:00"
+    },
+    {
+      "id": "mb:b8d06949-2ef0-48a0-9003-ef2ee090b0cb",
+      "artist": "Pierre Henry",
+      "title": "Duo, Balancement",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b8d06949-2ef0-48a0-9003-ef2ee090b0cb"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883324+00:00"
+    },
+    {
+      "id": "mb:d7bdcd53-47ee-4876-958a-31278fcdf450",
+      "artist": "Pierre Henry",
+      "title": "Duo, Allant",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d7bdcd53-47ee-4876-958a-31278fcdf450"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883296+00:00"
+    },
+    {
+      "id": "mb:b5f46625-d7e6-4f66-88ce-a4b0e16404c1",
+      "artist": "Pierre Henry",
+      "title": "Duo, Affirmation",
+      "original_release_date": "2026-11-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b5f46625-d7e6-4f66-88ce-a4b0e16404c1"
+      },
+      "discovered_at": "2026-12-13T21:31:18.883263+00:00"
     },
     {
       "id": "mb:6b95a82e-cbf9-413a-8c51-4e8ad905ffca",
@@ -8107,6 +8680,28 @@
       "discovered_at": "2026-12-05T07:43:14.817411+00:00"
     },
     {
+      "id": "mb:da2b13b8-a070-4706-a6ed-e39b4ad63a89",
+      "artist": "Tension Control",
+      "title": "Your Bodies Are Machines",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/da2b13b8-a070-4706-a6ed-e39b4ad63a89"
+      },
+      "discovered_at": "2026-12-13T21:31:43.006064+00:00"
+    },
+    {
       "id": "mb:7948d645-b7e5-4f7e-856c-bcc245938ba0",
       "artist": "Steve Lacy",
       "title": "The New Duck",
@@ -8965,6 +9560,28 @@
       "discovered_at": "2026-11-23T23:52:53.895180+00:00"
     },
     {
+      "id": "mb:d2e27bc0-daa5-46c1-a8e3-79f4f26378e9",
+      "artist": "Madness",
+      "title": "It Must Be Love",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d2e27bc0-daa5-46c1-a8e3-79f4f26378e9"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859607+00:00"
+    },
+    {
       "id": "mb:8d0e263b-8921-4f1e-958a-2ec07aaf19fe",
       "artist": "Live Skull",
       "title": "Your Last Warning",
@@ -9557,6 +10174,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/8727ef9f-1f7b-4e7b-9c6b-da338eac4da1"
       },
       "discovered_at": "2026-11-25T21:40:29.691212+00:00"
+    },
+    {
+      "id": "mb:b34294ba-c6d5-4056-832a-e9e99e70f15b",
+      "artist": "Kings Elliot",
+      "title": "METEOR FROM MARS",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b34294ba-c6d5-4056-832a-e9e99e70f15b"
+      },
+      "discovered_at": "2026-12-13T21:31:37.367029+00:00"
     },
     {
       "id": "mb:6dfbc721-5f5d-4603-a432-463da831b414",
@@ -24739,6 +25378,28 @@
       "discovered_at": "2026-12-07T08:05:58.393565+00:00"
     },
     {
+      "id": "mb:e53a8be2-68ca-40c9-a130-4d2ac6faca23",
+      "artist": "Local H",
+      "title": "President Forever 2026",
+      "original_release_date": "2026-10-30",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e53a8be2-68ca-40c9-a130-4d2ac6faca23"
+      },
+      "discovered_at": "2026-12-13T21:31:29.010651+00:00"
+    },
+    {
       "id": "mb:d8570589-f1a2-474c-85cb-b23a3cb0eec8",
       "artist": "Lescop feat. Marie‐Flore",
       "title": "Polaroïds",
@@ -33097,6 +33758,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/c513f338-0739-46ef-b5d6-d1a36135a342"
       },
       "discovered_at": "2026-10-12T05:56:54.898624+00:00"
+    },
+    {
+      "id": "mb:e20b12e4-7266-4ab7-bc49-8f431a75855d",
+      "artist": "Rammstein",
+      "title": "Deutschland",
+      "original_release_date": "2026-10-23",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e20b12e4-7266-4ab7-bc49-8f431a75855d"
+      },
+      "discovered_at": "2026-10-17T04:24:03.746288+00:00"
     },
     {
       "id": "mb:9b490b74-6512-4bae-8ff1-61de9896a50e",
@@ -67056,6 +67739,50 @@
       "discovered_at": "2026-10-10T21:43:33.463231+00:00"
     },
     {
+      "id": "mb:7fa358aa-d6b7-4cf0-8378-6adef17f24bf",
+      "artist": "Acryl Madness",
+      "title": "You Are Cursed",
+      "original_release_date": "2026-10-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7fa358aa-d6b7-4cf0-8378-6adef17f24bf"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859661+00:00"
+    },
+    {
+      "id": "mb:7c8d4995-1fb6-4638-8a32-d02e92549db7",
+      "artist": "Acryl Madness",
+      "title": "Syringe",
+      "original_release_date": "2026-10-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7c8d4995-1fb6-4638-8a32-d02e92549db7"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859688+00:00"
+    },
+    {
       "id": "mb:9a88fa9a-cf6c-4e6e-9b42-28359e6fc13f",
       "artist": "Acryl Madness",
       "title": "Farewell",
@@ -67098,6 +67825,50 @@
         "musicbrainz": "https://musicbrainz.org/recording/a35fbac9-001b-40f8-98d6-81d54b72168e"
       },
       "discovered_at": "2026-10-17T04:24:08.254521+00:00"
+    },
+    {
+      "id": "mb:2916b57c-212e-4180-a5b2-9206ff755752",
+      "artist": "Acryl Madness",
+      "title": "Bloodbath",
+      "original_release_date": "2026-10-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2916b57c-212e-4180-a5b2-9206ff755752"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859670+00:00"
+    },
+    {
+      "id": "mb:aacdb397-64c8-48a5-8745-397c73ce3979",
+      "artist": "Acryl Madness",
+      "title": "Black Sun",
+      "original_release_date": "2026-10-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/aacdb397-64c8-48a5-8745-397c73ce3979"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859679+00:00"
     },
     {
       "id": "mb:d40a673e-3b30-4f47-8a01-e2131d7b7893",
@@ -93767,6 +94538,226 @@
       "discovered_at": "2026-10-09T13:16:13.957047+00:00"
     },
     {
+      "id": "mb:49ae8535-eda1-4576-ab00-628873d5c719",
+      "artist": "Big Country Redux",
+      "title": "Winter Sky",
+      "original_release_date": "2026-09-18",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/49ae8535-eda1-4576-ab00-628873d5c719"
+      },
+      "discovered_at": "2026-12-13T21:31:31.088045+00:00"
+    },
+    {
+      "id": "mb:5f7ccd5c-fef1-4834-ad9c-6f23b130183d",
+      "artist": "Big Country Redux",
+      "title": "What About Peace",
+      "original_release_date": "2026-09-18",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5f7ccd5c-fef1-4834-ad9c-6f23b130183d"
+      },
+      "discovered_at": "2026-12-13T21:31:31.088106+00:00"
+    },
+    {
+      "id": "mb:b5c0c3d5-66e4-4db0-ab50-c9931825228f",
+      "artist": "Big Country Redux",
+      "title": "Troubled Man",
+      "original_release_date": "2026-09-18",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b5c0c3d5-66e4-4db0-ab50-c9931825228f"
+      },
+      "discovered_at": "2026-12-13T21:31:31.088058+00:00"
+    },
+    {
+      "id": "mb:8ab54b2c-740f-49b2-87dc-f31e1d615d56",
+      "artist": "Big Country Redux",
+      "title": "The Hostage Speaks",
+      "original_release_date": "2026-09-18",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8ab54b2c-740f-49b2-87dc-f31e1d615d56"
+      },
+      "discovered_at": "2026-12-13T21:31:31.088014+00:00"
+    },
+    {
+      "id": "mb:5bc725a4-182a-4f12-8496-a36983e9fcad",
+      "artist": "Big Country Redux",
+      "title": "Pan American Irish Girl",
+      "original_release_date": "2026-09-18",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5bc725a4-182a-4f12-8496-a36983e9fcad"
+      },
+      "discovered_at": "2026-12-13T21:31:31.088128+00:00"
+    },
+    {
+      "id": "mb:4fe7c2e3-1e96-4ca3-83a7-ae370ee47ba7",
+      "artist": "Big Country Redux",
+      "title": "Normal",
+      "original_release_date": "2026-09-18",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4fe7c2e3-1e96-4ca3-83a7-ae370ee47ba7"
+      },
+      "discovered_at": "2026-12-13T21:31:31.088116+00:00"
+    },
+    {
+      "id": "mb:6906a940-4d9b-475f-a57c-ec97eff3c86c",
+      "artist": "Big Country Redux",
+      "title": "Never Take Your Place",
+      "original_release_date": "2026-09-18",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6906a940-4d9b-475f-a57c-ec97eff3c86c"
+      },
+      "discovered_at": "2026-12-13T21:31:31.088096+00:00"
+    },
+    {
+      "id": "mb:0dbe91d2-a539-46ef-8800-d039eb838304",
+      "artist": "Big Country Redux",
+      "title": "Kiss The Girl Goodbye",
+      "original_release_date": "2026-09-18",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0dbe91d2-a539-46ef-8800-d039eb838304"
+      },
+      "discovered_at": "2026-12-13T21:31:31.088139+00:00"
+    },
+    {
+      "id": "mb:d00eb9d1-3066-4af4-8eed-7562fcff3d84",
+      "artist": "Big Country Redux",
+      "title": "God’s Great Mistake (Part 1)",
+      "original_release_date": "2026-09-18",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d00eb9d1-3066-4af4-8eed-7562fcff3d84"
+      },
+      "discovered_at": "2026-12-13T21:31:31.088083+00:00"
+    },
+    {
+      "id": "mb:99d6cab6-a3b7-4298-aacb-4231edf35c34",
+      "artist": "Big Country Redux",
+      "title": "Eastworld",
+      "original_release_date": "2026-09-18",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/99d6cab6-a3b7-4298-aacb-4231edf35c34"
+      },
+      "discovered_at": "2026-12-13T21:31:31.088149+00:00"
+    },
+    {
       "id": "mb:a8f67ba5-efa5-4df6-81f3-d2f42ac6caae",
       "artist": "Big Audio Dynamite",
       "title": "C’mon Everybody Beatbox",
@@ -102501,6 +103492,204 @@
         "musicbrainz": "https://musicbrainz.org/recording/bdd2b25d-e342-46f4-bc6f-1232b32efb45"
       },
       "discovered_at": "2026-11-01T13:23:17.220916+00:00"
+    },
+    {
+      "id": "mb:402a2cde-4a07-431a-9d56-7d37a953741d",
+      "artist": "D-Tension & The Secrets",
+      "title": "Violated",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/402a2cde-4a07-431a-9d56-7d37a953741d"
+      },
+      "discovered_at": "2026-12-13T21:31:43.006121+00:00"
+    },
+    {
+      "id": "mb:6ce719e2-6044-4da5-903a-af6f2ce96ccd",
+      "artist": "D-Tension & The Secrets",
+      "title": "Troll Farm",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6ce719e2-6044-4da5-903a-af6f2ce96ccd"
+      },
+      "discovered_at": "2026-12-13T21:31:43.006168+00:00"
+    },
+    {
+      "id": "mb:caad3238-22ab-4139-bab7-dd432c046bb4",
+      "artist": "D-Tension & The Secrets",
+      "title": "Talking to the Mirror",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/caad3238-22ab-4139-bab7-dd432c046bb4"
+      },
+      "discovered_at": "2026-12-13T21:31:43.006179+00:00"
+    },
+    {
+      "id": "mb:89b7d141-e8f2-47db-bced-20fcf356509a",
+      "artist": "D-Tension & The Secrets",
+      "title": "Out of the Middle",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/89b7d141-e8f2-47db-bced-20fcf356509a"
+      },
+      "discovered_at": "2026-12-13T21:31:43.006211+00:00"
+    },
+    {
+      "id": "mb:0289e834-0e42-4e3c-abb9-d74e959cfc1d",
+      "artist": "D-Tension & The Secrets",
+      "title": "Just Gets Better",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0289e834-0e42-4e3c-abb9-d74e959cfc1d"
+      },
+      "discovered_at": "2026-12-13T21:31:43.006157+00:00"
+    },
+    {
+      "id": "mb:ce9228c9-4368-491d-ac1b-edb5ecb227d6",
+      "artist": "D-Tension & The Secrets",
+      "title": "Hate to See You Go",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ce9228c9-4368-491d-ac1b-edb5ecb227d6"
+      },
+      "discovered_at": "2026-12-13T21:31:43.006264+00:00"
+    },
+    {
+      "id": "mb:f08a101d-2778-44a4-bb8c-ad9761e66937",
+      "artist": "D-Tension & The Secrets",
+      "title": "Crime Spree",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f08a101d-2778-44a4-bb8c-ad9761e66937"
+      },
+      "discovered_at": "2026-12-13T21:31:43.006146+00:00"
+    },
+    {
+      "id": "mb:4ca61ef1-c0ec-42cb-8ea5-a697632f8dda",
+      "artist": "D-Tension & The Secrets",
+      "title": "Crab Rangoon",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4ca61ef1-c0ec-42cb-8ea5-a697632f8dda"
+      },
+      "discovered_at": "2026-12-13T21:31:43.006222+00:00"
+    },
+    {
+      "id": "mb:c765f4c6-eec5-489f-a2dd-8100d9caab1c",
+      "artist": "D-Tension & The Secrets",
+      "title": "Banned",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c765f4c6-eec5-489f-a2dd-8100d9caab1c"
+      },
+      "discovered_at": "2026-12-13T21:31:43.006274+00:00"
     },
     {
       "id": "mb:974ec8a8-2bef-4ce8-b6b3-a13c2e2e5458",
@@ -129919,6 +131108,50 @@
       "discovered_at": "2026-10-13T00:39:29.130756+00:00"
     },
     {
+      "id": "mb:368dc85a-392c-4bd9-87be-6daef1eb0ece",
+      "artist": "Bayside Kings",
+      "title": "Olho por Olho",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/368dc85a-392c-4bd9-87be-6daef1eb0ece"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366897+00:00"
+    },
+    {
+      "id": "mb:11ba42bb-d7ab-4835-a274-962b8fd9d8fd",
+      "artist": "Bayside Kings",
+      "title": "Fazer Acontecer (Just Do It)",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/11ba42bb-d7ab-4835-a274-962b8fd9d8fd"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366913+00:00"
+    },
+    {
       "id": "mb:fbf43bb5-b36a-41f2-91ba-635a476f4731",
       "artist": "Baths",
       "title": "Yumyucker",
@@ -145936,6 +147169,28 @@
       "discovered_at": "2026-11-13T06:43:18.265704+00:00"
     },
     {
+      "id": "mb:7f580c2b-6fc1-44ed-ab8b-c2693ffbead5",
+      "artist": "Montana Madness",
+      "title": "Welcome to the Madness",
+      "original_release_date": "2026-08-17",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7f580c2b-6fc1-44ed-ab8b-c2693ffbead5"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859739+00:00"
+    },
+    {
       "id": "mb:d344da8e-d0a8-43ec-91af-c5206a9f52ee",
       "artist": "Foxes in Fiction",
       "title": "Say Yes to Violence (Benoît Pioulard rework)",
@@ -150622,6 +151877,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/e69b6765-b788-4993-b68d-42c2d883d3df"
       },
       "discovered_at": "2026-10-05T05:38:49.779989+00:00"
+    },
+    {
+      "id": "mb:0e647047-e72b-45b9-a0a5-14d9ccf492ff",
+      "artist": "Mr. Madness",
+      "title": "Osmium",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0e647047-e72b-45b9-a0a5-14d9ccf492ff"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859696+00:00"
     },
     {
       "id": "mb:f22ecbf9-08d8-4f74-bca3-5ba227c8e2c6",
@@ -162460,6 +163737,28 @@
       "discovered_at": "2026-10-21T17:11:36.621276+00:00"
     },
     {
+      "id": "mb:06bd8ea8-c7ce-4bdc-8457-b61b2a8313b2",
+      "artist": "Kings Elliot",
+      "title": "Enough",
+      "original_release_date": "2026-08-07",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/06bd8ea8-c7ce-4bdc-8457-b61b2a8313b2"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366998+00:00"
+    },
+    {
       "id": "mb:00e11c7c-b394-488b-bc07-61ae96f76072",
       "artist": "Kiasmos",
       "title": "Told (Kjartan Holm & Sin Fang rework)",
@@ -166000,6 +167299,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/2b19722d-c1ca-4ec0-a4d6-84cc783782a7"
       },
       "discovered_at": "2026-10-15T04:37:25.055525+00:00"
+    },
+    {
+      "id": "mb:da3c50c6-4b0a-431f-912e-8b29c115460d",
+      "artist": "Acryl Madness",
+      "title": "Ecdysis",
+      "original_release_date": "2026-08-07",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/da3c50c6-4b0a-431f-912e-8b29c115460d"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859651+00:00"
     },
     {
       "id": "mb:cff9c5ff-3765-4be2-a633-8077ee737119",
@@ -174646,6 +175967,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/a8a832d2-6cd3-4407-bd21-54d44a689538"
       },
       "discovered_at": "2026-10-17T04:24:59.518594+00:00"
+    },
+    {
+      "id": "mb:f533fd15-9e07-4488-8fa9-f183f16fdaef",
+      "artist": "Common Kings",
+      "title": "Reflections of Me",
+      "original_release_date": "2026-07-31",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f533fd15-9e07-4488-8fa9-f183f16fdaef"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366989+00:00"
     },
     {
       "id": "mb:0178fb84-3c00-4a68-8b3c-0f457b00289e",
@@ -225647,6 +226990,28 @@
       "discovered_at": "2026-10-17T04:24:08.254455+00:00"
     },
     {
+      "id": "mb:281dd840-a3a1-4977-8155-9caa266e2996",
+      "artist": "CONSENSUS MADNESS",
+      "title": "Fighting/Type A",
+      "original_release_date": "2026-06-30",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/281dd840-a3a1-4977-8155-9caa266e2996"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859641+00:00"
+    },
+    {
       "id": "mb:9373be26-d37d-43ce-b327-792118f0fa48",
       "artist": "CONSENSUS MADNESS",
       "title": "Attention",
@@ -239838,6 +241203,28 @@
       "discovered_at": "2026-10-06T18:21:30.045475+00:00"
     },
     {
+      "id": "mb:fe1cd093-aaf1-4445-b9a5-161606bcc892",
+      "artist": "Autumn Kings",
+      "title": "GONE, GONE, GONE",
+      "original_release_date": "2026-06-25",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/fe1cd093-aaf1-4445-b9a5-161606bcc892"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366947+00:00"
+    },
+    {
       "id": "mb:fc8c43a5-1743-4817-81b3-de46e583b058",
       "artist": "Ankit Menon, Sid Sriram, Mohan Rajan, Sushant Sudhakaran & Sawai Bhatt",
       "title": "Yaar Yaarival",
@@ -248043,6 +249430,50 @@
         "musicbrainz": "https://musicbrainz.org/recording/201a4b95-0803-4644-9573-1a5a1febfef0"
       },
       "discovered_at": "2026-10-04T12:20:51.809620+00:00"
+    },
+    {
+      "id": "mb:5c0ec3fc-793b-4ca2-9993-719d4b093a87",
+      "artist": "Kings Return",
+      "title": "Can You Stand the Rain",
+      "original_release_date": "2026-06-19",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5c0ec3fc-793b-4ca2-9993-719d4b093a87"
+      },
+      "discovered_at": "2026-12-13T21:31:37.367009+00:00"
+    },
+    {
+      "id": "mb:437bb3cb-e848-407a-a6d6-915b910bd120",
+      "artist": "Kings Return",
+      "title": "Can We Talk",
+      "original_release_date": "2026-06-19",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/437bb3cb-e848-407a-a6d6-915b910bd120"
+      },
+      "discovered_at": "2026-12-13T21:31:37.367019+00:00"
     },
     {
       "id": "mb:fae21a45-d16e-4189-8e2a-bb8bab5058c8",
@@ -289401,6 +290832,28 @@
       "discovered_at": "2026-10-17T10:43:20.261974+00:00"
     },
     {
+      "id": "mb:201ca863-a813-457c-b865-b5c72d4079ff",
+      "artist": "Gipsy Kings",
+      "title": "Djôbi, Djôba",
+      "original_release_date": "2026-05-29",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/201ca863-a813-457c-b865-b5c72d4079ff"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366925+00:00"
+    },
+    {
       "id": "mb:552c6c19-baa7-4372-a228-ec4a0c193aaf",
       "artist": "Ghost Patterns",
       "title": "Silhouette",
@@ -304988,6 +306441,28 @@
       "discovered_at": "2026-10-17T04:24:59.518366+00:00"
     },
     {
+      "id": "mb:280dedf9-89e6-44db-9061-a26daab8873f",
+      "artist": "Kottonmouth Kings",
+      "title": "Break the Chains",
+      "original_release_date": "2026-05-22",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/280dedf9-89e6-44db-9061-a26daab8873f"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366937+00:00"
+    },
+    {
       "id": "mb:ccb3670e-acef-430e-ad2e-a13cc34e96ae",
       "artist": "King Gizzard & the Lizard Wizard",
       "title": "K.K. Tetrachromacy",
@@ -311702,6 +313177,28 @@
       "discovered_at": "2026-10-17T04:24:59.518483+00:00"
     },
     {
+      "id": "mb:1164ed42-9992-4055-a781-fbdbe0329c85",
+      "artist": "Imaginary Kings",
+      "title": "The Possessive Pronoun",
+      "original_release_date": "2026-05-20",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1164ed42-9992-4055-a781-fbdbe0329c85"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366959+00:00"
+    },
+    {
       "id": "mb:d777eb25-2fa3-4329-9554-26e6e5d224f9",
       "artist": "Imaginary Kings",
       "title": "Summer Houses",
@@ -311722,6 +313219,50 @@
         "musicbrainz": "https://musicbrainz.org/recording/d777eb25-2fa3-4329-9554-26e6e5d224f9"
       },
       "discovered_at": "2026-10-17T04:24:59.518470+00:00"
+    },
+    {
+      "id": "mb:ccdccc37-21b7-4576-a874-9be76e7a4d06",
+      "artist": "Imaginary Kings",
+      "title": "Stolen Thunder",
+      "original_release_date": "2026-05-20",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ccdccc37-21b7-4576-a874-9be76e7a4d06"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366968+00:00"
+    },
+    {
+      "id": "mb:f15142a2-f500-407a-88a3-91150c86bc3f",
+      "artist": "Imaginary Kings",
+      "title": "Dichotomy",
+      "original_release_date": "2026-05-20",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f15142a2-f500-407a-88a3-91150c86bc3f"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366978+00:00"
     },
     {
       "id": "mb:8c79cbe5-ecc4-48a7-be55-5b4e320e87c6",
@@ -361287,6 +362828,28 @@
       "discovered_at": "2026-10-16T11:22:44.921748+00:00"
     },
     {
+      "id": "mb:8d5ce09a-f5ab-4757-8b46-090bbea2a27d",
+      "artist": "Montana Madness",
+      "title": "Digital Footprint",
+      "original_release_date": "2026-04-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8d5ce09a-f5ab-4757-8b46-090bbea2a27d"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859728+00:00"
+    },
+    {
       "id": "mb:584cdef7-c818-4297-8e6a-be7ec8fc3b2b",
       "artist": "Mistue, Aqua Naima & The Paradox Music Team",
       "title": "Part of Me",
@@ -403160,6 +404723,28 @@
       "discovered_at": "2026-10-17T04:24:59.518513+00:00"
     },
     {
+      "id": "mb:dd19bf46-71c3-43bf-9dfb-dbd5a6120127",
+      "artist": "Kings Kaleidoscope",
+      "title": "UP A LEVEL",
+      "original_release_date": "2026-04-10",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/dd19bf46-71c3-43bf-9dfb-dbd5a6120127"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366805+00:00"
+    },
+    {
       "id": "mb:d2d05da3-eaad-48e8-b057-3105483f3209",
       "artist": "Kent Osborne",
       "title": "Poison Ivy",
@@ -417692,6 +419277,28 @@
       "discovered_at": "2026-10-08T23:20:56.644517+00:00"
     },
     {
+      "id": "mb:545889cb-5aed-4364-9bc7-0069581cd3d5",
+      "artist": "Montana Madness",
+      "title": "Madness By Design",
+      "original_release_date": "2026-04-01",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/545889cb-5aed-4364-9bc7-0069581cd3d5"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859707+00:00"
+    },
+    {
       "id": "mb:dfeaee81-0ca0-47b7-ba7c-553c7ab9c5c3",
       "artist": "Mighty Fine Company",
       "title": "Yesterfriend",
@@ -429534,6 +431141,28 @@
       "discovered_at": "2026-10-17T04:24:59.518301+00:00"
     },
     {
+      "id": "mb:6f353cad-a734-4972-b12c-b0fd7cd17483",
+      "artist": "Krooked Kings",
+      "title": "Sleep Tonight",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6f353cad-a734-4972-b12c-b0fd7cd17483"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366858+00:00"
+    },
+    {
       "id": "mb:9ccb0be9-d8a5-4d7a-b21c-71a29d1fc183",
       "artist": "Krooked Kings",
       "title": "My Friend Max",
@@ -429556,6 +431185,28 @@
       "discovered_at": "2026-10-17T04:24:59.518287+00:00"
     },
     {
+      "id": "mb:d72f55ef-0eb6-4fed-a8d2-a4f3625b3f69",
+      "artist": "Krooked Kings",
+      "title": "In Another Life",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d72f55ef-0eb6-4fed-a8d2-a4f3625b3f69"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366829+00:00"
+    },
+    {
       "id": "mb:aeed1207-fb4a-4bb6-bf06-2c9c5fa38bc7",
       "artist": "Krooked Kings",
       "title": "Fix This",
@@ -429576,6 +431227,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/aeed1207-fb4a-4bb6-bf06-2c9c5fa38bc7"
       },
       "discovered_at": "2026-10-17T04:24:59.518272+00:00"
+    },
+    {
+      "id": "mb:f61a791b-89de-4f60-a3f6-45c96dba3a7c",
+      "artist": "Krooked Kings",
+      "title": "Drinking’s Not Enough",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f61a791b-89de-4f60-a3f6-45c96dba3a7c"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366848+00:00"
     },
     {
       "id": "mb:3f9368ac-e56a-42ec-9b47-15a07fbe20ae",
@@ -438773,6 +440446,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/780e7ff8-a5f8-4f30-aee9-71c72c15251c"
       },
       "discovered_at": "2026-10-05T14:36:05.418345+00:00"
+    },
+    {
+      "id": "mb:27d9e7fb-c7d2-4449-8f52-c33313de50a1",
+      "artist": "Montana Madness",
+      "title": "Sober Mind of Madness",
+      "original_release_date": "2026-03-25",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/27d9e7fb-c7d2-4449-8f52-c33313de50a1"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859718+00:00"
     },
     {
       "id": "mb:fdb6b360-82fd-4690-b5cf-1b9810803cc6",
@@ -472441,6 +474136,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/82fc5933-740c-4e88-99aa-91088e76b0db"
       },
       "discovered_at": "2026-10-30T12:54:01.386428+00:00"
+    },
+    {
+      "id": "mb:42d8b555-939e-40e6-9561-f22cab781c7f",
+      "artist": "Montana Madness",
+      "title": "The Devil's Nephew",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/42d8b555-939e-40e6-9561-f22cab781c7f"
+      },
+      "discovered_at": "2026-12-13T21:31:14.859749+00:00"
     },
     {
       "id": "mb:d69f3daf-202b-4c7b-907b-fc71ad0a648f",
@@ -535177,6 +536894,50 @@
       "discovered_at": "2026-11-08T05:59:13.443151+00:00"
     },
     {
+      "id": "mb:341f65ee-e591-4c5c-aa14-8031eaed5a6e",
+      "artist": "Rammstein",
+      "title": "Du riechst so gut (Rmx By Sascha Konietzko)",
+      "original_release_date": "2026-02-05",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/341f65ee-e591-4c5c-aa14-8031eaed5a6e"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843908+00:00"
+    },
+    {
+      "id": "mb:f55b5290-16d8-4c0c-9c50-caf1a233a9ea",
+      "artist": "Rammstein",
+      "title": "Der Meister",
+      "original_release_date": "2026-02-05",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f55b5290-16d8-4c0c-9c50-caf1a233a9ea"
+      },
+      "discovered_at": "2026-12-13T21:31:12.843888+00:00"
+    },
+    {
       "id": "mb:a3a36314-8dd1-4697-8490-3cfe998bf0c4",
       "artist": "Rabbit horn's",
       "title": "海底撈月",
@@ -564591,6 +566352,50 @@
       "discovered_at": "2026-09-25T21:34:58.046926+00:00"
     },
     {
+      "id": "mb:f4429e4d-0746-4d43-901c-96291d5fb154",
+      "artist": "Garlic Kings",
+      "title": "Я до тебя дойду",
+      "original_release_date": "2026-01-21",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f4429e4d-0746-4d43-901c-96291d5fb154"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366886+00:00"
+    },
+    {
+      "id": "mb:6b9feee4-c72a-4781-8a86-51286c56128d",
+      "artist": "Garlic Kings",
+      "title": "Корабль рабов",
+      "original_release_date": "2026-01-21",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6b9feee4-c72a-4781-8a86-51286c56128d"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366872+00:00"
+    },
+    {
       "id": "mb:48d2fe06-7c7d-465b-adeb-a996224557e7",
       "artist": "Garlic Kings",
       "title": "Баня",
@@ -589880,6 +591685,28 @@
       "discovered_at": "2026-10-17T04:24:59.518410+00:00"
     },
     {
+      "id": "mb:81cd104c-81bd-4185-960f-2a72178c0f17",
+      "artist": "Lilac Kings",
+      "title": "Sleeping Quarters",
+      "original_release_date": "2026-01-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/81cd104c-81bd-4185-960f-2a72178c0f17"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366775+00:00"
+    },
+    {
       "id": "mb:7e04ee50-fc87-42b0-a86a-5e8646361a65",
       "artist": "Lilac Kings",
       "title": "Sick Set Bro",
@@ -589966,6 +591793,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/d849aaef-5a2b-4a2c-9046-657ce22861ae"
       },
       "discovered_at": "2026-10-17T04:24:59.518546+00:00"
+    },
+    {
+      "id": "mb:809a1f21-577d-43da-a460-0917dc694d90",
+      "artist": "Lilac Kings",
+      "title": "Fireside Cigarette",
+      "original_release_date": "2026-01-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/809a1f21-577d-43da-a460-0917dc694d90"
+      },
+      "discovered_at": "2026-12-13T21:31:37.366818+00:00"
     },
     {
       "id": "mb:08aab933-a4c2-4927-ad61-602f9465be1a",
@@ -601232,6 +603081,50 @@
       "discovered_at": "2026-10-01T22:40:50.164995+00:00"
     },
     {
+      "id": "mb:5e11dae3-5384-4c58-ab16-996622a84343",
+      "artist": "Can Can",
+      "title": "Tango",
+      "original_release_date": "2026",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5e11dae3-5384-4c58-ab16-996622a84343"
+      },
+      "discovered_at": "2026-12-13T21:31:39.073800+00:00"
+    },
+    {
+      "id": "mb:f50f513e-f499-4585-8469-fb44b5622bc2",
+      "artist": "Can Can",
+      "title": "Oppenheimer",
+      "original_release_date": "2026",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f50f513e-f499-4585-8469-fb44b5622bc2"
+      },
+      "discovered_at": "2026-12-13T21:31:39.073829+00:00"
+    },
+    {
       "id": "mb:8b0c00a0-633d-4b7a-8a8e-e341b056069c",
       "artist": "Calvin Harris feat. Example",
       "title": "We'll Be Coming Back (DJ Beats)",
@@ -603279,15 +605172,15 @@
     }
   ],
   "stats": {
-    "total": 27415,
-    "released": 27413,
+    "total": 27501,
+    "released": 27499,
     "upcoming": 2,
-    "pending": 15148,
+    "pending": 15179,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 12265,
+    "review_queue": 12320,
     "discarded": 0,
-    "louder_yes": 15149,
-    "review": 12266
+    "louder_yes": 15180,
+    "review": 12321
   }
 }
