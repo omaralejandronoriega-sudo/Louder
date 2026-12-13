@@ -1,6 +1,6 @@
 # Auditoría Louder Artistas
 
-Generada: 2026-12-13T06:36:51.499299+00:00
+Generada: 2026-12-13T22:17:15.650979+00:00
 
 ## Resumen
 
@@ -20,12 +20,12 @@ Generada: 2026-12-13T06:36:51.499299+00:00
 - Galerías ya revisadas: 7864/7925 (99.23%)
 - Artistas con canciones: 7919/7925
 - Canciones totales: 18232
-- Canciones con portada efectiva: 13733/18232 (75.32%)
-- Canciones sin portada: 4499
+- Canciones con portada efectiva: 13734/18232 (75.33%)
+- Canciones sin portada: 4498
 - Canciones agrupadas en Otras: 5942
 
 ## Casos solicitados
 
-- boylife: plays=25, tracks=1, imagen=sí, bio=sí, portadas faltantes=0, Otras=1, faltantes core=ninguno.
+- boylife: plays=26, tracks=1, imagen=sí, bio=sí, portadas faltantes=0, Otras=1, faltantes core=ninguno.
 - Monsune: plays=27, tracks=1, imagen=sí, bio=sí, portadas faltantes=0, Otras=1, faltantes core=ninguno.
 - monsun: no localizado entre perfiles públicos normalizados.
