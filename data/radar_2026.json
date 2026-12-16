@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-16T08:32:18.373344+00:00",
-  "scan_cursor": 4012,
+  "updated_at": "2026-12-16T21:03:52.966860+00:00",
+  "scan_cursor": 4072,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -53,6 +53,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/c0a2ea71-7d3d-4c2b-9a81-f52587594e4f"
       },
       "discovered_at": "2026-11-11T06:15:34.822677+00:00"
+    },
+    {
+      "id": "mb:17e141da-e93d-413b-8ff7-c36f1666ffc8",
+      "artist": "Rosegarden Funeral Party",
+      "title": "Ruins",
+      "original_release_date": "2026-12-11",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/17e141da-e93d-413b-8ff7-c36f1666ffc8"
+      },
+      "discovered_at": "2026-12-16T21:02:54.884774+00:00"
     },
     {
       "id": "mb:47bb252b-e17f-460a-8f24-207d0a0becec",
@@ -8438,6 +8460,28 @@
       "discovered_at": "2026-11-25T08:31:18.811658+00:00"
     },
     {
+      "id": "mb:009cf7cc-0412-441c-b64e-0fe9a9029604",
+      "artist": "Tele Novella",
+      "title": "I Still Do",
+      "original_release_date": "2026-11-19",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/009cf7cc-0412-441c-b64e-0fe9a9029604"
+      },
+      "discovered_at": "2026-12-16T21:03:14.521480+00:00"
+    },
+    {
       "id": "mb:e1e72efb-8c64-4f12-a289-31e6c71dc3fb",
       "artist": "SDP, JazzDP, Capital Bra & The Capital Dance Orchestra",
       "title": "Viva la Dealer - JazzDP",
@@ -9934,6 +9978,72 @@
       "discovered_at": "2026-10-01T22:41:35.048435+00:00"
     },
     {
+      "id": "mb:a7bb2e7b-1dc9-41f8-959c-22f1eb8f46c3",
+      "artist": "Quinn Oulton",
+      "title": "Treading Water",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a7bb2e7b-1dc9-41f8-959c-22f1eb8f46c3"
+      },
+      "discovered_at": "2026-12-16T21:02:52.652657+00:00"
+    },
+    {
+      "id": "mb:f449ee58-f339-400d-806e-83ebca44a83c",
+      "artist": "Quinn Oulton",
+      "title": "Lose the Mask",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f449ee58-f339-400d-806e-83ebca44a83c"
+      },
+      "discovered_at": "2026-12-16T21:02:52.652622+00:00"
+    },
+    {
+      "id": "mb:8a1290fb-f418-4b2b-b1ba-a9a0ca0d42d0",
+      "artist": "Quinn Oulton",
+      "title": "Guns Blazing",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8a1290fb-f418-4b2b-b1ba-a9a0ca0d42d0"
+      },
+      "discovered_at": "2026-12-16T21:02:52.652647+00:00"
+    },
+    {
       "id": "mb:403fb94b-2463-4530-9139-28f6a675eff1",
       "artist": "Quinn Oulton",
       "title": "Grateful",
@@ -9956,6 +10066,28 @@
       "discovered_at": "2026-10-18T04:31:28.292702+00:00"
     },
     {
+      "id": "mb:75fa60d5-4ce7-4699-a627-a02cbe681372",
+      "artist": "Quinn Oulton",
+      "title": "Comfort Food",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/75fa60d5-4ce7-4699-a627-a02cbe681372"
+      },
+      "discovered_at": "2026-12-16T21:02:52.652666+00:00"
+    },
+    {
       "id": "mb:9b0f8cd0-7cb7-4349-bcb8-3f26068c19db",
       "artist": "Quinn Oulton",
       "title": "Cold Blooded",
@@ -9976,6 +10108,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/9b0f8cd0-7cb7-4349-bcb8-3f26068c19db"
       },
       "discovered_at": "2026-10-18T04:31:28.292690+00:00"
+    },
+    {
+      "id": "mb:fa99f6c1-37d0-480f-bb76-f25e36b18d55",
+      "artist": "Quinn Oulton",
+      "title": "Catastrophe",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/fa99f6c1-37d0-480f-bb76-f25e36b18d55"
+      },
+      "discovered_at": "2026-12-16T21:02:52.652637+00:00"
     },
     {
       "id": "mb:7383a4a5-a47a-46e6-af48-a2d444011714",
@@ -42626,6 +42780,182 @@
       "discovered_at": "2026-12-10T22:39:09.561014+00:00"
     },
     {
+      "id": "mb:7c427fb8-1c8a-4768-bc05-a67f293046e6",
+      "artist": "Yannis Rianta",
+      "title": "Window to the Sea",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7c427fb8-1c8a-4768-bc05-a67f293046e6"
+      },
+      "discovered_at": "2026-12-16T21:03:36.603072+00:00"
+    },
+    {
+      "id": "mb:880c03a0-7540-4806-b831-a4c884e36ef9",
+      "artist": "Yannis Rianta",
+      "title": "Secret",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/880c03a0-7540-4806-b831-a4c884e36ef9"
+      },
+      "discovered_at": "2026-12-16T21:03:36.603127+00:00"
+    },
+    {
+      "id": "mb:5f86cc58-1ffe-4e58-84d6-a095ed4d2641",
+      "artist": "Yannis Rianta",
+      "title": "Nothing Lasts Forever",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5f86cc58-1ffe-4e58-84d6-a095ed4d2641"
+      },
+      "discovered_at": "2026-12-16T21:03:36.603116+00:00"
+    },
+    {
+      "id": "mb:ce89b585-ffe1-4e1f-b991-137c5b91ced8",
+      "artist": "Yannis Rianta",
+      "title": "Louanne",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ce89b585-ffe1-4e1f-b991-137c5b91ced8"
+      },
+      "discovered_at": "2026-12-16T21:03:36.603136+00:00"
+    },
+    {
+      "id": "mb:332deeef-3d56-47a4-9ac1-bf99658e23e8",
+      "artist": "Yannis Rianta",
+      "title": "Every Time You'll Say Come Home",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/332deeef-3d56-47a4-9ac1-bf99658e23e8"
+      },
+      "discovered_at": "2026-12-16T21:03:36.603159+00:00"
+    },
+    {
+      "id": "mb:15ac212e-45d9-4b18-9ba2-4082c5a6e184",
+      "artist": "Yannis Rianta",
+      "title": "Equinox",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/15ac212e-45d9-4b18-9ba2-4082c5a6e184"
+      },
+      "discovered_at": "2026-12-16T21:03:36.603028+00:00"
+    },
+    {
+      "id": "mb:41f8af23-4a1d-4736-9fe6-8cd593e7f5a6",
+      "artist": "Yannis Rianta",
+      "title": "Different Times",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/41f8af23-4a1d-4736-9fe6-8cd593e7f5a6"
+      },
+      "discovered_at": "2026-12-16T21:03:36.603103+00:00"
+    },
+    {
+      "id": "mb:36876243-7553-4049-b2a1-ee034c1f8416",
+      "artist": "Yannis Rianta",
+      "title": "All This Light",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/36876243-7553-4049-b2a1-ee034c1f8416"
+      },
+      "discovered_at": "2026-12-16T21:03:36.603146+00:00"
+    },
+    {
       "id": "mb:275f8a01-04d3-4041-8cba-fb44c9c1f780",
       "artist": "XL Poncho",
       "title": "Tell It Me Straight",
@@ -66089,6 +66419,28 @@
       "discovered_at": "2026-09-25T21:35:23.528966+00:00"
     },
     {
+      "id": "mb:28f8d4b3-d4da-48c1-b74e-4e263d7259d6",
+      "artist": "James Quinn",
+      "title": "A Gentle Sunlight (Orchestral)",
+      "original_release_date": "2026-10-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/28f8d4b3-d4da-48c1-b74e-4e263d7259d6"
+      },
+      "discovered_at": "2026-12-16T21:02:52.652700+00:00"
+    },
+    {
       "id": "mb:dda5b9b1-7761-489d-af1a-b9936fab9f81",
       "artist": "Howlin’ Jaws",
       "title": "Up on the Roof",
@@ -77837,6 +78189,336 @@
       "discovered_at": "2026-10-14T04:51:52.196241+00:00"
     },
     {
+      "id": "mb:c95ab234-7729-4f4a-8185-ad0f5e53edd7",
+      "artist": "Oskar Haag",
+      "title": "Wind",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c95ab234-7729-4f4a-8185-ad0f5e53edd7"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349808+00:00"
+    },
+    {
+      "id": "mb:41cd6c2f-4526-4b3a-bcb7-7d8af967a7c6",
+      "artist": "Oskar Haag",
+      "title": "The Day",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/41cd6c2f-4526-4b3a-bcb7-7d8af967a7c6"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349731+00:00"
+    },
+    {
+      "id": "mb:73b9baf8-2eed-4de8-9790-a667a9596604",
+      "artist": "Oskar Haag",
+      "title": "Surf Song",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/73b9baf8-2eed-4de8-9790-a667a9596604"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349800+00:00"
+    },
+    {
+      "id": "mb:76cf607f-c0a6-49fe-9f70-e8b74f6601b2",
+      "artist": "Oskar Haag",
+      "title": "Still Dressed in Gold",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/76cf607f-c0a6-49fe-9f70-e8b74f6601b2"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349770+00:00"
+    },
+    {
+      "id": "mb:4d3f666e-cbd5-40d9-9781-66739a426295",
+      "artist": "Oskar Haag",
+      "title": "Say What You Want",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4d3f666e-cbd5-40d9-9781-66739a426295"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349780+00:00"
+    },
+    {
+      "id": "mb:225cb194-c5e8-4ca4-9d06-53c854e78fa0",
+      "artist": "Oskar Haag",
+      "title": "Sailor and the Sea",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/225cb194-c5e8-4ca4-9d06-53c854e78fa0"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349760+00:00"
+    },
+    {
+      "id": "mb:24ba82c4-0ca8-466a-920b-ac89cddbb88d",
+      "artist": "Oskar Haag",
+      "title": "Parents",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/24ba82c4-0ca8-466a-920b-ac89cddbb88d"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349692+00:00"
+    },
+    {
+      "id": "mb:40701a4a-f96c-414b-b57b-ba56991d6e88",
+      "artist": "Oskar Haag",
+      "title": "Lover and His Lass",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/40701a4a-f96c-414b-b57b-ba56991d6e88"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349705+00:00"
+    },
+    {
+      "id": "mb:4e0da441-503f-47d3-b7fd-0518d18e8e24",
+      "artist": "Oskar Haag",
+      "title": "Lost Cause",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4e0da441-503f-47d3-b7fd-0518d18e8e24"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349819+00:00"
+    },
+    {
+      "id": "mb:f74bfe48-5744-4b88-afac-a9287e7ea5f7",
+      "artist": "Oskar Haag",
+      "title": "Leaving Town Tonight",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f74bfe48-5744-4b88-afac-a9287e7ea5f7"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349791+00:00"
+    },
+    {
+      "id": "mb:b63733ce-1f89-4c4b-9152-564a4ec4d696",
+      "artist": "Oskar Haag",
+      "title": "Interlude",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b63733ce-1f89-4c4b-9152-564a4ec4d696"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349717+00:00"
+    },
+    {
+      "id": "mb:32250171-7590-461c-a40d-01fb7b8dc792",
+      "artist": "Oskar Haag",
+      "title": "I Wish Change Was Real",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/32250171-7590-461c-a40d-01fb7b8dc792"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349663+00:00"
+    },
+    {
+      "id": "mb:b09f1881-ae63-4f74-bbf0-06f306eb6cef",
+      "artist": "Oskar Haag",
+      "title": "Face",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b09f1881-ae63-4f74-bbf0-06f306eb6cef"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349750+00:00"
+    },
+    {
+      "id": "mb:cc4bccc0-9b8d-435c-a7c2-5e27c8ee8c08",
+      "artist": "Oskar Haag",
+      "title": "Drop Out",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/cc4bccc0-9b8d-435c-a7c2-5e27c8ee8c08"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349828+00:00"
+    },
+    {
+      "id": "mb:0d8f35b5-8b11-4411-8546-f4a70436183e",
+      "artist": "Oskar Haag",
+      "title": "Der Kuss",
+      "original_release_date": "2026-09-25",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0d8f35b5-8b11-4411-8546-f4a70436183e"
+      },
+      "discovered_at": "2026-12-16T21:02:48.349741+00:00"
+    },
+    {
       "id": "mb:bf7627a4-0140-4e60-8e62-86f7011a3577",
       "artist": "Orbital",
       "title": "Walk Now",
@@ -88598,6 +89280,28 @@
       "discovered_at": "2026-10-08T23:20:37.991472+00:00"
     },
     {
+      "id": "mb:8f29a467-ba8c-45f7-a65f-2c8db616365f",
+      "artist": "Wild Pink",
+      "title": "Strange Love",
+      "original_release_date": "2026-09-18",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "review",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8f29a467-ba8c-45f7-a65f-2c8db616365f"
+      },
+      "discovered_at": "2026-10-18T04:32:25.765153+00:00"
+    },
+    {
       "id": "mb:9dd7fd03-c500-4850-8829-f0d9201f02d3",
       "artist": "Whirr",
       "title": "Wish I Could Give You The World",
@@ -91236,28 +91940,6 @@
         "musicbrainz": "https://musicbrainz.org/recording/0f31966e-2c0a-432f-b91a-09cb0ec923cd"
       },
       "discovered_at": "2026-12-10T02:59:09.973977+00:00"
-    },
-    {
-      "id": "mb:8f29a467-ba8c-45f7-a65f-2c8db616365f",
-      "artist": "Ratboys & Wild Pink",
-      "title": "Strange Love (Wild Pink)",
-      "original_release_date": "2026-09-18",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "released",
-      "download_status": "review",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/8f29a467-ba8c-45f7-a65f-2c8db616365f"
-      },
-      "discovered_at": "2026-10-18T04:32:25.765153+00:00"
     },
     {
       "id": "mb:835de480-bcfc-42fb-81f7-dc3f1276a526",
@@ -127080,6 +127762,270 @@
         "musicbrainz": "https://musicbrainz.org/recording/b81fd2f6-da37-4030-a7af-e14ae2541512"
       },
       "discovered_at": "2026-10-07T23:05:09.427277+00:00"
+    },
+    {
+      "id": "mb:684dc2ad-6554-497b-8d41-6900e02d4012",
+      "artist": "The Guest List",
+      "title": "You Should Care",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/684dc2ad-6554-497b-8d41-6900e02d4012"
+      },
+      "discovered_at": "2026-12-16T21:03:16.608658+00:00"
+    },
+    {
+      "id": "mb:54a2f4a4-eb91-40c7-8c93-61f9ba893896",
+      "artist": "The Guest List",
+      "title": "Weatherman",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/54a2f4a4-eb91-40c7-8c93-61f9ba893896"
+      },
+      "discovered_at": "2026-12-16T21:03:16.608551+00:00"
+    },
+    {
+      "id": "mb:e96e2394-56c6-4beb-8fc8-8ccdc0fb5b1d",
+      "artist": "The Guest List",
+      "title": "The Only Ones",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e96e2394-56c6-4beb-8fc8-8ccdc0fb5b1d"
+      },
+      "discovered_at": "2026-12-16T21:03:16.608583+00:00"
+    },
+    {
+      "id": "mb:22951e95-675e-4dfc-8116-be32beb29440",
+      "artist": "The Guest List",
+      "title": "Something Real",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/22951e95-675e-4dfc-8116-be32beb29440"
+      },
+      "discovered_at": "2026-12-16T21:03:16.608648+00:00"
+    },
+    {
+      "id": "mb:20472641-7b05-47c2-9086-9adfff74edd7",
+      "artist": "The Guest List",
+      "title": "Slow Down Sally",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/20472641-7b05-47c2-9086-9adfff74edd7"
+      },
+      "discovered_at": "2026-12-16T21:03:16.608621+00:00"
+    },
+    {
+      "id": "mb:e615bb31-8fa2-4a56-b3a3-a9b3a4613375",
+      "artist": "The Guest List",
+      "title": "Sick Animal",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e615bb31-8fa2-4a56-b3a3-a9b3a4613375"
+      },
+      "discovered_at": "2026-12-16T21:03:16.608686+00:00"
+    },
+    {
+      "id": "mb:de7f0237-3d9b-4f0c-97eb-67509e474a56",
+      "artist": "The Guest List",
+      "title": "Ruine",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/de7f0237-3d9b-4f0c-97eb-67509e474a56"
+      },
+      "discovered_at": "2026-12-16T21:03:16.608676+00:00"
+    },
+    {
+      "id": "mb:70a20371-f94e-46c0-8858-afa61a54c457",
+      "artist": "The Guest List",
+      "title": "Pink",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/70a20371-f94e-46c0-8858-afa61a54c457"
+      },
+      "discovered_at": "2026-12-16T21:03:16.608610+00:00"
+    },
+    {
+      "id": "mb:b71a20bc-5e2e-4f2f-b7d1-8ed66ff51d19",
+      "artist": "The Guest List",
+      "title": "Mundane",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b71a20bc-5e2e-4f2f-b7d1-8ed66ff51d19"
+      },
+      "discovered_at": "2026-12-16T21:03:16.608695+00:00"
+    },
+    {
+      "id": "mb:f0fbd5c2-56a0-440b-9cb0-0eff4cb3650d",
+      "artist": "The Guest List",
+      "title": "Mary",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f0fbd5c2-56a0-440b-9cb0-0eff4cb3650d"
+      },
+      "discovered_at": "2026-12-16T21:03:16.608667+00:00"
+    },
+    {
+      "id": "mb:79aa1e7a-52be-4783-89b2-3f80868fa699",
+      "artist": "The Guest List",
+      "title": "If Ever Your Devil Is Kind",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/79aa1e7a-52be-4783-89b2-3f80868fa699"
+      },
+      "discovered_at": "2026-12-16T21:03:16.608599+00:00"
+    },
+    {
+      "id": "mb:09fa9160-f575-456a-a0e8-8eb35568e9c7",
+      "artist": "The Guest List",
+      "title": "Craven",
+      "original_release_date": "2026-08-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/09fa9160-f575-456a-a0e8-8eb35568e9c7"
+      },
+      "discovered_at": "2026-12-16T21:03:16.608704+00:00"
     },
     {
       "id": "mb:dce5220c-51fe-4850-a895-c361b75832bc",
@@ -167607,6 +168553,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/c7bc7161-d07f-4fe4-b2f2-83585e98988b"
       },
       "discovered_at": "2026-11-01T13:21:58.646898+00:00"
+    },
+    {
+      "id": "mb:39c16585-8e90-4b9e-a8c1-9a22bf29105d",
+      "artist": "James Quinn",
+      "title": "A Wandering Cloud",
+      "original_release_date": "2026-08-07",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/39c16585-8e90-4b9e-a8c1-9a22bf29105d"
+      },
+      "discovered_at": "2026-12-16T21:02:52.652686+00:00"
     },
     {
       "id": "mb:3054b785-00de-4322-b9fd-9c274784a9d2",
@@ -419751,6 +420719,28 @@
       "discovered_at": "2026-10-28T05:41:06.256388+00:00"
     },
     {
+      "id": "mb:00a84376-146e-48e2-acb2-31e53d919143",
+      "artist": "James Quinn",
+      "title": "Little Dreams",
+      "original_release_date": "2026-04-03",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/00a84376-146e-48e2-acb2-31e53d919143"
+      },
+      "discovered_at": "2026-12-16T21:02:52.652676+00:00"
+    },
+    {
       "id": "mb:9e9758ec-32aa-4f53-a7d5-01b8cff231e5",
       "artist": "Jack White",
       "title": "G.O.D. and the Broken Ribs",
@@ -553680,6 +554670,94 @@
       "discovered_at": "2026-10-13T22:45:03.063054+00:00"
     },
     {
+      "id": "mb:4c44af25-9cbe-4da2-b838-486d0f2a1869",
+      "artist": "Nana Quinn",
+      "title": "Les arbres me parlent de toi",
+      "original_release_date": "2026-01-30",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4c44af25-9cbe-4da2-b838-486d0f2a1869"
+      },
+      "discovered_at": "2026-12-16T21:02:52.652745+00:00"
+    },
+    {
+      "id": "mb:5eff6981-63aa-42e3-9fb4-62c7745e1246",
+      "artist": "Nana Quinn",
+      "title": "Dans mes rêves (je ne suis plus moi)",
+      "original_release_date": "2026-01-30",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5eff6981-63aa-42e3-9fb4-62c7745e1246"
+      },
+      "discovered_at": "2026-12-16T21:02:52.652733+00:00"
+    },
+    {
+      "id": "mb:8dd5f250-fca1-42ed-a857-57a81a24bfde",
+      "artist": "Nana Quinn",
+      "title": "Ce qu'il reste de nous",
+      "original_release_date": "2026-01-30",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8dd5f250-fca1-42ed-a857-57a81a24bfde"
+      },
+      "discovered_at": "2026-12-16T21:02:52.652713+00:00"
+    },
+    {
+      "id": "mb:113d79ca-43e4-4836-aee4-167a7330a9f3",
+      "artist": "Nana Quinn",
+      "title": "Accident (ma naissance)",
+      "original_release_date": "2026-01-30",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/113d79ca-43e4-4836-aee4-167a7330a9f3"
+      },
+      "discovered_at": "2026-12-16T21:02:52.652759+00:00"
+    },
+    {
       "id": "mb:ed6611ef-3e99-473e-b400-a80a668a0583",
       "artist": "My First Time",
       "title": "Picture of Health",
@@ -561182,6 +562260,72 @@
       "discovered_at": "2026-10-18T04:31:42.389638+00:00"
     },
     {
+      "id": "mb:38e88213-0bd7-4387-a178-acd71bd3f248",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Underground Jungle",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/38e88213-0bd7-4387-a178-acd71bd3f248"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343241+00:00"
+    },
+    {
+      "id": "mb:2676a725-1138-4683-bede-ff482874a130",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Underground Ice",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2676a725-1138-4683-bede-ff482874a130"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343220+00:00"
+    },
+    {
+      "id": "mb:aea56f7c-d13b-46b6-b9e0-61af8e70d667",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Underground Hallow",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/aea56f7c-d13b-46b6-b9e0-61af8e70d667"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343097+00:00"
+    },
+    {
       "id": "mb:6adecaf1-59e1-4edd-8468-b58b33b1bd9b",
       "artist": "Scott Lloyd Shelly",
       "title": "Underground Crimson",
@@ -561204,6 +562348,28 @@
       "discovered_at": "2026-10-18T04:31:42.389718+00:00"
     },
     {
+      "id": "mb:c6ee3944-5a55-47e4-88b1-3425146147b7",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Underground Corruption",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c6ee3944-5a55-47e4-88b1-3425146147b7"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343329+00:00"
+    },
+    {
       "id": "mb:4f0d49c8-57c5-40ef-9ab8-ad3333d35754",
       "artist": "Scott Lloyd Shelly",
       "title": "Town Night",
@@ -561224,6 +562390,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/4f0d49c8-57c5-40ef-9ab8-ad3333d35754"
       },
       "discovered_at": "2026-10-18T04:31:42.389932+00:00"
+    },
+    {
+      "id": "mb:a9b230ec-576e-498a-b7b1-41e565ad707c",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Town Day",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a9b230ec-576e-498a-b7b1-41e565ad707c"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343318+00:00"
     },
     {
       "id": "mb:6d4b1a54-1cfc-4dc2-bad3-dd72dcfe278f",
@@ -561292,6 +562480,50 @@
       "discovered_at": "2026-10-18T04:31:42.389853+00:00"
     },
     {
+      "id": "mb:fe9554f8-2984-46bd-adff-b4562f1d59c5",
+      "artist": "Scott Lloyd Shelly",
+      "title": "The Journey Begins",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/fe9554f8-2984-46bd-adff-b4562f1d59c5"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343178+00:00"
+    },
+    {
+      "id": "mb:62e346c3-42ec-4b31-bdcc-b86cee80c37f",
+      "artist": "Scott Lloyd Shelly",
+      "title": "The Hallow",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/62e346c3-42ec-4b31-bdcc-b86cee80c37f"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343250+00:00"
+    },
+    {
       "id": "mb:637f14b7-cccd-4a9f-9831-906dea86bacd",
       "artist": "Scott Lloyd Shelly",
       "title": "The Destroyer",
@@ -561312,6 +562544,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/637f14b7-cccd-4a9f-9831-906dea86bacd"
       },
       "discovered_at": "2026-10-18T04:31:42.389998+00:00"
+    },
+    {
+      "id": "mb:208c171e-c0e0-4aa8-b339-81464c85120f",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Terraria Title Theme (alternate)",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/208c171e-c0e0-4aa8-b339-81464c85120f"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343383+00:00"
     },
     {
       "id": "mb:11310228-6f07-46df-bdc1-05bff07bdee6",
@@ -561402,6 +562656,28 @@
       "discovered_at": "2026-10-18T04:31:42.389888+00:00"
     },
     {
+      "id": "mb:d79c7c8f-9e99-4e9d-8812-9002c0650977",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Queen Slime",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d79c7c8f-9e99-4e9d-8812-9002c0650977"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343140+00:00"
+    },
+    {
       "id": "mb:3d4e2e2f-abb8-40b0-9218-e113ab44ca95",
       "artist": "Scott Lloyd Shelly",
       "title": "Queen Bee (alternate)",
@@ -561422,6 +562698,94 @@
         "musicbrainz": "https://musicbrainz.org/recording/3d4e2e2f-abb8-40b0-9218-e113ab44ca95"
       },
       "discovered_at": "2026-10-18T04:31:42.389869+00:00"
+    },
+    {
+      "id": "mb:0384d1a4-4c75-48cc-b413-cd538e16605e",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Queen Bee",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0384d1a4-4c75-48cc-b413-cd538e16605e"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343298+00:00"
+    },
+    {
+      "id": "mb:d27e9910-5d70-45f8-94d0-e6163590774a",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Pumpkin Moon",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d27e9910-5d70-45f8-94d0-e6163590774a"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343358+00:00"
+    },
+    {
+      "id": "mb:abe3f8fa-10a5-4bcf-bb34-034aef582048",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Plantera",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/abe3f8fa-10a5-4bcf-bb34-034aef582048"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343367+00:00"
+    },
+    {
+      "id": "mb:41e4fec7-cbda-4efa-b68a-971f313326fb",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Pirate Invasion",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/41e4fec7-cbda-4efa-b68a-971f313326fb"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343152+00:00"
     },
     {
       "id": "mb:76f8cf1a-718b-4f1b-b637-df818662f905",
@@ -561446,6 +562810,28 @@
       "discovered_at": "2026-10-18T04:31:42.389972+00:00"
     },
     {
+      "id": "mb:b6fd3c9a-4711-4ed7-ab9a-424e97cbfe20",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Ocean Night",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b6fd3c9a-4711-4ed7-ab9a-424e97cbfe20"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343128+00:00"
+    },
+    {
       "id": "mb:19709ec8-ec1b-44b0-a789-dd5e24fe088b",
       "artist": "Scott Lloyd Shelly",
       "title": "Morning Rain",
@@ -561468,6 +562854,50 @@
       "discovered_at": "2026-10-18T04:31:42.390030+00:00"
     },
     {
+      "id": "mb:79bafa9b-c999-4c07-9568-b4fc7b69689d",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Moon Lord",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/79bafa9b-c999-4c07-9568-b4fc7b69689d"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343393+00:00"
+    },
+    {
+      "id": "mb:1f2c3d6d-0255-4012-89c6-f0560fb593da",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Mechdusa",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1f2c3d6d-0255-4012-89c6-f0560fb593da"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343188+00:00"
+    },
+    {
       "id": "mb:dc0c8bda-4308-4626-b9a5-ea7334e29b04",
       "artist": "Scott Lloyd Shelly",
       "title": "Lunatic Cultist",
@@ -561488,6 +562918,50 @@
         "musicbrainz": "https://musicbrainz.org/recording/dc0c8bda-4308-4626-b9a5-ea7334e29b04"
       },
       "discovered_at": "2026-10-18T04:31:42.389763+00:00"
+    },
+    {
+      "id": "mb:3cd4c7e5-24fe-4516-8f76-d13b5e98dacb",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Lunar Boss",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/3cd4c7e5-24fe-4516-8f76-d13b5e98dacb"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343208+00:00"
+    },
+    {
+      "id": "mb:41a4b0e3-e7e4-4007-945f-d88e5aa2fd79",
+      "artist": "Scott Lloyd Shelly",
+      "title": "King Slime",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/41a4b0e3-e7e4-4007-945f-d88e5aa2fd79"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343261+00:00"
     },
     {
       "id": "mb:e36930b0-a3d4-41e2-99fc-15ef6bd4432b",
@@ -561532,6 +563006,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/45fdb95f-21b9-4f7e-a38e-512e7e45d310"
       },
       "discovered_at": "2026-10-18T04:31:42.389788+00:00"
+    },
+    {
+      "id": "mb:c4ab4ea3-fb07-4324-acbf-f740a7e63b7c",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Ice",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c4ab4ea3-fb07-4324-acbf-f740a7e63b7c"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343230+00:00"
     },
     {
       "id": "mb:7bcaf4d7-c139-4688-8855-8fe3156ff0ec",
@@ -561600,6 +563096,72 @@
       "discovered_at": "2026-10-18T04:31:42.389945+00:00"
     },
     {
+      "id": "mb:0aabb4ae-5dfd-4279-a57a-bcc11028f262",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Frost Moon",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0aabb4ae-5dfd-4279-a57a-bcc11028f262"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343339+00:00"
+    },
+    {
+      "id": "mb:bf546354-6a50-4f97-ae5c-6bf9a9a50546",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Eerie",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/bf546354-6a50-4f97-ae5c-6bf9a9a50546"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343198+00:00"
+    },
+    {
+      "id": "mb:be03f2a0-6bda-4eea-b038-fca63496efd8",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Eclipse",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/be03f2a0-6bda-4eea-b038-fca63496efd8"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343308+00:00"
+    },
+    {
       "id": "mb:1ca56514-9938-42bf-af23-5e56a5a22bba",
       "artist": "Scott Lloyd Shelly",
       "title": "Eater of Worlds",
@@ -561644,6 +563206,28 @@
       "discovered_at": "2026-10-18T04:31:42.389735+00:00"
     },
     {
+      "id": "mb:b1858d4f-1f94-47df-b3b8-38e4b280ce16",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Don’t Starve X Terraria Deerclops Remix",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b1858d4f-1f94-47df-b3b8-38e4b280ce16"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343284+00:00"
+    },
+    {
       "id": "mb:3c8484eb-1558-4494-943a-132fba528da1",
       "artist": "Scott Lloyd Shelly",
       "title": "Crimson",
@@ -561664,6 +563248,50 @@
         "musicbrainz": "https://musicbrainz.org/recording/3c8484eb-1558-4494-943a-132fba528da1"
       },
       "discovered_at": "2026-10-18T04:31:42.389749+00:00"
+    },
+    {
+      "id": "mb:653ad629-6aeb-43ab-b4c3-152ffda11cd5",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Corruption",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/653ad629-6aeb-43ab-b4c3-152ffda11cd5"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343348+00:00"
+    },
+    {
+      "id": "mb:6b209e16-82f5-4af8-839b-0b4f2388ef3e",
+      "artist": "Scott Lloyd Shelly",
+      "title": "Brain of Cthulhu",
+      "original_release_date": "2026-01-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6b209e16-82f5-4af8-839b-0b4f2388ef3e"
+      },
+      "discovered_at": "2026-12-16T21:03:04.343163+00:00"
     },
     {
       "id": "mb:00e822d0-2aa9-4603-a627-fdd2fcdd4c15",
@@ -611508,15 +613136,15 @@
     }
   ],
   "stats": {
-    "total": 27789,
-    "released": 27787,
+    "total": 27863,
+    "released": 27861,
     "upcoming": 2,
-    "pending": 15305,
+    "pending": 15334,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 12482,
+    "review_queue": 12527,
     "discarded": 0,
-    "louder_yes": 15306,
-    "review": 12483
+    "louder_yes": 15335,
+    "review": 12528
   }
 }
