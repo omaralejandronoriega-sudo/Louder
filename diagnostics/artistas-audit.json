@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T23:14:24.951260+00:00",
+  "generated_at": "2026-12-17T06:32:44.791996+00:00",
   "source_updates": {
-    "artists": "2026-12-16T23:14:20.434766Z",
-    "galleries": "2026-12-16T22:51:32.341841+00:00",
-    "album_art": "2026-12-16T18:55:18.492806+00:00"
+    "artists": "2026-12-17T06:32:38.556272Z",
+    "galleries": "2026-12-17T02:58:14.715469+00:00",
+    "album_art": "2026-12-17T00:54:17.512515+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-16T23:14:20.434766Z"
+      "merged_at": "2026-12-17T06:32:38.556272Z"
     }
   },
   "profile_enrichment": {
@@ -73,8 +73,8 @@
     "gallery_checked": 7864,
     "gallery_checked_pct": 99.23,
     "gallery_with_images": 7050,
-    "with_social": 4753,
-    "with_genre": 3915,
+    "with_social": 4757,
+    "with_genre": 3916,
     "with_related": 1599
   },
   "tracks": {
@@ -957,6 +957,42 @@
       "profile_complete": false
     },
     {
+      "name": "Big Data/Joywave",
+      "slug": "big-data-joywave",
+      "plays": 60,
+      "first_played": "14 jul 2022",
+      "last_played": "16 dic 2026 · 23:29",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": true,
+      "bio_source": "gallery_en",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "image"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "YesYou",
       "slug": "yesyou",
       "plays": 60,
@@ -987,42 +1023,6 @@
       "profile_status": "partial",
       "profile_missing_fields": [
         "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Big Data/Joywave",
-      "slug": "big-data-joywave",
-      "plays": 59,
-      "first_played": "14 jul 2022",
-      "last_played": "7 dic 2026 · 13:15",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": true,
-      "bio_source": "gallery_en",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "image"
       ],
       "profile_complete": false
     },
@@ -2490,6 +2490,42 @@
       "profile_complete": false
     },
     {
+      "name": "Gurriers",
+      "slug": "gurriers",
+      "plays": 42,
+      "first_played": "20 oct 2025",
+      "last_played": "16 dic 2026 · 23:18",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 5,
+      "tracks_with_artwork": 3,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 5,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Pepper",
       "slug": "pepper",
       "plays": 42,
@@ -2513,42 +2549,6 @@
       "has_social": true,
       "has_genre": true,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Gurriers",
-      "slug": "gurriers",
-      "plays": 41,
-      "first_played": "20 oct 2025",
-      "last_played": "15 dic 2026 · 18:08",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 5,
-      "tracks_with_artwork": 3,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 5,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
       "missing_core": [
         "bio"
       ],
@@ -3708,9 +3708,9 @@
     {
       "name": "Big Data/Joywave",
       "slug": "big-data-joywave",
-      "plays": 59,
+      "plays": 60,
       "first_played": "14 jul 2022",
-      "last_played": "7 dic 2026 · 13:15",
+      "last_played": "16 dic 2026 · 23:29",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -5075,6 +5075,41 @@
       "profile_complete": false
     },
     {
+      "name": "The Itch",
+      "slug": "the-itch",
+      "plays": 27,
+      "first_played": "26 sep 2026",
+      "last_played": "16 dic 2026 · 21:25",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Yannis & The Yaw/Tony Allen/Yannis",
       "slug": "yannis-the-yaw-tony-allen-yannis",
       "plays": 27,
@@ -5401,41 +5436,6 @@
       "profile_complete": false
     },
     {
-      "name": "The Itch",
-      "slug": "the-itch",
-      "plays": 26,
-      "first_played": "26 sep 2026",
-      "last_played": "8 dic 2026 · 14:28",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "The Youth Play",
       "slug": "the-youth-play",
       "plays": 26,
@@ -5679,6 +5679,44 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Liam Gallagher/John Squire",
+      "slug": "liam-gallagher-john-squire",
+      "plays": 24,
+      "first_played": "16 mar 2025",
+      "last_played": "16 dic 2026 · 17:41",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6086,27 +6124,24 @@
       "profile_complete": false
     },
     {
-      "name": "Liam Gallagher/John Squire",
-      "slug": "liam-gallagher-john-squire",
+      "name": "Internet Cafe",
+      "slug": "internet-cafe",
       "plays": 23,
-      "first_played": "16 mar 2025",
-      "last_played": "3 dic 2026 · 21:55",
-      "catalog_status": "wp_draft",
+      "first_played": "19 sep 2026",
+      "last_played": "16 dic 2026 · 20:21",
+      "catalog_status": "live_only",
       "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
+      "tracks": 2,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
       "bio_source": "",
-      "gallery_checked": true,
+      "gallery_checked": false,
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
@@ -6116,7 +6151,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "not_found",
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6296,41 +6331,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Internet Cafe",
-      "slug": "internet-cafe",
-      "plays": 22,
-      "first_played": "19 sep 2026",
-      "last_played": "16 dic 2026 · 05:48",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -9459,6 +9459,42 @@
       "profile_complete": false
     },
     {
+      "name": "Gurriers",
+      "slug": "gurriers",
+      "plays": 42,
+      "first_played": "20 oct 2025",
+      "last_played": "16 dic 2026 · 23:18",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 5,
+      "tracks_with_artwork": 3,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 5,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Pepper",
       "slug": "pepper",
       "plays": 42,
@@ -9482,42 +9518,6 @@
       "has_social": true,
       "has_genre": true,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Gurriers",
-      "slug": "gurriers",
-      "plays": 41,
-      "first_played": "20 oct 2025",
-      "last_played": "15 dic 2026 · 18:08",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 5,
-      "tracks_with_artwork": 3,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 5,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
       "missing_core": [
         "bio"
       ],
