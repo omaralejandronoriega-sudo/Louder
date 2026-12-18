@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T02:14:51.263125+00:00",
+  "updated_at": "2026-12-18T08:13:46.712504+00:00",
   "artists": {
     "haute-freddy": {
       "name": "Haute & Freddy",
@@ -112515,8 +112515,8 @@
     "065": {
       "name": "065",
       "verified": false,
-      "profile_checked_at": "2026-12-17T22:49:02.986508+00:00",
-      "checked_at": "2026-12-17T22:49:02.986508+00:00",
+      "profile_checked_at": "2026-12-18T08:13:44.660274+00:00",
+      "checked_at": "2026-12-18T08:13:44.660274+00:00",
       "musicbrainz_id": "",
       "canonical_name": "065",
       "match_score": 0,
@@ -112528,15 +112528,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "not_found",
+      "status": "not_found",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-18T04:49:02.986508+00:00",
-      "attempt_count": 6,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=065&limit=6"
+      "next_retry_at": "2027-01-01T08:13:44.660274+00:00",
+      "attempt_count": 7
     },
     "09-names": {
       "name": "09 Names",
@@ -122144,8 +122143,8 @@
     "schokk-ft-kellerkomando": {
       "name": "Schokk ft. Kellerkomando",
       "verified": false,
-      "profile_checked_at": "2026-12-17T22:50:01.457469+00:00",
-      "checked_at": "2026-12-17T22:50:01.457469+00:00",
+      "profile_checked_at": "2026-12-18T08:13:45.638592+00:00",
+      "checked_at": "2026-12-18T08:13:45.638592+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Schokk ft. Kellerkomando",
       "match_score": 0,
@@ -122157,15 +122156,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "not_found",
+      "status": "not_found",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-18T04:50:01.457469+00:00",
-      "attempt_count": 6,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Schokk+ft.+Kellerkomando&limit=6"
+      "next_retry_at": "2027-01-01T08:13:45.638592+00:00",
+      "attempt_count": 7
     },
     "sinergia": {
       "name": "Sinergia",
