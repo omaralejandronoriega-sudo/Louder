@@ -1,7 +1,7 @@
 {
-  "cursor": 4800,
+  "cursor": 4820,
   "total_catalog": 7988,
-  "updated_at": "2026-12-18T00:34:59.218989+00:00",
+  "updated_at": "2026-12-18T05:54:25.538252+00:00",
   "artists": {
     "(((s)))": {
       "name": "(((S)))",
@@ -76814,6 +76814,220 @@
       "status": "manual_review",
       "reason": "ambiguous_or_missing",
       "matches": 0
+    },
+    "new beard": {
+      "name": "New Beard",
+      "status": "identity_candidate_only",
+      "mbid": "45fed0d4-fa33-4dda-ba0d-e7fc5fcaa667",
+      "type": "Group",
+      "country": "US",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/45fed0d4-fa33-4dda-ba0d-e7fc5fcaa667",
+      "evidence_links": [],
+      "life_span": {
+        "begin": null,
+        "ended": false,
+        "end": null
+      }
+    },
+    "new candys": {
+      "name": "New Candys",
+      "status": "identity_candidate_only",
+      "mbid": "84479d17-7492-40c2-b37e-91db55705ee8",
+      "type": "Group",
+      "country": "IT",
+      "disambiguation": "Italian band",
+      "genres": [
+        "electronic",
+        "neo-psychedelia",
+        "new wave",
+        "psychedelic rock",
+        "shoegaze"
+      ],
+      "source": "https://musicbrainz.org/artist/84479d17-7492-40c2-b37e-91db55705ee8",
+      "evidence_links": [
+        {
+          "type": "bandcamp",
+          "url": "https://newcandys.bandcamp.com/"
+        },
+        {
+          "type": "social network",
+          "url": "https://www.facebook.com/newcandys"
+        },
+        {
+          "type": "soundcloud",
+          "url": "https://soundcloud.com/newcandys"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q47005725"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/user/newcandyschannel"
+        }
+      ],
+      "life_span": {
+        "ended": false,
+        "end": null,
+        "begin": null
+      }
+    },
+    "new carnival": {
+      "name": "New Carnival",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "new cassettes": {
+      "name": "New Cassettes",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "new constellations": {
+      "name": "New Constellations",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "new desert blues": {
+      "name": "New Desert Blues",
+      "status": "identity_candidate_only",
+      "mbid": "4b7ff1a5-3101-47c3-bf9a-4cd57ae055f4",
+      "type": "Group",
+      "country": "GB",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/4b7ff1a5-3101-47c3-bf9a-4cd57ae055f4",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "new empire": {
+      "name": "New Empire",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "new hill": {
+      "name": "New Hill",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "new husband": {
+      "name": "New Husband",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 0
+    },
+    "new mantra": {
+      "name": "New Mantra",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 0
+    },
+    "new model army": {
+      "name": "New Model Army",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "new navy": {
+      "name": "New Navy",
+      "status": "identity_candidate_only",
+      "mbid": "367f0aa0-d84d-4a6c-a516-dbed44a5bc67",
+      "type": "Group",
+      "country": "",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/367f0aa0-d84d-4a6c-a516-dbed44a5bc67",
+      "evidence_links": [
+        {
+          "type": "social network",
+          "url": "https://www.facebook.com/newnavy"
+        },
+        {
+          "type": "social network",
+          "url": "https://www.instagram.com/newnavy/"
+        },
+        {
+          "type": "soundcloud",
+          "url": "https://soundcloud.com/newnavy"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/user/NewNavyMusic"
+        }
+      ],
+      "life_span": {
+        "begin": null,
+        "ended": false,
+        "end": null
+      }
+    },
+    "new order": {
+      "name": "New Order",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 2
+    },
+    "new pagans": {
+      "name": "New Pagans",
+      "status": "identity_candidate_only",
+      "mbid": "73d0deba-8dfe-474f-a345-07c1b639a345",
+      "type": "Group",
+      "country": "",
+      "disambiguation": "Rock band from Belfast, Northern Ireland",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/73d0deba-8dfe-474f-a345-07c1b639a345",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "new politics": {
+      "name": "New Politics",
+      "status": "identity_candidate_only",
+      "mbid": "e1062c06-50de-4475-95df-edaccbddb487",
+      "type": "Group",
+      "country": "DK",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/e1062c06-50de-4475-95df-edaccbddb487",
+      "evidence_links": [
+        {
+          "type": "social network",
+          "url": "https://www.facebook.com/newpolitics"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1360364"
+        }
+      ],
+      "life_span": {
+        "end": null,
+        "ended": false,
+        "begin": "2009"
+      }
+    },
+    "new poltics": {
+      "name": "New Poltics",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 0
+    },
+    "new radicals": {
+      "name": "New Radicals",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "new roman times": {
+      "name": "New Roman Times",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "new west": {
+      "name": "New West",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "new wine": {
+      "name": "New Wine",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 3
     }
   }
 }
