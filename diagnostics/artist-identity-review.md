@@ -6,8 +6,8 @@
 
 ## Alta confianza
 
-- Louder — internal_exact — 1171 plays — Transmitting Live Live (0); Louder Radio (718)
-- Louder Radio — internal_exact — 1138 plays — stream (0); Louder · La Única Alternativa (978)
+- Louder — internal_exact — 1175 plays — Transmitting Live Live (0); Louder Radio (722)
+- Louder Radio — internal_exact — 1140 plays — stream (0); Louder · La Única Alternativa (980)
 - The British Corner — internal_exact — 460 plays — www.louder.mx (241); EN VIVO!! (76); Louder Radio (48); Omar Noriega En Vivo (28)
 - ¡Mordaz! — internal_exact — 167 plays — Al Aire (62); Al aire 1 (52); Al aire 2 (49); @mxlouder (3)
 - Louder.mx — internal_exact — 26 plays — PLANETA ROCK 2 de OCTUBRE (0)
