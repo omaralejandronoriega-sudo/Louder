@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-17T22:03:54.721354+00:00",
-  "scan_cursor": 4252,
+  "updated_at": "2026-12-18T05:20:46.361365+00:00",
+  "scan_cursor": 4312,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -10,6 +10,28 @@
     "reject_pre_2026_originals": true
   },
   "tracks": [
+    {
+      "id": "mb:f25ad1dd-7006-43d9-a101-fa991a562186",
+      "artist": "Ethel Cain & Robin Carolan",
+      "title": "Wynter Waxeth I",
+      "original_release_date": "2026-12-18",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f25ad1dd-7006-43d9-a101-fa991a562186"
+      },
+      "discovered_at": "2026-12-05T07:43:35.941825+00:00"
+    },
     {
       "id": "mb:52d97b24-9e74-402c-bee6-57aa3b9804c5",
       "artist": "Scissor Sisters",
@@ -19194,6 +19216,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/769ed447-01ae-436f-9dac-34afc90e1e14"
       },
       "discovered_at": "2026-12-04T20:48:52.233894+00:00"
+    },
+    {
+      "id": "mb:7a17e817-f4a5-425e-8142-f650791a5da8",
+      "artist": "JJ",
+      "title": "Sweetest Salvation",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7a17e817-f4a5-425e-8142-f650791a5da8"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628103+00:00"
     },
     {
       "id": "mb:bea7601a-4393-4319-99c9-335232b6299c",
@@ -44650,6 +44694,358 @@
       "discovered_at": "2026-09-30T05:33:10.012473+00:00"
     },
     {
+      "id": "mb:b3a87d57-649b-4c24-8a2f-4648544461ee",
+      "artist": "The House of Love",
+      "title": "The Road",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b3a87d57-649b-4c24-8a2f-4648544461ee"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845518+00:00"
+    },
+    {
+      "id": "mb:2d189fbc-091e-4da3-947d-ddea02661c2e",
+      "artist": "The House of Love",
+      "title": "The Hedonist",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2d189fbc-091e-4da3-947d-ddea02661c2e"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845432+00:00"
+    },
+    {
+      "id": "mb:2c187945-96bd-45bd-9e93-17f9ab92f4d6",
+      "artist": "The House of Love",
+      "title": "Sulphur (Fade in)",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2c187945-96bd-45bd-9e93-17f9ab92f4d6"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845448+00:00"
+    },
+    {
+      "id": "mb:2c5eba50-7c28-4795-ad41-4dd97a65f3df",
+      "artist": "The House of Love",
+      "title": "Shine On",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2c5eba50-7c28-4795-ad41-4dd97a65f3df"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845272+00:00"
+    },
+    {
+      "id": "mb:d9605626-b83e-4263-a8dd-218defbdc63b",
+      "artist": "The House of Love",
+      "title": "Shine On",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d9605626-b83e-4263-a8dd-218defbdc63b"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845491+00:00"
+    },
+    {
+      "id": "mb:59c482a9-df40-492e-8718-4535935b023e",
+      "artist": "The House of Love",
+      "title": "Safe",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/59c482a9-df40-492e-8718-4535935b023e"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845319+00:00"
+    },
+    {
+      "id": "mb:12c9b87a-a48a-4955-9800-79bcdb5d1bee",
+      "artist": "The House of Love",
+      "title": "Real Animal",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/12c9b87a-a48a-4955-9800-79bcdb5d1bee"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845303+00:00"
+    },
+    {
+      "id": "mb:5586f5b0-8f55-425c-b835-659e98610c38",
+      "artist": "The House of Love",
+      "title": "Plastic",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5586f5b0-8f55-425c-b835-659e98610c38"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845348+00:00"
+    },
+    {
+      "id": "mb:dc108bf3-9056-4e60-b396-873d0bb89bee",
+      "artist": "The House of Love",
+      "title": "Nothing to Me",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/dc108bf3-9056-4e60-b396-873d0bb89bee"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845334+00:00"
+    },
+    {
+      "id": "mb:685a4a30-73bd-4946-b7d1-2f5a6e78eaeb",
+      "artist": "The House of Love",
+      "title": "Man to Child",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/685a4a30-73bd-4946-b7d1-2f5a6e78eaeb"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845505+00:00"
+    },
+    {
+      "id": "mb:679d5fe3-e9bb-42bb-b623-04e3d9ccb612",
+      "artist": "The House of Love",
+      "title": "Love in a Car",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/679d5fe3-e9bb-42bb-b623-04e3d9ccb612"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845368+00:00"
+    },
+    {
+      "id": "mb:0f0fd265-001b-4ff6-93ea-ddd9f6867368",
+      "artist": "The House of Love",
+      "title": "Instrumental",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0f0fd265-001b-4ff6-93ea-ddd9f6867368"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845257+00:00"
+    },
+    {
+      "id": "mb:5e1ae98a-547b-40f7-853d-55fb31fb1a29",
+      "artist": "The House of Love",
+      "title": "I Don't Know Why I Love You Like I Do",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5e1ae98a-547b-40f7-853d-55fb31fb1a29"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845387+00:00"
+    },
+    {
+      "id": "mb:e607c49a-7aa3-441f-b28b-810be9ff9f92",
+      "artist": "The House of Love",
+      "title": "Destroy the Heart",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e607c49a-7aa3-441f-b28b-810be9ff9f92"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845417+00:00"
+    },
+    {
+      "id": "mb:169ffa1a-84e2-4fe2-a4a7-f6db8ed310b8",
+      "artist": "The House of Love",
+      "title": "Christine",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/169ffa1a-84e2-4fe2-a4a7-f6db8ed310b8"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845207+00:00"
+    },
+    {
+      "id": "mb:90a626f7-4d95-4a7b-a50a-4ab38ac19de7",
+      "artist": "The House of Love",
+      "title": "Christine",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/90a626f7-4d95-4a7b-a50a-4ab38ac19de7"
+      },
+      "discovered_at": "2026-12-18T05:20:25.845241+00:00"
+    },
+    {
       "id": "mb:7534757d-5050-49c5-ad7a-a71d25c283c2",
       "artist": "The Drums & Genesis Owusu",
       "title": "Blackstar",
@@ -51611,6 +52007,116 @@
         "musicbrainz": "https://musicbrainz.org/recording/caeb7543-00b7-473f-b8fc-b3fe3818b88f"
       },
       "discovered_at": "2026-12-17T22:02:54.268541+00:00"
+    },
+    {
+      "id": "mb:d4798331-9a89-498a-abf8-a22ce11dfffa",
+      "artist": "J.J. Ipsen",
+      "title": "You, Me & Sanctuary",
+      "original_release_date": "2026-10-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d4798331-9a89-498a-abf8-a22ce11dfffa"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628145+00:00"
+    },
+    {
+      "id": "mb:aab16e51-b264-4906-92e4-4af486d66fd6",
+      "artist": "J.J. Ipsen",
+      "title": "Toucan Tarantelle",
+      "original_release_date": "2026-10-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/aab16e51-b264-4906-92e4-4af486d66fd6"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628118+00:00"
+    },
+    {
+      "id": "mb:95929030-1f82-4cab-a608-34a3a2413a5c",
+      "artist": "J.J. Ipsen",
+      "title": "Lion in the Rain",
+      "original_release_date": "2026-10-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/95929030-1f82-4cab-a608-34a3a2413a5c"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628131+00:00"
+    },
+    {
+      "id": "mb:1e822d31-35de-43b6-9fd0-b22edb7585d3",
+      "artist": "J.J. Ipsen",
+      "title": "Larger than Life",
+      "original_release_date": "2026-10-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1e822d31-35de-43b6-9fd0-b22edb7585d3"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628158+00:00"
+    },
+    {
+      "id": "mb:4e351951-ff0a-4f2c-beba-f12fc6506224",
+      "artist": "J.J. Ipsen",
+      "title": "Feathers & Fins",
+      "original_release_date": "2026-10-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4e351951-ff0a-4f2c-beba-f12fc6506224"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628171+00:00"
     },
     {
       "id": "mb:218da7da-a34f-470e-86a4-c98d416d2921",
@@ -94450,6 +94956,28 @@
       "discovered_at": "2026-11-07T21:48:29.977495+00:00"
     },
     {
+      "id": "mb:cd2a077b-678f-42a1-bc78-f1cdf3e1d06c",
+      "artist": "JJ",
+      "title": "Not Afraid",
+      "original_release_date": "2026-09-18",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/cd2a077b-678f-42a1-bc78-f1cdf3e1d06c"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628087+00:00"
+    },
+    {
       "id": "mb:d137291f-54cc-4ac9-951f-2f1fee120bc6",
       "artist": "Jimin Moon, Jay Armstrong Johnson, Ryann Redmond, Cherry Torres, Ryan Duncan, Daniel Brackett & Shelby Acosta",
       "title": "I Can Host",
@@ -117138,6 +117666,28 @@
       "discovered_at": "2026-10-14T17:10:25.983717+00:00"
     },
     {
+      "id": "mb:fb9e7bfd-1679-4a9a-a4ae-0b755ab2b78b",
+      "artist": "JJ Heller",
+      "title": "When She Loved Me",
+      "original_release_date": "2026-09-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/fb9e7bfd-1679-4a9a-a4ae-0b755ab2b78b"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628365+00:00"
+    },
+    {
       "id": "mb:90989459-342f-4e6e-b770-9bd49c985b80",
       "artist": "JJ Heller",
       "title": "Hallelujah",
@@ -117158,6 +117708,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/90989459-342f-4e6e-b770-9bd49c985b80"
       },
       "discovered_at": "2026-10-19T04:39:02.747606+00:00"
+    },
+    {
+      "id": "mb:14160e39-557b-4c1b-a041-1dfc3f69552c",
+      "artist": "JJ Heller",
+      "title": "Falling Slowly",
+      "original_release_date": "2026-09-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/14160e39-557b-4c1b-a041-1dfc3f69552c"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628377+00:00"
     },
     {
       "id": "mb:ef2509cb-866f-448d-bd29-0179c1ca93c2",
@@ -179599,6 +180171,28 @@
       "discovered_at": "2026-10-19T04:39:02.747592+00:00"
     },
     {
+      "id": "mb:88ec5e2b-7e8f-43d3-bf87-94b5ce0db615",
+      "artist": "JJ Niceley",
+      "title": "Comes a Calling",
+      "original_release_date": "2026-07-31",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/88ec5e2b-7e8f-43d3-bf87-94b5ce0db615"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628339+00:00"
+    },
+    {
       "id": "mb:bc3d4be6-2144-406b-ba2f-83708d3fcb97",
       "artist": "Jessie Ware",
       "title": "Automatic",
@@ -225053,6 +225647,116 @@
       "discovered_at": "2026-09-25T21:34:07.463765+00:00"
     },
     {
+      "id": "mb:f8d7772e-d8ec-4e79-9474-b697c03429e2",
+      "artist": "Null Fiction",
+      "title": "Only Good Dreams",
+      "original_release_date": "2026-07-03",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f8d7772e-d8ec-4e79-9474-b697c03429e2"
+      },
+      "discovered_at": "2026-12-18T05:19:41.619482+00:00"
+    },
+    {
+      "id": "mb:c0e262e6-df8a-41a9-acc1-e0e968f59d11",
+      "artist": "Null Fiction",
+      "title": "Metamorphic",
+      "original_release_date": "2026-07-03",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c0e262e6-df8a-41a9-acc1-e0e968f59d11"
+      },
+      "discovered_at": "2026-12-18T05:19:41.619493+00:00"
+    },
+    {
+      "id": "mb:eb657fcb-8426-4295-8621-833d3a41ba96",
+      "artist": "Null Fiction",
+      "title": "Heirs",
+      "original_release_date": "2026-07-03",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/eb657fcb-8426-4295-8621-833d3a41ba96"
+      },
+      "discovered_at": "2026-12-18T05:19:41.619504+00:00"
+    },
+    {
+      "id": "mb:d743d286-f55a-406b-b232-2e1bc7984634",
+      "artist": "Null Fiction",
+      "title": "Gravity",
+      "original_release_date": "2026-07-03",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d743d286-f55a-406b-b232-2e1bc7984634"
+      },
+      "discovered_at": "2026-12-18T05:19:41.619515+00:00"
+    },
+    {
+      "id": "mb:b6161e93-2fa7-43dc-be56-d1675df90cfa",
+      "artist": "Null Fiction",
+      "title": "Colossus",
+      "original_release_date": "2026-07-03",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b6161e93-2fa7-43dc-be56-d1675df90cfa"
+      },
+      "discovered_at": "2026-12-18T05:19:41.619417+00:00"
+    },
+    {
       "id": "mb:0559f68a-77ea-49ef-88b5-058f7cfa9897",
       "artist": "N-Vitral",
       "title": "Bodies in the Basement",
@@ -255152,6 +255856,28 @@
       "discovered_at": "2026-10-14T11:51:50.465398+00:00"
     },
     {
+      "id": "mb:ca935e98-2ef8-471b-85e8-3b43f20e640b",
+      "artist": "Null Fiction",
+      "title": "Basophobia",
+      "original_release_date": "2026-06-19",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ca935e98-2ef8-471b-85e8-3b43f20e640b"
+      },
+      "discovered_at": "2026-12-18T05:19:41.619431+00:00"
+    },
+    {
       "id": "mb:0705ced6-39e3-476c-b30a-fa1ec5526900",
       "artist": "Nina x Radio Wolf",
       "title": "The Ghosts of Prom Night",
@@ -268751,6 +269477,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/12f79160-f35c-4bb7-a2a1-d8710f285a15"
       },
       "discovered_at": "2026-10-19T04:39:02.747497+00:00"
+    },
+    {
+      "id": "mb:d2e77109-ae88-4ae4-a73c-ccb2cb0a010b",
+      "artist": "JJ Bull",
+      "title": "This Too Shall Pass",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d2e77109-ae88-4ae4-a73c-ccb2cb0a010b"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628352+00:00"
     },
     {
       "id": "mb:3a2bcb15-d9a4-47a7-9671-c61d6d2b9194",
@@ -425326,6 +426074,28 @@
       "discovered_at": "2026-11-07T05:57:38.554895+00:00"
     },
     {
+      "id": "mb:4e27404f-cb81-4321-a11e-e22daacb11ee",
+      "artist": "Alpha Fiction",
+      "title": "Into The Black Hole",
+      "original_release_date": "2026-04-03",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4e27404f-cb81-4321-a11e-e22daacb11ee"
+      },
+      "discovered_at": "2026-12-18T05:19:41.619469+00:00"
+    },
+    {
       "id": "mb:b8c1970f-eb36-46e6-a723-00f75ea5c717",
       "artist": "AIDIJA Chamber Choir, Upper school choir of the National M. K. Čiurlionis School of Art, Gitana Trimirkaitė",
       "title": "Sutartinė",
@@ -440073,6 +440843,28 @@
       "discovered_at": "2026-09-30T22:16:00.487670+00:00"
     },
     {
+      "id": "mb:f23d5352-47f9-40f8-8cb0-9d8405b2d31f",
+      "artist": "JJ Selects",
+      "title": "Rotunda",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f23d5352-47f9-40f8-8cb0-9d8405b2d31f"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628327+00:00"
+    },
+    {
       "id": "mb:ba7129c0-486d-4bcb-89a2-785ee96a8096",
       "artist": "JJ Selects",
       "title": "Righteous",
@@ -440093,6 +440885,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/ba7129c0-486d-4bcb-89a2-785ee96a8096"
       },
       "discovered_at": "2026-10-19T04:39:02.747569+00:00"
+    },
+    {
+      "id": "mb:b6fa6c36-4a72-4058-902b-29db75503965",
+      "artist": "JJ Selects",
+      "title": "Neonism",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b6fa6c36-4a72-4058-902b-29db75503965"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628315+00:00"
     },
     {
       "id": "mb:96630eb3-c0ca-49ea-87cc-ea92f074121c",
@@ -440205,6 +441019,28 @@
       "discovered_at": "2026-10-19T04:39:02.747522+00:00"
     },
     {
+      "id": "mb:9b4c911f-eed5-4c1b-9462-03ef9d4905bb",
+      "artist": "JJ Heller",
+      "title": "Time After Time",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/9b4c911f-eed5-4c1b-9462-03ef9d4905bb"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628208+00:00"
+    },
+    {
       "id": "mb:3eca86ba-c039-4be5-af77-dd52ab0d4b44",
       "artist": "JJ Heller",
       "title": "In My Life",
@@ -440225,6 +441061,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/3eca86ba-c039-4be5-af77-dd52ab0d4b44"
       },
       "discovered_at": "2026-10-19T04:39:02.747506+00:00"
+    },
+    {
+      "id": "mb:72fae3a4-256f-48ff-b6e6-98dfbb75bb93",
+      "artist": "JJ Heller",
+      "title": "100 Years",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/72fae3a4-256f-48ff-b6e6-98dfbb75bb93"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628196+00:00"
     },
     {
       "id": "mb:82257b4e-f475-4fb2-8b12-4cdbf7499be6",
@@ -484103,6 +484961,72 @@
       "discovered_at": "2026-10-19T04:39:02.747554+00:00"
     },
     {
+      "id": "mb:5dcdd486-2e13-4875-b147-b8ef69d7660f",
+      "artist": "JJ Whitefield",
+      "title": "Moving Air",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5dcdd486-2e13-4875-b147-b8ef69d7660f"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628273+00:00"
+    },
+    {
+      "id": "mb:00084815-2cfc-48ed-b8e7-4dc40da96260",
+      "artist": "JJ Whitefield",
+      "title": "Morning Shift",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/00084815-2cfc-48ed-b8e7-4dc40da96260"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628285+00:00"
+    },
+    {
+      "id": "mb:dde20a33-c4b4-4aff-a4be-c9032af11244",
+      "artist": "JJ Whitefield",
+      "title": "I Fell For Fall",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/dde20a33-c4b4-4aff-a4be-c9032af11244"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628299+00:00"
+    },
+    {
       "id": "mb:567df296-8d83-4358-98e2-7cf864762f4a",
       "artist": "JJ Whitefield",
       "title": "High Hopes",
@@ -484125,6 +485049,28 @@
       "discovered_at": "2026-10-19T04:39:02.747546+00:00"
     },
     {
+      "id": "mb:7e978ea1-523b-4bea-90cf-855f9bbb13de",
+      "artist": "JJ Whitefield",
+      "title": "Broken Hearts",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7e978ea1-523b-4bea-90cf-855f9bbb13de"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628261+00:00"
+    },
+    {
       "id": "mb:23a36f1f-5179-4b78-a3e5-cde68e421539",
       "artist": "JJ Whitefield",
       "title": "Assra Ssosst",
@@ -484145,6 +485091,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/23a36f1f-5179-4b78-a3e5-cde68e421539"
       },
       "discovered_at": "2026-10-19T04:39:02.747539+00:00"
+    },
+    {
+      "id": "mb:d1439878-3c3f-4173-9b45-cda0f153dc54",
+      "artist": "JJ Whitefield",
+      "title": "Assra Ahnd, Pt. 1",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d1439878-3c3f-4173-9b45-cda0f153dc54"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628248+00:00"
     },
     {
       "id": "mb:1a8ebce9-e7d7-4f96-a3f1-9be4fe8583f8",
@@ -501332,6 +502300,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/27e1c6f7-12f8-4ac2-9939-30a63e147295"
       },
       "discovered_at": "2026-11-01T06:01:03.733029+00:00"
+    },
+    {
+      "id": "mb:cbc27110-520e-4825-ace1-d89a67b19fdb",
+      "artist": "JJ Lin",
+      "title": "我對緣分小心翼翼 (劇集《逐玉》主題曲)",
+      "original_release_date": "2026-02-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/cbc27110-520e-4825-ace1-d89a67b19fdb"
+      },
+      "discovered_at": "2026-12-18T05:19:44.628233+00:00"
     },
     {
       "id": "mb:17972ce9-affb-4c6e-89c0-8604a784488d",
@@ -572314,6 +573304,226 @@
       "discovered_at": "2026-11-07T12:59:41.823819+00:00"
     },
     {
+      "id": "mb:ffefc188-342b-4c69-b8b1-c40b9c40ea25",
+      "artist": "Goldfish Water Cooler",
+      "title": "What You Deserve",
+      "original_release_date": "2026-01-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ffefc188-342b-4c69-b8b1-c40b9c40ea25"
+      },
+      "discovered_at": "2026-12-18T05:20:19.927355+00:00"
+    },
+    {
+      "id": "mb:70eca36c-2195-4953-9654-4dc7f075e60e",
+      "artist": "Goldfish Water Cooler",
+      "title": "What We Deserve",
+      "original_release_date": "2026-01-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/70eca36c-2195-4953-9654-4dc7f075e60e"
+      },
+      "discovered_at": "2026-12-18T05:20:19.927314+00:00"
+    },
+    {
+      "id": "mb:76b997ec-2188-42ad-9d5d-7eac01b38774",
+      "artist": "Goldfish Water Cooler",
+      "title": "What I Deserve",
+      "original_release_date": "2026-01-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/76b997ec-2188-42ad-9d5d-7eac01b38774"
+      },
+      "discovered_at": "2026-12-18T05:20:19.927341+00:00"
+    },
+    {
+      "id": "mb:a6fe13d6-5405-4c44-9cce-20c27a3f18e8",
+      "artist": "Goldfish Water Cooler",
+      "title": "Too Much Time to Feel",
+      "original_release_date": "2026-01-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a6fe13d6-5405-4c44-9cce-20c27a3f18e8"
+      },
+      "discovered_at": "2026-12-18T05:20:19.927408+00:00"
+    },
+    {
+      "id": "mb:40477c4a-0ee2-49dd-ae39-d3caecca0647",
+      "artist": "Goldfish Water Cooler",
+      "title": "Seventy-Seven Times",
+      "original_release_date": "2026-01-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/40477c4a-0ee2-49dd-ae39-d3caecca0647"
+      },
+      "discovered_at": "2026-12-18T05:20:19.927486+00:00"
+    },
+    {
+      "id": "mb:0cb4f70d-2242-4d9a-9980-a2d1234c6566",
+      "artist": "Goldfish Water Cooler",
+      "title": "PURGATORIO",
+      "original_release_date": "2026-01-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0cb4f70d-2242-4d9a-9980-a2d1234c6566"
+      },
+      "discovered_at": "2026-12-18T05:20:19.927473+00:00"
+    },
+    {
+      "id": "mb:c7652b30-3f39-431b-aafb-aa98f0b12f62",
+      "artist": "Goldfish Water Cooler",
+      "title": "PARADISO",
+      "original_release_date": "2026-01-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c7652b30-3f39-431b-aafb-aa98f0b12f62"
+      },
+      "discovered_at": "2026-12-18T05:20:19.927367+00:00"
+    },
+    {
+      "id": "mb:86c4282c-7a5e-4b4b-913a-d31acfd54a9d",
+      "artist": "Goldfish Water Cooler",
+      "title": "INTRO",
+      "original_release_date": "2026-01-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/86c4282c-7a5e-4b4b-913a-d31acfd54a9d"
+      },
+      "discovered_at": "2026-12-18T05:20:19.927460+00:00"
+    },
+    {
+      "id": "mb:69b7b4f4-7e14-4468-ac21-60650814ffab",
+      "artist": "Goldfish Water Cooler",
+      "title": "INFERNO",
+      "original_release_date": "2026-01-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/69b7b4f4-7e14-4468-ac21-60650814ffab"
+      },
+      "discovered_at": "2026-12-18T05:20:19.927433+00:00"
+    },
+    {
+      "id": "mb:cab8b2ed-d18c-461c-acee-95a8248ba4be",
+      "artist": "Goldfish Water Cooler",
+      "title": "Eleison",
+      "original_release_date": "2026-01-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/cab8b2ed-d18c-461c-acee-95a8248ba4be"
+      },
+      "discovered_at": "2026-12-18T05:20:19.927421+00:00"
+    },
+    {
       "id": "mb:e420a346-9b27-401b-a6cc-1634e1729ee2",
       "artist": "Goldfinger feat. FIDLAR",
       "title": "LOSER",
@@ -615157,40 +616367,18 @@
         "musicbrainz": "https://musicbrainz.org/recording/10eb32a4-1b08-45cd-8c07-7d795b09f023"
       },
       "discovered_at": "2026-11-10T19:43:30.633566+00:00"
-    },
-    {
-      "id": "mb:f25ad1dd-7006-43d9-a101-fa991a562186",
-      "artist": "Ethel Cain & Robin Carolan",
-      "title": "Wynter Waxeth I",
-      "original_release_date": "2026-12-18",
-      "original_release_year": 2026,
-      "originality": "review",
-      "louder_fit": "review",
-      "in_louder_catalog": false,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/f25ad1dd-7006-43d9-a101-fa991a562186"
-      },
-      "discovered_at": "2026-12-05T07:43:35.941825+00:00"
     }
   ],
   "stats": {
-    "total": 27956,
-    "released": 27954,
-    "upcoming": 2,
-    "pending": 15345,
+    "total": 28010,
+    "released": 28009,
+    "upcoming": 1,
+    "pending": 15363,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 12609,
+    "review_queue": 12646,
     "discarded": 0,
-    "louder_yes": 15346,
-    "review": 12610
+    "louder_yes": 15364,
+    "review": 12646
   }
 }
