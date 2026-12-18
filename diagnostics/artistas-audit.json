@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T05:52:24.733696+00:00",
+  "generated_at": "2026-12-18T13:18:42.760288+00:00",
   "source_updates": {
-    "artists": "2026-12-18T05:52:17.635624Z",
-    "galleries": "2026-12-18T02:51:19.008933+00:00",
-    "album_art": "2026-12-18T02:13:52.198589+00:00"
+    "artists": "2026-12-18T13:18:35.483755Z",
+    "galleries": "2026-12-18T08:58:36.192288+00:00",
+    "album_art": "2026-12-18T08:44:48.620837+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-18T05:52:17.635624Z"
+      "merged_at": "2026-12-18T13:18:35.483755Z"
     }
   },
   "profile_enrichment": {
@@ -48,8 +48,8 @@
     "real_profile_complete_pct": 55.72,
     "profile_status": {
       "complete": 4166,
-      "partial": 2901,
-      "not_found": 797,
+      "partial": 2902,
+      "not_found": 796,
       "legacy": 61
     },
     "missing_validated_profile_image": 875,
@@ -83,7 +83,7 @@
     "with_effective_artwork_pct": 75.33,
     "missing_artwork": 4498,
     "grouped_as_otras": 5942,
-    "with_first_and_last_dates": 17898,
+    "with_first_and_last_dates": 17899,
     "album_art_cache_entries": 14911,
     "album_art_cache_found": 10833,
     "album_art_cache_missed": 4078
@@ -4676,6 +4676,43 @@
       "profile_complete": false
     },
     {
+      "name": "Sacred Skin, SRSQ",
+      "slug": "sacred-skin-srsq",
+      "plays": 32,
+      "first_played": "5 sep 2026",
+      "last_played": "18 dic 2026 · 04:10",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 9,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The Delays",
       "slug": "the-delays",
       "plays": 32,
@@ -4711,11 +4748,11 @@
       "profile_complete": false
     },
     {
-      "name": "Sacred Skin, SRSQ",
-      "slug": "sacred-skin-srsq",
-      "plays": 31,
-      "first_played": "5 sep 2026",
-      "last_played": "17 dic 2026 · 01:49",
+      "name": "Dina Summer, Kalipo, Local Suicide",
+      "slug": "dina-summer-kalipo-local-suicide",
+      "plays": 30,
+      "first_played": "7 sep 2026",
+      "last_played": "18 dic 2026 · 03:07",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -4723,9 +4760,9 @@
         "yesstreaming_live"
       ],
       "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -4734,7 +4771,7 @@
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
-      "related": 9,
+      "related": 1,
       "missing_core": [
         "image",
         "bio"
@@ -4812,43 +4849,6 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Dina Summer, Kalipo, Local Suicide",
-      "slug": "dina-summer-kalipo-local-suicide",
-      "plays": 29,
-      "first_played": "7 sep 2026",
-      "last_played": "10 dic 2026 · 04:26",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 1,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6482,6 +6482,41 @@
       "profile_complete": false
     },
     {
+      "name": "Clutter",
+      "slug": "clutter",
+      "plays": 22,
+      "first_played": "21 sep 2026",
+      "last_played": "18 dic 2026 · 04:43",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Jamiroquai/Beverley Knight",
       "slug": "jamiroquai-beverley-knight",
       "plays": 22,
@@ -6730,41 +6765,6 @@
       "profile_complete": false
     },
     {
-      "name": "Clutter",
-      "slug": "clutter",
-      "plays": 21,
-      "first_played": "21 sep 2026",
-      "last_played": "13 dic 2026 · 09:38",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 3,
-      "tracks_in_otras": 3,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Especial GC54años",
       "slug": "especial-gc54anos",
       "plays": 21,
@@ -6936,6 +6936,41 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Slippers",
+      "slug": "slippers",
+      "plays": 21,
+      "first_played": "24 sep 2026",
+      "last_played": "17 dic 2026 · 23:58",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -7161,41 +7196,6 @@
       "plays": 20,
       "first_played": "24 sep 2026",
       "last_played": "6 dic 2026 · 09:32",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Robber Robber",
-      "slug": "robber-robber",
-      "plays": 20,
-      "first_played": "20 sep 2026",
-      "last_played": "16 dic 2026 · 11:40",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
