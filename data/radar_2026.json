@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-19T05:09:40.174298+00:00",
-  "scan_cursor": 4492,
+  "updated_at": "2026-12-19T12:02:47.212415+00:00",
+  "scan_cursor": 4552,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -10,6 +10,94 @@
     "reject_pre_2026_originals": true
   },
   "tracks": [
+    {
+      "id": "mb:954cd0b1-d422-4c35-b20d-da2781c407ea",
+      "artist": "Olivia Rodrigo",
+      "title": "what’s wrong with me",
+      "original_release_date": "2026-12-18",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/954cd0b1-d422-4c35-b20d-da2781c407ea"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903542+00:00"
+    },
+    {
+      "id": "mb:48885a96-160c-4b16-9308-b9ff1492492c",
+      "artist": "Olivia Rodrigo",
+      "title": "maggots for brains",
+      "original_release_date": "2026-12-18",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/48885a96-160c-4b16-9308-b9ff1492492c"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903524+00:00"
+    },
+    {
+      "id": "mb:f445f61b-45f3-4588-b3f9-d7df9fcf72ba",
+      "artist": "Olivia Rodrigo",
+      "title": "deja vu",
+      "original_release_date": "2026-12-18",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f445f61b-45f3-4588-b3f9-d7df9fcf72ba"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903485+00:00"
+    },
+    {
+      "id": "mb:0ef8edc4-ffeb-4d25-adee-7eec319ae988",
+      "artist": "Olivia Rodrigo",
+      "title": "all‐american bitch",
+      "original_release_date": "2026-12-18",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0ef8edc4-ffeb-4d25-adee-7eec319ae988"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903508+00:00"
+    },
     {
       "id": "mb:f25ad1dd-7006-43d9-a101-fa991a562186",
       "artist": "Ethel Cain & Robin Carolan",
@@ -3090,6 +3178,50 @@
         "musicbrainz": "https://musicbrainz.org/recording/d491a707-8c06-4a0e-bf5c-dcbc01a86da7"
       },
       "discovered_at": "2026-10-06T06:19:51.741650+00:00"
+    },
+    {
+      "id": "mb:434e5824-ee07-48eb-8f73-86ef8e5b7a5b",
+      "artist": "Kid Kapichi",
+      "title": "Venice",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/434e5824-ee07-48eb-8f73-86ef8e5b7a5b"
+      },
+      "discovered_at": "2026-12-19T12:01:34.535231+00:00"
+    },
+    {
+      "id": "mb:68d29b14-9f79-4cfe-adc4-5798d6a529f3",
+      "artist": "Kid Kapichi",
+      "title": "Short Time Livin' (Long Time Dead)",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/68d29b14-9f79-4cfe-adc4-5798d6a529f3"
+      },
+      "discovered_at": "2026-12-19T12:01:34.535101+00:00"
     },
     {
       "id": "mb:1168a807-856f-44b7-9381-b7d2ab8002fe",
@@ -17898,6 +18030,28 @@
       "discovered_at": "2026-10-03T16:17:16.886803+00:00"
     },
     {
+      "id": "mb:8c025182-d5ac-4b51-877c-3a38970d6de4",
+      "artist": "Olivia Rodrigo",
+      "title": "miss this christmas",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8c025182-d5ac-4b51-877c-3a38970d6de4"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903472+00:00"
+    },
+    {
       "id": "mb:29b7201a-9ef8-46eb-9968-a98b3b4f1f52",
       "artist": "Nubiyan Twist feat. Bootie Brown",
       "title": "Red Herring",
@@ -22934,6 +23088,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/0f3f50d0-4803-420c-be3d-3430022b9029"
       },
       "discovered_at": "2026-12-05T20:28:07.256547+00:00"
+    },
+    {
+      "id": "mb:3f553abe-a205-4560-9cb5-3631b495bd72",
+      "artist": "Olivia Rodrigo",
+      "title": "take me home (4 christmas)",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/3f553abe-a205-4560-9cb5-3631b495bd72"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903455+00:00"
     },
     {
       "id": "mb:c34b4b67-53a5-42fc-bfc5-d6883c4ba023",
@@ -73127,6 +73303,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/43ecac83-4a75-4b71-b166-159197830ab5"
       },
       "discovered_at": "2026-11-01T06:02:13.979827+00:00"
+    },
+    {
+      "id": "mb:bae52afd-ead2-4947-ad51-7a4e8ce96913",
+      "artist": "Andy Chango & MARTTEIN",
+      "title": "El Club de la Lucha - En Vivo",
+      "original_release_date": "2026-10-01",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/bae52afd-ead2-4947-ad51-7a4e8ce96913"
+      },
+      "discovered_at": "2026-12-19T12:01:58.815620+00:00"
     },
     {
       "id": "mb:4945b165-a68f-450b-adb8-4c958afc67e3",
@@ -142196,6 +142394,28 @@
       "discovered_at": "2026-10-31T12:26:15.801418+00:00"
     },
     {
+      "id": "mb:b95a3db8-b5d8-4ef3-9f5c-55f5ca2a7443",
+      "artist": "Olivia Rodrigo",
+      "title": "serena joy",
+      "original_release_date": "2026-08-24",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b95a3db8-b5d8-4ef3-9f5c-55f5ca2a7443"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903374+00:00"
+    },
+    {
       "id": "mb:a1a1d7ea-347a-4a95-b85c-7ce9cd420fac",
       "artist": "Monsune",
       "title": "Sure",
@@ -146705,6 +146925,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/60765620-145a-48f5-8648-964999cb14ec"
       },
       "discovered_at": "2026-10-02T05:36:20.761044+00:00"
+    },
+    {
+      "id": "mb:34ed29b4-7fb9-4824-a9a1-e784ae3afc93",
+      "artist": "Olivia Rodrigo",
+      "title": "serena joy",
+      "original_release_date": "2026-08-21",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/34ed29b4-7fb9-4824-a9a1-e784ae3afc93"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903432+00:00"
     },
     {
       "id": "mb:722a98b2-d0f6-4ead-ac77-1b3c38e16b83",
@@ -262879,6 +263121,50 @@
       "discovered_at": "2026-09-30T05:33:04.396361+00:00"
     },
     {
+      "id": "mb:42456cec-0c99-468e-9903-dd710eafb76f",
+      "artist": "Olivia Rodrigo",
+      "title": "stupid song",
+      "original_release_date": "2026-06-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/42456cec-0c99-468e-9903-dd710eafb76f"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903346+00:00"
+    },
+    {
+      "id": "mb:1f995714-3568-4988-88a7-c8ffb2ef3297",
+      "artist": "Olivia Rodrigo",
+      "title": "my way",
+      "original_release_date": "2026-06-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1f995714-3568-4988-88a7-c8ffb2ef3297"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903701+00:00"
+    },
+    {
       "id": "mb:3f2683a0-964c-4501-b7ea-01d93b7180ef",
       "artist": "Olivia Rodrigo",
       "title": "maggots for brains",
@@ -262899,6 +263185,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/3f2683a0-964c-4501-b7ea-01d93b7180ef"
       },
       "discovered_at": "2026-10-20T17:02:45.018379+00:00"
+    },
+    {
+      "id": "mb:33776044-38aa-4113-b245-2573c3aeeed0",
+      "artist": "Olivia Rodrigo",
+      "title": "expectations",
+      "original_release_date": "2026-06-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/33776044-38aa-4113-b245-2573c3aeeed0"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903657+00:00"
     },
     {
       "id": "mb:f0d2b934-bb60-4834-8978-d5c3075e2f5c",
@@ -269083,6 +269391,28 @@
       "discovered_at": "2026-10-20T17:02:45.018720+00:00"
     },
     {
+      "id": "mb:29ad0133-bc09-41cc-9a9a-8050a7b70231",
+      "artist": "Olivia Rodrigo",
+      "title": "stupid song",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/29ad0133-bc09-41cc-9a9a-8050a7b70231"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903361+00:00"
+    },
+    {
       "id": "mb:3f09a28d-1287-4974-a330-c88b0c2cbf57",
       "artist": "Olivia Rodrigo",
       "title": "my way",
@@ -275198,6 +275528,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/2dd5cb54-5926-4fec-b649-2fb2ea45bb9c"
       },
       "discovered_at": "2026-10-08T23:20:40.981616+00:00"
+    },
+    {
+      "id": "mb:bc9e320e-4b2d-4c3e-9754-32f69b4d1e35",
+      "artist": "MARTTEIN",
+      "title": "Argentina Is Daing",
+      "original_release_date": "2026-06-10",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/bc9e320e-4b2d-4c3e-9754-32f69b4d1e35"
+      },
+      "discovered_at": "2026-12-19T12:01:58.815570+00:00"
     },
     {
       "id": "mb:749bcc70-845e-4e59-9b34-a15b462c3dfa",
@@ -313259,6 +313611,28 @@
       "discovered_at": "2026-10-14T04:52:04.068649+00:00"
     },
     {
+      "id": "mb:e3dc927c-7165-4453-80b2-28b7fb7c8a2d",
+      "artist": "Olivia Rodrigo",
+      "title": "the cure (lyric video)",
+      "original_release_date": "2026-05-22",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e3dc927c-7165-4453-80b2-28b7fb7c8a2d"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903223+00:00"
+    },
+    {
       "id": "mb:1e31bae9-b24f-4a4e-9d77-6bcf10ddb3e0",
       "artist": "Olivia Rodrigo",
       "title": "the cure",
@@ -313279,6 +313653,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/1e31bae9-b24f-4a4e-9d77-6bcf10ddb3e0"
       },
       "discovered_at": "2026-10-20T17:02:45.018730+00:00"
+    },
+    {
+      "id": "mb:1de149c9-1f2d-491e-b628-6dde34e13b62",
+      "artist": "Olivia Rodrigo",
+      "title": "the cure",
+      "original_release_date": "2026-05-22",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1de149c9-1f2d-491e-b628-6dde34e13b62"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903397+00:00"
     },
     {
       "id": "mb:f2c83d8b-791d-4b98-920c-86731ae51ada",
@@ -354494,6 +354890,28 @@
       "discovered_at": "2026-10-20T17:02:45.018677+00:00"
     },
     {
+      "id": "mb:fc1649c2-3a5a-4632-975d-b3eae6aeb9bf",
+      "artist": "Olivia Rodrigo",
+      "title": "drop dead",
+      "original_release_date": "2026-05-03",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/fc1649c2-3a5a-4632-975d-b3eae6aeb9bf"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903255+00:00"
+    },
+    {
       "id": "mb:6e335baf-fe73-4436-9685-b67fda747c80",
       "artist": "Kendrick Lamar & Pharrell Williams",
       "title": "flashlight",
@@ -384107,6 +384525,28 @@
       "discovered_at": "2026-10-20T17:02:45.018512+00:00"
     },
     {
+      "id": "mb:15702c61-3907-4f4c-a6e8-920811bb787d",
+      "artist": "Olivia Rodrigo",
+      "title": "drop dead (behind the scenes)",
+      "original_release_date": "2026-04-22",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/15702c61-3907-4f4c-a6e8-920811bb787d"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903326+00:00"
+    },
+    {
       "id": "mb:c9936ed3-04e4-4139-85a0-65e6232c0268",
       "artist": "Muchacho & Judit Neddermann",
       "title": "La nostra història",
@@ -400760,6 +401200,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/106f375d-4ddd-4bfc-a9dc-8ea441fdb663"
       },
       "discovered_at": "2026-10-20T17:02:45.018411+00:00"
+    },
+    {
+      "id": "mb:b9b4ddd4-ee57-4259-9853-e8de6cb27867",
+      "artist": "Olivia Rodrigo",
+      "title": "drop dead",
+      "original_release_date": "2026-04-17",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b9b4ddd4-ee57-4259-9853-e8de6cb27867"
+      },
+      "discovered_at": "2026-12-19T12:02:20.903419+00:00"
     },
     {
       "id": "mb:6e6905ca-122a-47c1-a2d4-7d65d6358527",
@@ -587127,7 +587589,7 @@
       "title": "Worst Kept Secret",
       "original_release_date": "2026-01-16",
       "original_release_year": 2026,
-      "originality": "probable_2026",
+      "originality": "review",
       "louder_fit": "yes",
       "in_louder_catalog": true,
       "availability": "released",
@@ -587193,7 +587655,7 @@
       "title": "Stainless Steel",
       "original_release_date": "2026-01-16",
       "original_release_year": 2026,
-      "originality": "probable_2026",
+      "originality": "review",
       "louder_fit": "yes",
       "in_louder_catalog": true,
       "availability": "released",
@@ -587237,7 +587699,7 @@
       "title": "Shoe Size",
       "original_release_date": "2026-01-16",
       "original_release_year": 2026,
-      "originality": "probable_2026",
+      "originality": "review",
       "louder_fit": "yes",
       "in_louder_catalog": true,
       "availability": "released",
@@ -587259,7 +587721,7 @@
       "title": "Saviour",
       "original_release_date": "2026-01-16",
       "original_release_year": 2026,
-      "originality": "probable_2026",
+      "originality": "review",
       "louder_fit": "yes",
       "in_louder_catalog": true,
       "availability": "released",
@@ -587325,7 +587787,7 @@
       "title": "Rabbit Hole",
       "original_release_date": "2026-01-16",
       "original_release_year": 2026,
-      "originality": "probable_2026",
+      "originality": "review",
       "louder_fit": "yes",
       "in_louder_catalog": true,
       "availability": "released",
@@ -587347,7 +587809,7 @@
       "title": "Patience",
       "original_release_date": "2026-01-16",
       "original_release_year": 2026,
-      "originality": "probable_2026",
+      "originality": "review",
       "louder_fit": "yes",
       "in_louder_catalog": true,
       "availability": "released",
@@ -587413,7 +587875,7 @@
       "title": "Leader Of The Free World",
       "original_release_date": "2026-01-16",
       "original_release_year": 2026,
-      "originality": "probable_2026",
+      "originality": "review",
       "louder_fit": "yes",
       "in_louder_catalog": true,
       "availability": "released",
@@ -587457,7 +587919,7 @@
       "title": "Intervention",
       "original_release_date": "2026-01-16",
       "original_release_year": 2026,
-      "originality": "probable_2026",
+      "originality": "review",
       "louder_fit": "yes",
       "in_louder_catalog": true,
       "availability": "released",
@@ -587479,7 +587941,7 @@
       "title": "If You've Got Legs",
       "original_release_date": "2026-01-16",
       "original_release_year": 2026,
-      "originality": "probable_2026",
+      "originality": "review",
       "louder_fit": "yes",
       "in_louder_catalog": true,
       "availability": "released",
@@ -587545,7 +588007,7 @@
       "title": "Head Right",
       "original_release_date": "2026-01-16",
       "original_release_year": 2026,
-      "originality": "probable_2026",
+      "originality": "review",
       "louder_fit": "yes",
       "in_louder_catalog": true,
       "availability": "released",
@@ -587589,7 +588051,7 @@
       "title": "Dark Days Are Coming",
       "original_release_date": "2026-01-16",
       "original_release_year": 2026,
-      "originality": "probable_2026",
+      "originality": "review",
       "louder_fit": "yes",
       "in_louder_catalog": true,
       "availability": "released",
@@ -618108,15 +618570,15 @@
     }
   ],
   "stats": {
-    "total": 28089,
-    "released": 28088,
+    "total": 28110,
+    "released": 28109,
     "upcoming": 1,
-    "pending": 15393,
+    "pending": 15411,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 12695,
+    "review_queue": 12698,
     "discarded": 0,
-    "louder_yes": 15394,
-    "review": 12695
+    "louder_yes": 15412,
+    "review": 12698
   }
 }
