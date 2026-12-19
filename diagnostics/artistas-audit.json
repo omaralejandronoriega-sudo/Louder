@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T23:52:44.234894+00:00",
+  "generated_at": "2026-12-19T05:42:09.923792+00:00",
   "source_updates": {
-    "artists": "2026-12-18T23:52:39.155082Z",
-    "galleries": "2026-12-18T23:42:14.558988+00:00",
-    "album_art": "2026-12-18T15:45:19.822733+00:00"
+    "artists": "2026-12-19T05:42:02.987216Z",
+    "galleries": "2026-12-19T02:45:28.286253+00:00",
+    "album_art": "2026-12-19T05:02:04.338130+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-18T23:52:39.155082Z"
+      "merged_at": "2026-12-19T05:42:02.987216Z"
     }
   },
   "profile_enrichment": {
@@ -73,20 +73,20 @@
     "gallery_checked": 7864,
     "gallery_checked_pct": 99.23,
     "gallery_with_images": 7051,
-    "with_social": 4759,
-    "with_genre": 3918,
+    "with_social": 4761,
+    "with_genre": 3919,
     "with_related": 1599
   },
   "tracks": {
     "total": 18232,
-    "with_effective_artwork": 13735,
-    "with_effective_artwork_pct": 75.33,
-    "missing_artwork": 4497,
+    "with_effective_artwork": 13743,
+    "with_effective_artwork_pct": 75.38,
+    "missing_artwork": 4489,
     "grouped_as_otras": 5942,
     "with_first_and_last_dates": 17899,
     "album_art_cache_entries": 14911,
-    "album_art_cache_found": 10834,
-    "album_art_cache_missed": 4077
+    "album_art_cache_found": 10842,
+    "album_art_cache_missed": 4069
   },
   "focus": {
     "boylife": {
@@ -436,9 +436,9 @@
     {
       "name": "Pale Honey",
       "slug": "pale-honey",
-      "plays": 79,
+      "plays": 80,
       "first_played": "29 mar 2016",
-      "last_played": "13 dic 2026 · 13:28",
+      "last_played": "18 dic 2026 · 19:06",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -819,9 +819,9 @@
     {
       "name": "Massive Attack/Tracey Thorn",
       "slug": "massive-attack-tracey-thorn",
-      "plays": 63,
+      "plays": 64,
       "first_played": "26 jul 2022",
-      "last_played": "12 dic 2026 · 20:52",
+      "last_played": "18 dic 2026 · 19:14",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -2834,6 +2834,42 @@
       "profile_complete": false
     },
     {
+      "name": "hey, nothing",
+      "slug": "hey-nothing",
+      "plays": 38,
+      "first_played": "4 mar 2025",
+      "last_played": "18 dic 2026 · 19:00",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 4,
+      "tracks_with_artwork": 4,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "SBTRKT feat. Yukimi Nagano",
       "slug": "sbtrkt-feat-yukimi-nagano",
       "plays": 38,
@@ -2926,6 +2962,42 @@
       "has_social": false,
       "has_genre": false,
       "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "The Sweet Serenades",
+      "slug": "the-sweet-serenades",
+      "plays": 38,
+      "first_played": "28 dic 2012",
+      "last_played": "18 dic 2026 · 19:48",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 2,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 7,
       "missing_core": [
         "bio"
       ],
@@ -3030,42 +3102,6 @@
       "has_social": false,
       "has_genre": false,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "hey, nothing",
-      "slug": "hey-nothing",
-      "plays": 37,
-      "first_played": "4 mar 2025",
-      "last_played": "17 dic 2026 · 23:43",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 4,
-      "tracks_with_artwork": 4,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
       "missing_core": [
         "bio"
       ],
@@ -3272,42 +3308,6 @@
       "has_social": true,
       "has_genre": true,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Sweet Serenades",
-      "slug": "the-sweet-serenades",
-      "plays": 37,
-      "first_played": "28 dic 2012",
-      "last_played": "5 dic 2026 · 13:18",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 1,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 7,
       "missing_core": [
         "bio"
       ],
@@ -3671,9 +3671,9 @@
     {
       "name": "Massive Attack/Tracey Thorn",
       "slug": "massive-attack-tracey-thorn",
-      "plays": 63,
+      "plays": 64,
       "first_played": "26 jul 2022",
-      "last_played": "12 dic 2026 · 20:52",
+      "last_played": "18 dic 2026 · 19:14",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -5040,6 +5040,41 @@
       "profile_complete": false
     },
     {
+      "name": "Sean Solomon",
+      "slug": "sean-solomon",
+      "plays": 27,
+      "first_played": "20 sep 2026",
+      "last_played": "18 dic 2026 · 20:38",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The Hot Rats",
       "slug": "the-hot-rats",
       "plays": 27,
@@ -5401,41 +5436,6 @@
       "profile_complete": false
     },
     {
-      "name": "Sean Solomon",
-      "slug": "sean-solomon",
-      "plays": 26,
-      "first_played": "20 sep 2026",
-      "last_played": "11 dic 2026 · 04:47",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Sounds of Sirens",
       "slug": "sounds-of-sirens",
       "plays": 26,
@@ -5513,6 +5513,41 @@
       "plays": 25,
       "first_played": "20 sep 2026",
       "last_played": "17 dic 2026 · 06:02",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Girl Apocrypha",
+      "slug": "girl-apocrypha",
+      "plays": 25,
+      "first_played": "19 sep 2026",
+      "last_played": "18 dic 2026 · 21:50",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -5763,19 +5798,19 @@
       "profile_complete": false
     },
     {
-      "name": "Girl Apocrypha",
-      "slug": "girl-apocrypha",
+      "name": "Internet Cafe",
+      "slug": "internet-cafe",
       "plays": 24,
       "first_played": "19 sep 2026",
-      "last_played": "13 dic 2026 · 14:51",
+      "last_played": "18 dic 2026 · 19:27",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
       ],
-      "tracks": 1,
+      "tracks": 2,
       "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -6188,41 +6223,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Internet Cafe",
-      "slug": "internet-cafe",
-      "plays": 23,
-      "first_played": "19 sep 2026",
-      "last_played": "16 dic 2026 · 20:21",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6658,6 +6658,41 @@
       "profile_complete": false
     },
     {
+      "name": "Nina Winder-Lind",
+      "slug": "nina-winder-lind",
+      "plays": 22,
+      "first_played": "4 oct 2026",
+      "last_played": "18 dic 2026 · 18:02",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The Family Rain/N/A",
       "slug": "the-family-rain-n-a",
       "plays": 22,
@@ -6829,41 +6864,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Nina Winder-Lind",
-      "slug": "nina-winder-lind",
-      "plays": 21,
-      "first_played": "4 oct 2026",
-      "last_played": "12 dic 2026 · 07:50",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -7084,6 +7084,41 @@
       "profile_complete": false
     },
     {
+      "name": "Cusk",
+      "slug": "cusk",
+      "plays": 20,
+      "first_played": "20 sep 2026",
+      "last_played": "18 dic 2026 · 21:33",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Doggone",
       "slug": "doggone",
       "plays": 20,
@@ -7183,42 +7218,6 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Louder En Vivo",
-      "slug": "louder-en-vivo",
-      "plays": 20,
-      "first_played": "28 dic 2012",
-      "last_played": "10 abr 2013 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -7509,9 +7508,9 @@
     {
       "name": "Pale Honey",
       "slug": "pale-honey",
-      "plays": 79,
+      "plays": 80,
       "first_played": "29 mar 2016",
-      "last_played": "13 dic 2026 · 13:28",
+      "last_played": "18 dic 2026 · 19:06",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -7892,9 +7891,9 @@
     {
       "name": "Massive Attack/Tracey Thorn",
       "slug": "massive-attack-tracey-thorn",
-      "plays": 63,
+      "plays": 64,
       "first_played": "26 jul 2022",
-      "last_played": "12 dic 2026 · 20:52",
+      "last_played": "18 dic 2026 · 19:14",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -9803,6 +9802,42 @@
       "profile_complete": false
     },
     {
+      "name": "hey, nothing",
+      "slug": "hey-nothing",
+      "plays": 38,
+      "first_played": "4 mar 2025",
+      "last_played": "18 dic 2026 · 19:00",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 4,
+      "tracks_with_artwork": 4,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "SBTRKT feat. Yukimi Nagano",
       "slug": "sbtrkt-feat-yukimi-nagano",
       "plays": 38,
@@ -9895,6 +9930,42 @@
       "has_social": false,
       "has_genre": false,
       "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "The Sweet Serenades",
+      "slug": "the-sweet-serenades",
+      "plays": 38,
+      "first_played": "28 dic 2012",
+      "last_played": "18 dic 2026 · 19:48",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 2,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 7,
       "missing_core": [
         "bio"
       ],
@@ -9999,42 +10070,6 @@
       "has_social": false,
       "has_genre": false,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "hey, nothing",
-      "slug": "hey-nothing",
-      "plays": 37,
-      "first_played": "4 mar 2025",
-      "last_played": "17 dic 2026 · 23:43",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 4,
-      "tracks_with_artwork": 4,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
       "missing_core": [
         "bio"
       ],
@@ -10241,42 +10276,6 @@
       "has_social": true,
       "has_genre": true,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Sweet Serenades",
-      "slug": "the-sweet-serenades",
-      "plays": 37,
-      "first_played": "28 dic 2012",
-      "last_played": "5 dic 2026 · 13:18",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 1,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 7,
       "missing_core": [
         "bio"
       ],
