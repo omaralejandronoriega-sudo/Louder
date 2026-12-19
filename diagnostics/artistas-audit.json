@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T05:42:09.923792+00:00",
+  "generated_at": "2026-12-19T12:43:54.277365+00:00",
   "source_updates": {
-    "artists": "2026-12-19T05:42:02.987216Z",
-    "galleries": "2026-12-19T02:45:28.286253+00:00",
-    "album_art": "2026-12-19T05:02:04.338130+00:00"
+    "artists": "2026-12-19T12:43:49.613482Z",
+    "galleries": "2026-12-19T08:43:53.311779+00:00",
+    "album_art": "2026-12-19T10:44:46.537898+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-19T05:42:02.987216Z"
+      "merged_at": "2026-12-19T12:43:49.613482Z"
     }
   },
   "profile_enrichment": {
@@ -3009,6 +3009,41 @@
       "profile_complete": false
     },
     {
+      "name": "Acopia",
+      "slug": "acopia",
+      "plays": 37,
+      "first_played": "8 sep 2026",
+      "last_played": "19 dic 2026 · 03:57",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 5,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Benjamin E. Morsberger",
       "slug": "benjamin-e-morsberger",
       "plays": 37,
@@ -3308,41 +3343,6 @@
       "has_social": true,
       "has_genre": true,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Acopia",
-      "slug": "acopia",
-      "plays": 36,
-      "first_played": "8 sep 2026",
-      "last_played": "16 dic 2026 · 01:52",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 5,
       "missing_core": [
         "bio"
       ],
@@ -4640,6 +4640,43 @@
       "profile_complete": false
     },
     {
+      "name": "Sacred Skin, SRSQ",
+      "slug": "sacred-skin-srsq",
+      "plays": 33,
+      "first_played": "5 sep 2026",
+      "last_played": "19 dic 2026 · 05:28",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 9,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "ME and LP",
       "slug": "me-and-lp",
       "plays": 32,
@@ -4663,43 +4700,6 @@
       "has_social": false,
       "has_genre": false,
       "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Sacred Skin, SRSQ",
-      "slug": "sacred-skin-srsq",
-      "plays": 32,
-      "first_played": "5 sep 2026",
-      "last_played": "18 dic 2026 · 04:10",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 9,
       "missing_core": [
         "image",
         "bio"
@@ -4750,9 +4750,9 @@
     {
       "name": "Dina Summer, Kalipo, Local Suicide",
       "slug": "dina-summer-kalipo-local-suicide",
-      "plays": 30,
+      "plays": 31,
       "first_played": "7 sep 2026",
-      "last_played": "18 dic 2026 · 03:07",
+      "last_played": "19 dic 2026 · 04:10",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -6729,6 +6729,42 @@
       "profile_complete": false
     },
     {
+      "name": "WARFIELD, The KVB",
+      "slug": "warfield-the-kvb",
+      "plays": 22,
+      "first_played": "13 sep 2026",
+      "last_played": "19 dic 2026 · 05:33",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 2,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "wing!",
       "slug": "wing",
       "plays": 22,
@@ -7013,6 +7049,43 @@
       "profile_complete": false
     },
     {
+      "name": "The Avalanches / Leon Bridges",
+      "slug": "the-avalanches-leon-bridges",
+      "plays": 21,
+      "first_played": "3 oct 2025",
+      "last_played": "19 dic 2026 · 06:04",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The Klittens",
       "slug": "the-klittens",
       "plays": 21,
@@ -7041,42 +7114,6 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "WARFIELD, The KVB",
-      "slug": "warfield-the-kvb",
-      "plays": 21,
-      "first_played": "13 sep 2026",
-      "last_played": "17 dic 2026 · 02:58",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 2,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -7183,41 +7220,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Honey I'm Home",
-      "slug": "honey-i-m-home",
-      "plays": 20,
-      "first_played": "19 sep 2026",
-      "last_played": "13 dic 2026 · 17:00",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -9977,6 +9979,41 @@
       "profile_complete": false
     },
     {
+      "name": "Acopia",
+      "slug": "acopia",
+      "plays": 37,
+      "first_played": "8 sep 2026",
+      "last_played": "19 dic 2026 · 03:57",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 5,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Benjamin E. Morsberger",
       "slug": "benjamin-e-morsberger",
       "plays": 37,
@@ -10276,41 +10313,6 @@
       "has_social": true,
       "has_genre": true,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Acopia",
-      "slug": "acopia",
-      "plays": 36,
-      "first_played": "8 sep 2026",
-      "last_played": "16 dic 2026 · 01:52",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 5,
       "missing_core": [
         "bio"
       ],
