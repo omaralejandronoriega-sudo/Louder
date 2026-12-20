@@ -1,6 +1,6 @@
 # Auditoría Louder Artistas
 
-Generada: 2026-12-19T23:28:24.876503+00:00
+Generada: 2026-12-20T05:36:48.907491+00:00
 
 ## Resumen
 
@@ -20,8 +20,8 @@ Generada: 2026-12-19T23:28:24.876503+00:00
 - Galerías ya revisadas: 7864/7925 (99.23%)
 - Artistas con canciones: 7919/7925
 - Canciones totales: 18232
-- Canciones con portada efectiva: 13752/18232 (75.43%)
-- Canciones sin portada: 4480
+- Canciones con portada efectiva: 13757/18232 (75.46%)
+- Canciones sin portada: 4475
 - Canciones agrupadas en Otras: 5942
 
 ## Casos solicitados
