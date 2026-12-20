@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T05:36:48.907491+00:00",
+  "generated_at": "2026-12-20T12:50:22.532289+00:00",
   "source_updates": {
-    "artists": "2026-12-20T05:36:43.409309Z",
-    "galleries": "2026-12-20T00:33:56.558802+00:00",
-    "album_art": "2026-12-20T01:52:39.064348+00:00"
+    "artists": "2026-12-20T12:50:16.626448Z",
+    "galleries": "2026-12-20T11:13:49.594119+00:00",
+    "album_art": "2026-12-20T07:59:22.654921+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,41 +39,42 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-20T05:36:43.409309Z"
+      "merged_at": "2026-12-20T12:50:16.626448Z"
     }
   },
   "profile_enrichment": {
-    "real_profile_complete": 4416,
-    "real_profile_missing": 3509,
-    "real_profile_complete_pct": 55.72,
+    "real_profile_complete": 4417,
+    "real_profile_missing": 3508,
+    "real_profile_complete_pct": 55.74,
     "profile_status": {
       "complete": 4167,
-      "partial": 2912,
+      "partial": 2869,
       "not_found": 785,
-      "legacy": 61
+      "legacy": 61,
+      "retry": 43
     },
-    "missing_validated_profile_image": 874,
-    "missing_profile_bio": 3443,
+    "missing_validated_profile_image": 873,
+    "missing_profile_bio": 3442,
     "missing_profile_data": 0,
     "profile_definition": "validated image + bio + identity/profile data",
-    "core_complete": 4396,
-    "core_complete_pct": 55.47,
+    "core_complete": 4397,
+    "core_complete_pct": 55.48,
     "core_definition": "effective image + effective bio + >=1 track + first_played + last_played",
-    "effective_image": 7051,
-    "effective_image_pct": 88.97,
+    "effective_image": 7052,
+    "effective_image_pct": 88.98,
     "image_direct_artist": 1645,
-    "image_gallery_fallback": 5406,
-    "missing_image": 874,
-    "effective_bio": 4482,
-    "effective_bio_pct": 56.56,
+    "image_gallery_fallback": 5407,
+    "missing_image": 873,
+    "effective_bio": 4483,
+    "effective_bio_pct": 56.57,
     "bio_direct_artist": 1026,
     "bio_gallery_es": 255,
-    "bio_gallery_en": 3201,
-    "missing_bio": 3443,
+    "bio_gallery_en": 3202,
+    "missing_bio": 3442,
     "gallery_checked": 7864,
     "gallery_checked_pct": 99.23,
-    "gallery_with_images": 7051,
-    "with_social": 4757,
+    "gallery_with_images": 7052,
+    "with_social": 4760,
     "with_genre": 3918,
     "with_related": 1599
   },
@@ -253,7 +254,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -986,7 +987,7 @@
         "image"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "image"
       ],
@@ -1054,7 +1055,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -1265,7 +1266,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -1370,7 +1371,7 @@
         "image"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "image"
       ],
@@ -1404,7 +1405,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -1438,7 +1439,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -1545,7 +1546,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -1579,7 +1580,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -1649,7 +1650,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -1683,7 +1684,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -1751,7 +1752,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -1856,7 +1857,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -2104,7 +2105,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -2415,6 +2416,42 @@
         "bio"
       ],
       "core_complete": false,
+      "profile_status": "retry",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Gurriers",
+      "slug": "gurriers",
+      "plays": 43,
+      "first_played": "20 oct 2025",
+      "last_played": "20 dic 2026 · 03:45",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 5,
+      "tracks_with_artwork": 3,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 5,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
         "bio"
@@ -2479,42 +2516,6 @@
       "has_social": true,
       "has_genre": false,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Gurriers",
-      "slug": "gurriers",
-      "plays": 42,
-      "first_played": "20 oct 2025",
-      "last_played": "16 dic 2026 · 23:18",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 5,
-      "tracks_with_artwork": 3,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 5,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
       "missing_core": [
         "bio"
       ],
@@ -2793,7 +2794,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -3002,7 +3003,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -3107,7 +3108,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -3176,7 +3177,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -3210,7 +3211,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -3244,7 +3245,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -3382,7 +3383,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -3416,7 +3417,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -3450,7 +3451,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -3520,7 +3521,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -3554,7 +3555,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -3588,7 +3589,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -3736,7 +3737,7 @@
         "image"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "image"
       ],
@@ -3916,7 +3917,7 @@
         "image"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "image"
       ],
@@ -4891,6 +4892,43 @@
       "profile_complete": false
     },
     {
+      "name": "Jim-E Stack / Empress Of",
+      "slug": "jim-e-stack-empress-of",
+      "plays": 29,
+      "first_played": "6 mar 2025",
+      "last_played": "20 dic 2026 · 02:51",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "illuminati hotties/Cavetown",
       "slug": "illuminati-hotties-cavetown",
       "plays": 28,
@@ -4929,21 +4967,21 @@
       "profile_complete": false
     },
     {
-      "name": "Jim-E Stack / Empress Of",
-      "slug": "jim-e-stack-empress-of",
+      "name": "NiTE, Rosegarden Funeral Party",
+      "slug": "nite-rosegarden-funeral-party",
       "plays": 28,
-      "first_played": "6 mar 2025",
-      "last_played": "9 dic 2026 · 00:09",
-      "catalog_status": "programmed_history",
+      "first_played": "13 sep 2026",
+      "last_played": "20 dic 2026 · 00:31",
+      "catalog_status": "",
       "sources": [
-        "megaseg",
+        "wp_db",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
+      "tracks": 2,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -4952,7 +4990,7 @@
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
-      "related": 0,
+      "related": 6,
       "missing_core": [
         "image",
         "bio"
@@ -4994,43 +5032,6 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "NiTE, Rosegarden Funeral Party",
-      "slug": "nite-rosegarden-funeral-party",
-      "plays": 27,
-      "first_played": "13 sep 2026",
-      "last_played": "9 dic 2026 · 01:32",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 6,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6444,6 +6445,42 @@
       "profile_complete": false
     },
     {
+      "name": "WARFIELD, The KVB",
+      "slug": "warfield-the-kvb",
+      "plays": 23,
+      "first_played": "13 sep 2026",
+      "last_played": "20 dic 2026 · 05:52",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 2,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "1000 Rabbits",
       "slug": "1000-rabbits",
       "plays": 22,
@@ -6764,42 +6801,6 @@
       "profile_complete": false
     },
     {
-      "name": "WARFIELD, The KVB",
-      "slug": "warfield-the-kvb",
-      "plays": 22,
-      "first_played": "13 sep 2026",
-      "last_played": "19 dic 2026 · 05:33",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 2,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "wing!",
       "slug": "wing",
       "plays": 22,
@@ -6935,6 +6936,41 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Murex",
+      "slug": "murex",
+      "plays": 21,
+      "first_played": "24 sep 2026",
+      "last_played": "20 dic 2026 · 04:12",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -7189,42 +7225,6 @@
         "bio"
       ],
       "profile_complete": false
-    },
-    {
-      "name": "fthrsn",
-      "slug": "fthrsn",
-      "plays": 20,
-      "first_played": "10 abr 2013",
-      "last_played": "23 oct 2014 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
     }
   ],
   "priority_missing_bio": [
@@ -7327,7 +7327,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -8092,7 +8092,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -8269,7 +8269,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -8374,7 +8374,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -8408,7 +8408,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -8515,7 +8515,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -8549,7 +8549,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -8619,7 +8619,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -8653,7 +8653,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -8721,7 +8721,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -8826,7 +8826,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -9074,7 +9074,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -9385,6 +9385,42 @@
         "bio"
       ],
       "core_complete": false,
+      "profile_status": "retry",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Gurriers",
+      "slug": "gurriers",
+      "plays": 43,
+      "first_played": "20 oct 2025",
+      "last_played": "20 dic 2026 · 03:45",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 5,
+      "tracks_with_artwork": 3,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 5,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
         "bio"
@@ -9449,42 +9485,6 @@
       "has_social": true,
       "has_genre": false,
       "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Gurriers",
-      "slug": "gurriers",
-      "plays": 42,
-      "first_played": "20 oct 2025",
-      "last_played": "16 dic 2026 · 23:18",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 5,
-      "tracks_with_artwork": 3,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 5,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
       "missing_core": [
         "bio"
       ],
@@ -9763,7 +9763,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -9972,7 +9972,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -10077,7 +10077,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -10146,7 +10146,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -10180,7 +10180,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -10214,7 +10214,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -10352,7 +10352,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -10386,7 +10386,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -10420,7 +10420,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -10490,7 +10490,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -10524,7 +10524,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
@@ -10558,7 +10558,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "partial",
+      "profile_status": "retry",
       "profile_missing_fields": [
         "bio"
       ],
