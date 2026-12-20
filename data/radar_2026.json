@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-20T04:57:57.406921+00:00",
-  "scan_cursor": 4732,
+  "updated_at": "2026-12-20T12:13:12.159259+00:00",
+  "scan_cursor": 4792,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -10,6 +10,50 @@
     "reject_pre_2026_originals": true
   },
   "tracks": [
+    {
+      "id": "mb:94e47c5c-375e-44af-9d81-00c397f8b14b",
+      "artist": "Ultra Sunn",
+      "title": "Distress (First Take)",
+      "original_release_date": "2026-12-18",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/94e47c5c-375e-44af-9d81-00c397f8b14b"
+      },
+      "discovered_at": "2026-12-20T12:12:43.514365+00:00"
+    },
+    {
+      "id": "mb:545c3786-d31c-4cad-ac35-7c4ddcfdb88a",
+      "artist": "Soft Vein",
+      "title": "All We've Known of Heaven",
+      "original_release_date": "2026-12-18",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/545c3786-d31c-4cad-ac35-7c4ddcfdb88a"
+      },
+      "discovered_at": "2026-12-20T12:12:17.152808+00:00"
+    },
     {
       "id": "mb:954cd0b1-d422-4c35-b20d-da2781c407ea",
       "artist": "Olivia Rodrigo",
@@ -24080,6 +24124,94 @@
       "discovered_at": "2026-12-14T14:00:04.492284+00:00"
     },
     {
+      "id": "mb:63a66160-3aa6-4d65-99ec-dea38a54f855",
+      "artist": "Virtual Woman",
+      "title": "Memory",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/63a66160-3aa6-4d65-99ec-dea38a54f855"
+      },
+      "discovered_at": "2026-12-20T12:12:57.236616+00:00"
+    },
+    {
+      "id": "mb:b9af2b79-5cec-4b3a-9d34-07979839e0ef",
+      "artist": "Virtual Woman",
+      "title": "Dies Irae",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b9af2b79-5cec-4b3a-9d34-07979839e0ef"
+      },
+      "discovered_at": "2026-12-20T12:12:57.236415+00:00"
+    },
+    {
+      "id": "mb:45f735bd-b09d-4017-a3fd-9d27c3df7cfe",
+      "artist": "Virtual Woman",
+      "title": "Adagio",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/45f735bd-b09d-4017-a3fd-9d27c3df7cfe"
+      },
+      "discovered_at": "2026-12-20T12:12:57.236550+00:00"
+    },
+    {
+      "id": "mb:ece0e203-6b94-4ba7-866d-53d09c9053d1",
+      "artist": "Virtual Woman",
+      "title": "A Thousand Miles",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ece0e203-6b94-4ba7-866d-53d09c9053d1"
+      },
+      "discovered_at": "2026-12-20T12:12:57.236563+00:00"
+    },
+    {
       "id": "mb:705b9d1f-8f1d-4ef2-b931-b1a61d8aeb3d",
       "artist": "Toro y Moi",
       "title": "Motive",
@@ -24276,6 +24408,182 @@
         "musicbrainz": "https://musicbrainz.org/recording/4952aa30-edc2-4a6c-aa93-cfed23187787"
       },
       "discovered_at": "2026-11-23T07:35:28.420364+00:00"
+    },
+    {
+      "id": "mb:c5be8bdd-9399-4601-bcf9-a17c6021afc3",
+      "artist": "Starwolf",
+      "title": "Starship Cruiser",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c5be8bdd-9399-4601-bcf9-a17c6021afc3"
+      },
+      "discovered_at": "2026-12-20T12:12:21.682816+00:00"
+    },
+    {
+      "id": "mb:144cd286-5d4d-40df-8ccc-4b9336510a1a",
+      "artist": "Starwolf",
+      "title": "Never Get Enough",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/144cd286-5d4d-40df-8ccc-4b9336510a1a"
+      },
+      "discovered_at": "2026-12-20T12:12:21.682770+00:00"
+    },
+    {
+      "id": "mb:54558c8c-3c4e-4b85-a183-9754bb67fc32",
+      "artist": "Starwolf",
+      "title": "I'm so Dangerous",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/54558c8c-3c4e-4b85-a183-9754bb67fc32"
+      },
+      "discovered_at": "2026-12-20T12:12:21.682786+00:00"
+    },
+    {
+      "id": "mb:a60c0272-82bb-4acb-9fb7-4719c0ad6937",
+      "artist": "Starwolf",
+      "title": "Good Together",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a60c0272-82bb-4acb-9fb7-4719c0ad6937"
+      },
+      "discovered_at": "2026-12-20T12:12:21.682754+00:00"
+    },
+    {
+      "id": "mb:665975cf-1c07-48f5-8083-15c461fcdbc0",
+      "artist": "Starwolf",
+      "title": "Get Yourself Together",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/665975cf-1c07-48f5-8083-15c461fcdbc0"
+      },
+      "discovered_at": "2026-12-20T12:12:21.682737+00:00"
+    },
+    {
+      "id": "mb:63be46e6-738f-4286-8a31-8725a73ff89d",
+      "artist": "Starwolf",
+      "title": "Dance With You",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/63be46e6-738f-4286-8a31-8725a73ff89d"
+      },
+      "discovered_at": "2026-12-20T12:12:21.682801+00:00"
+    },
+    {
+      "id": "mb:7df8d1c8-4499-406c-980d-41e737d65a99",
+      "artist": "Starwolf",
+      "title": "Copacabana",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7df8d1c8-4499-406c-980d-41e737d65a99"
+      },
+      "discovered_at": "2026-12-20T12:12:21.682697+00:00"
+    },
+    {
+      "id": "mb:ef4318b7-5b9d-4d55-89e3-e489494eb894",
+      "artist": "Starwolf",
+      "title": "Back it Up",
+      "original_release_date": "2026-11-05",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ef4318b7-5b9d-4d55-89e3-e489494eb894"
+      },
+      "discovered_at": "2026-12-20T12:12:21.682830+00:00"
     },
     {
       "id": "mb:2a76a94a-83a4-413c-bd78-9733d533a8ee",
@@ -24628,6 +24936,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/fd8d29ba-6753-4885-a346-a5b6bbf212d6"
       },
       "discovered_at": "2026-09-27T05:18:13.216316+00:00"
+    },
+    {
+      "id": "mb:679ead48-1794-4a74-ad56-a2d269ecadf6",
+      "artist": "Miss Cherry Delight feat. Vision Video",
+      "title": "Glow in the Dark",
+      "original_release_date": "2026-11-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/679ead48-1794-4a74-ad56-a2d269ecadf6"
+      },
+      "discovered_at": "2026-12-20T12:12:47.411265+00:00"
     },
     {
       "id": "mb:888aa8bf-2f97-44ca-b941-0b5868eb493e",
@@ -25618,6 +25948,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/da4ec918-dfa2-4ff5-a293-4ad2803bb1e5"
       },
       "discovered_at": "2026-11-07T12:58:57.926565+00:00"
+    },
+    {
+      "id": "mb:b6975d6a-7020-412b-8d50-5ef6fa1f3ea9",
+      "artist": "Ultra Sunn & Violet Chachki",
+      "title": "Please Come",
+      "original_release_date": "2026-10-30",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b6975d6a-7020-412b-8d50-5ef6fa1f3ea9"
+      },
+      "discovered_at": "2026-12-20T12:12:43.514389+00:00"
     },
     {
       "id": "mb:37a11ced-3156-44fc-bde0-b91865cabc91",
@@ -28654,6 +29006,94 @@
         "musicbrainz": "https://musicbrainz.org/recording/dc9f2d06-34f0-41c2-b2a3-7ce9cf5bc234"
       },
       "discovered_at": "2026-10-02T05:35:41.344994+00:00"
+    },
+    {
+      "id": "mb:1d229066-0fb2-42b9-81b5-ec02883cfdbb",
+      "artist": "N",
+      "title": "Song for a Dead World",
+      "original_release_date": "2026-10-30",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1d229066-0fb2-42b9-81b5-ec02883cfdbb"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586508+00:00"
+    },
+    {
+      "id": "mb:8e10a59f-0bdb-4470-9702-fdd01c872130",
+      "artist": "N",
+      "title": "Overstimulation",
+      "original_release_date": "2026-10-30",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8e10a59f-0bdb-4470-9702-fdd01c872130"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586578+00:00"
+    },
+    {
+      "id": "mb:ba0c1562-0718-41d2-ac1f-785b219c4399",
+      "artist": "N",
+      "title": "Final Perpetual Pain",
+      "original_release_date": "2026-10-30",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ba0c1562-0718-41d2-ac1f-785b219c4399"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586563+00:00"
+    },
+    {
+      "id": "mb:d20f8d17-bb17-4e57-8ada-40add2292c31",
+      "artist": "N",
+      "title": "Eternal Resting",
+      "original_release_date": "2026-10-30",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d20f8d17-bb17-4e57-8ada-40add2292c31"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586440+00:00"
     },
     {
       "id": "mb:2cb5e925-7eb1-4bc8-a759-3768c49bf792",
@@ -33430,6 +33870,28 @@
       "discovered_at": "2026-09-27T05:18:31.860431+00:00"
     },
     {
+      "id": "mb:4211298b-6dc9-4359-a306-cb5e663e99ab",
+      "artist": "N ²",
+      "title": "GIRL'S GIRL",
+      "original_release_date": "2026-10-28",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4211298b-6dc9-4359-a306-cb5e663e99ab"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586749+00:00"
+    },
+    {
       "id": "mb:c8bf620d-876c-45ec-bf89-17e1c3651b25",
       "artist": "Glass Battles",
       "title": "I Met My Husband In Death Valley",
@@ -35100,6 +35562,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/7e741b05-8549-4a1b-949c-345b8eeb261f"
       },
       "discovered_at": "2026-11-01T13:24:14.919158+00:00"
+    },
+    {
+      "id": "mb:a30e7344-e156-4734-8e05-5bdfc813c08c",
+      "artist": "N_dog",
+      "title": "OUTRO (DAC)",
+      "original_release_date": "2026-10-25",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a30e7344-e156-4734-8e05-5bdfc813c08c"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586781+00:00"
     },
     {
       "id": "mb:c79867bf-5e4d-4c06-9414-87c8f65b0d60",
@@ -44384,6 +44868,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/6cfdc50c-429b-462b-8e96-74f193aee3a7"
       },
       "discovered_at": "2026-10-21T04:44:31.318955+00:00"
+    },
+    {
+      "id": "mb:7ccf22c0-6e58-4c33-9ec5-1ddda5d5cd62",
+      "artist": "Stories From The Heart",
+      "title": "What are we paying for?",
+      "original_release_date": "2026-10-17",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7ccf22c0-6e58-4c33-9ec5-1ddda5d5cd62"
+      },
+      "discovered_at": "2026-12-20T12:12:33.209306+00:00"
     },
     {
       "id": "mb:2e7288bb-6446-44fa-98ad-a020fc7364bd",
@@ -62613,6 +63119,94 @@
       "discovered_at": "2026-11-01T13:21:48.183679+00:00"
     },
     {
+      "id": "mb:520e9a0a-d941-4716-a99e-ef1c0fbdd62e",
+      "artist": "n!kane",
+      "title": "with many flowers",
+      "original_release_date": "2026-10-07",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/520e9a0a-d941-4716-a99e-ef1c0fbdd62e"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586869+00:00"
+    },
+    {
+      "id": "mb:b0654f07-1762-4820-ab99-7cb18c1d68aa",
+      "artist": "n!kane",
+      "title": "We appeared",
+      "original_release_date": "2026-10-07",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b0654f07-1762-4820-ab99-7cb18c1d68aa"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586840+00:00"
+    },
+    {
+      "id": "mb:92bc7ddd-ef42-44f6-8248-97a56b519400",
+      "artist": "n!kane",
+      "title": "in the distance...",
+      "original_release_date": "2026-10-07",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/92bc7ddd-ef42-44f6-8248-97a56b519400"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586797+00:00"
+    },
+    {
+      "id": "mb:aa912f98-a732-4d45-8119-1deedd02aa56",
+      "artist": "n!kane",
+      "title": "in a bright forest",
+      "original_release_date": "2026-10-07",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/aa912f98-a732-4d45-8119-1deedd02aa56"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586854+00:00"
+    },
+    {
       "id": "mb:04d66873-9ab5-4129-9922-6b05b6f5109a",
       "artist": "Mint Royale",
       "title": "Down Down",
@@ -62633,6 +63227,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/04d66873-9ab5-4129-9922-6b05b6f5109a"
       },
       "discovered_at": "2026-10-16T16:38:50.176366+00:00"
+    },
+    {
+      "id": "mb:b4c2e528-e73e-45e1-b355-766b468ac886",
+      "artist": "Ingrid N",
+      "title": "Little Things",
+      "original_release_date": "2026-10-07",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b4c2e528-e73e-45e1-b355-766b468ac886"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586764+00:00"
     },
     {
       "id": "mb:91227d10-4dcf-4e7f-9585-bb46c65a138d",
@@ -128204,6 +128820,28 @@
       "discovered_at": "2026-09-27T21:21:26.272655+00:00"
     },
     {
+      "id": "mb:da6a2a9f-05c9-4096-ae9f-d415ac389967",
+      "artist": "n!kane",
+      "title": "in a green valley",
+      "original_release_date": "2026-09-01",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/da6a2a9f-05c9-4096-ae9f-d415ac389967"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586826+00:00"
+    },
+    {
       "id": "mb:8364ddf4-ef32-4911-9f9d-f7101ea9b31f",
       "artist": "Los Lobos",
       "title": "Pod Chase (alternate)",
@@ -144966,6 +145604,226 @@
         "musicbrainz": "https://musicbrainz.org/recording/86407fba-e134-4d3c-840f-59c95870a762"
       },
       "discovered_at": "2026-09-30T22:15:19.131756+00:00"
+    },
+    {
+      "id": "mb:a35fee17-ca06-4493-bbec-c5e2d7269725",
+      "artist": "YHWH Nailgun",
+      "title": "To the Devil",
+      "original_release_date": "2026-08-21",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a35fee17-ca06-4493-bbec-c5e2d7269725"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198629+00:00"
+    },
+    {
+      "id": "mb:b73ec06b-a090-427f-8fe1-f8d0ba3a5e56",
+      "artist": "YHWH Nailgun",
+      "title": "Stillness Blues",
+      "original_release_date": "2026-08-21",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b73ec06b-a090-427f-8fe1-f8d0ba3a5e56"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198606+00:00"
+    },
+    {
+      "id": "mb:8d42f536-5586-48eb-9aae-26f7375b6354",
+      "artist": "YHWH Nailgun",
+      "title": "Sewer Tree",
+      "original_release_date": "2026-08-21",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8d42f536-5586-48eb-9aae-26f7375b6354"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198399+00:00"
+    },
+    {
+      "id": "mb:f3f8f8a9-3639-4214-83e0-1d936cc84726",
+      "artist": "YHWH Nailgun",
+      "title": "Magazine",
+      "original_release_date": "2026-08-21",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f3f8f8a9-3639-4214-83e0-1d936cc84726"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198662+00:00"
+    },
+    {
+      "id": "mb:b320ea6a-0543-4a69-b0f6-2a8f59712ec4",
+      "artist": "YHWH Nailgun",
+      "title": "Innocent Sigh",
+      "original_release_date": "2026-08-21",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b320ea6a-0543-4a69-b0f6-2a8f59712ec4"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198453+00:00"
+    },
+    {
+      "id": "mb:96074afa-db4f-42eb-bb4f-54e9df519a50",
+      "artist": "YHWH Nailgun",
+      "title": "Hips on a Wheel",
+      "original_release_date": "2026-08-21",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/96074afa-db4f-42eb-bb4f-54e9df519a50"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198441+00:00"
+    },
+    {
+      "id": "mb:2e8c0023-919d-438b-8094-16674f70ffc1",
+      "artist": "YHWH Nailgun",
+      "title": "Give Blood",
+      "original_release_date": "2026-08-21",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2e8c0023-919d-438b-8094-16674f70ffc1"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198427+00:00"
+    },
+    {
+      "id": "mb:974aeeec-41ab-4684-8492-14bbcf07915d",
+      "artist": "YHWH Nailgun",
+      "title": "Ghost of Love",
+      "original_release_date": "2026-08-21",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/974aeeec-41ab-4684-8492-14bbcf07915d"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198414+00:00"
+    },
+    {
+      "id": "mb:4c952eda-0fa6-4116-8efe-9087035e3e67",
+      "artist": "YHWH Nailgun",
+      "title": "Burns",
+      "original_release_date": "2026-08-21",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4c952eda-0fa6-4116-8efe-9087035e3e67"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198617+00:00"
+    },
+    {
+      "id": "mb:8094e32a-1a94-484a-8a23-369074709ba3",
+      "artist": "YHWH Nailgun",
+      "title": "Ballerina",
+      "original_release_date": "2026-08-21",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8094e32a-1a94-484a-8a23-369074709ba3"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198465+00:00"
     },
     {
       "id": "mb:1a9d51c1-8f69-4ab4-a57f-f909430d4542",
@@ -169059,6 +169917,182 @@
         "musicbrainz": "https://musicbrainz.org/recording/c804d7f1-ffb0-440c-8482-8808f2652175"
       },
       "discovered_at": "2026-10-05T14:37:01.734871+00:00"
+    },
+    {
+      "id": "mb:7055a5ed-4b56-4064-a167-022b8170a8a6",
+      "artist": "Belly of the Heart",
+      "title": "Tip Pool",
+      "original_release_date": "2026-08-10",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7055a5ed-4b56-4064-a167-022b8170a8a6"
+      },
+      "discovered_at": "2026-12-20T12:12:33.209142+00:00"
+    },
+    {
+      "id": "mb:92291113-9383-4075-ac07-4592760b717d",
+      "artist": "Belly of the Heart",
+      "title": "Piccadilly",
+      "original_release_date": "2026-08-10",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/92291113-9383-4075-ac07-4592760b717d"
+      },
+      "discovered_at": "2026-12-20T12:12:33.209173+00:00"
+    },
+    {
+      "id": "mb:7899e584-3dba-468a-bd4b-46241775a072",
+      "artist": "Belly of the Heart",
+      "title": "High Stakes Joy Ride",
+      "original_release_date": "2026-08-10",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7899e584-3dba-468a-bd4b-46241775a072"
+      },
+      "discovered_at": "2026-12-20T12:12:33.209190+00:00"
+    },
+    {
+      "id": "mb:645f1362-cbd8-4867-844c-c0bfc55f2659",
+      "artist": "Belly of the Heart",
+      "title": "Hey Michael",
+      "original_release_date": "2026-08-10",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/645f1362-cbd8-4867-844c-c0bfc55f2659"
+      },
+      "discovered_at": "2026-12-20T12:12:33.209286+00:00"
+    },
+    {
+      "id": "mb:55a96d33-fc1c-40d1-a8f6-2c13b4468b90",
+      "artist": "Belly of the Heart",
+      "title": "Heart of Clay",
+      "original_release_date": "2026-08-10",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/55a96d33-fc1c-40d1-a8f6-2c13b4468b90"
+      },
+      "discovered_at": "2026-12-20T12:12:33.209241+00:00"
+    },
+    {
+      "id": "mb:1d94d102-95b2-4c32-b695-6127b43cedb2",
+      "artist": "Belly of the Heart",
+      "title": "Google Flights",
+      "original_release_date": "2026-08-10",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1d94d102-95b2-4c32-b695-6127b43cedb2"
+      },
+      "discovered_at": "2026-12-20T12:12:33.209158+00:00"
+    },
+    {
+      "id": "mb:e19bd4a4-01b8-45f2-8f08-a59f79f5ffc1",
+      "artist": "Belly of the Heart",
+      "title": "Colors Go",
+      "original_release_date": "2026-08-10",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e19bd4a4-01b8-45f2-8f08-a59f79f5ffc1"
+      },
+      "discovered_at": "2026-12-20T12:12:33.209271+00:00"
+    },
+    {
+      "id": "mb:47a87524-e90a-42d5-91cc-e67ca71e6f51",
+      "artist": "Belly of the Heart",
+      "title": "All Ears",
+      "original_release_date": "2026-08-10",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/47a87524-e90a-42d5-91cc-e67ca71e6f51"
+      },
+      "discovered_at": "2026-12-20T12:12:33.209256+00:00"
     },
     {
       "id": "mb:665fb040-7912-471b-b757-2834df7100fa",
@@ -276893,6 +277927,226 @@
       "discovered_at": "2026-11-29T07:25:22.481662+00:00"
     },
     {
+      "id": "mb:fc3f4637-572f-4734-bc93-9c953b47109b",
+      "artist": "YHWH Nailgun",
+      "title": "To the Devil",
+      "original_release_date": "2026-06-11",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/fc3f4637-572f-4734-bc93-9c953b47109b"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198556+00:00"
+    },
+    {
+      "id": "mb:4e74f277-d20b-470c-ad17-3ebe6335377e",
+      "artist": "YHWH Nailgun",
+      "title": "Stillness Blues",
+      "original_release_date": "2026-06-11",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4e74f277-d20b-470c-ad17-3ebe6335377e"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198582+00:00"
+    },
+    {
+      "id": "mb:24e51f40-09bf-4bc9-9bbe-685ca869b7f1",
+      "artist": "YHWH Nailgun",
+      "title": "Sewer Tree",
+      "original_release_date": "2026-06-11",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/24e51f40-09bf-4bc9-9bbe-685ca869b7f1"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198639+00:00"
+    },
+    {
+      "id": "mb:b0c6b078-926c-4582-8918-e65ff42a1aa0",
+      "artist": "YHWH Nailgun",
+      "title": "Magazine",
+      "original_release_date": "2026-06-11",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b0c6b078-926c-4582-8918-e65ff42a1aa0"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198526+00:00"
+    },
+    {
+      "id": "mb:a5cdfd30-f42d-4172-a6bc-f6745f2aa17f",
+      "artist": "YHWH Nailgun",
+      "title": "Innocent Sigh",
+      "original_release_date": "2026-06-11",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a5cdfd30-f42d-4172-a6bc-f6745f2aa17f"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198652+00:00"
+    },
+    {
+      "id": "mb:87cc12bd-861a-410c-be48-c44fff098ed5",
+      "artist": "YHWH Nailgun",
+      "title": "Hips on a Wheel",
+      "original_release_date": "2026-06-11",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/87cc12bd-861a-410c-be48-c44fff098ed5"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198569+00:00"
+    },
+    {
+      "id": "mb:5e84ab2c-03a0-45bd-ac24-bffc69650551",
+      "artist": "YHWH Nailgun",
+      "title": "Give Blood",
+      "original_release_date": "2026-06-11",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5e84ab2c-03a0-45bd-ac24-bffc69650551"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198512+00:00"
+    },
+    {
+      "id": "mb:48548fa8-cd94-4d5c-8fe2-9b47b4a013ce",
+      "artist": "YHWH Nailgun",
+      "title": "Ghost of Love",
+      "original_release_date": "2026-06-11",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/48548fa8-cd94-4d5c-8fe2-9b47b4a013ce"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198539+00:00"
+    },
+    {
+      "id": "mb:4b43c1d9-0029-4496-9d45-41fcd0a3a089",
+      "artist": "YHWH Nailgun",
+      "title": "Burns",
+      "original_release_date": "2026-06-11",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4b43c1d9-0029-4496-9d45-41fcd0a3a089"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198594+00:00"
+    },
+    {
+      "id": "mb:994ae131-09f8-4b30-bdf1-26946525236c",
+      "artist": "YHWH Nailgun",
+      "title": "Ballerina",
+      "original_release_date": "2026-06-11",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/994ae131-09f8-4b30-bdf1-26946525236c"
+      },
+      "discovered_at": "2026-12-20T12:12:59.198367+00:00"
+    },
+    {
       "id": "mb:aadc9b5e-f957-4942-a403-3ba4d7697d14",
       "artist": "Train",
       "title": "The Weekend",
@@ -357684,6 +358938,28 @@
       "discovered_at": "2026-09-25T21:32:04.151470+00:00"
     },
     {
+      "id": "mb:3fc638d9-9d1b-4118-a037-db142c493e52",
+      "artist": "n!kane",
+      "title": "Untitled.mp3",
+      "original_release_date": "2026-05-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/3fc638d9-9d1b-4118-a037-db142c493e52"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586811+00:00"
+    },
+    {
       "id": "mb:c205173b-4081-4951-aec4-8898e7eceaf6",
       "artist": "Lane 8, Kasbo & BJOERN",
       "title": "World Is Mine (Push the Button)",
@@ -362236,6 +363512,50 @@
         "musicbrainz": "https://musicbrainz.org/recording/e9e98674-feb5-4ad8-ab33-8639bd0d52a2"
       },
       "discovered_at": "2026-10-31T05:39:35.266509+00:00"
+    },
+    {
+      "id": "mb:f322f120-8022-4edb-9350-5d40f01a2d92",
+      "artist": "N-Series",
+      "title": "Continental Architecture 1972",
+      "original_release_date": "2026-05-01",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f322f120-8022-4edb-9350-5d40f01a2d92"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586672+00:00"
+    },
+    {
+      "id": "mb:eefd6143-3343-43c1-956d-a05a552bc33b",
+      "artist": "N-Series",
+      "title": "Continental Architecture 1884",
+      "original_release_date": "2026-05-01",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/eefd6143-3343-43c1-956d-a05a552bc33b"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586655+00:00"
     },
     {
       "id": "mb:b664cab0-b057-45b2-bf5f-15ce64724e70",
@@ -371691,6 +373011,50 @@
       "discovered_at": "2026-10-21T21:43:01.251062+00:00"
     },
     {
+      "id": "mb:c423631a-21eb-4620-954e-7b2aa5ed46b7",
+      "artist": "Ingrid N",
+      "title": "troubled time in paradise",
+      "original_release_date": "2026-04-30",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c423631a-21eb-4620-954e-7b2aa5ed46b7"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586705+00:00"
+    },
+    {
+      "id": "mb:3b876e52-3892-406c-90ac-f6bf5f40f7be",
+      "artist": "Ingrid N",
+      "title": "darkness becomes loving",
+      "original_release_date": "2026-04-30",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/3b876e52-3892-406c-90ac-f6bf5f40f7be"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586688+00:00"
+    },
+    {
       "id": "mb:9423b834-e9ce-4dce-b895-94de066d2696",
       "artist": "Honey Revenge",
       "title": "Run Your Mouth",
@@ -376554,6 +377918,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/edf815f0-6bcf-41a0-b277-cfea79f64e0e"
       },
       "discovered_at": "2026-09-27T16:58:11.185747+00:00"
+    },
+    {
+      "id": "mb:0c19d139-896f-40d5-8484-dc952e632c8d",
+      "artist": "De_N",
+      "title": "Spr. haze",
+      "original_release_date": "2026-04-26",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0c19d139-896f-40d5-8484-dc952e632c8d"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586719+00:00"
     },
     {
       "id": "mb:f92c1acd-b1e8-480b-8b19-5ad2f27f4eae",
@@ -420186,6 +421572,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/c3d0077e-1346-4e29-93a2-4bcf87fce3cf"
       },
       "discovered_at": "2026-10-30T05:48:13.852732+00:00"
+    },
+    {
+      "id": "mb:f56b68cf-fe6f-4b40-8c43-8f44f8ba16b5",
+      "artist": "Messages from the heart",
+      "title": "I Miss You So Much",
+      "original_release_date": "2026-04-09",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f56b68cf-fe6f-4b40-8c43-8f44f8ba16b5"
+      },
+      "discovered_at": "2026-12-20T12:12:33.209357+00:00"
     },
     {
       "id": "mb:a46d07e9-37e9-42f0-9a23-c4b74f332826",
@@ -474421,6 +475829,28 @@
       "discovered_at": "2026-10-13T22:44:27.799003+00:00"
     },
     {
+      "id": "mb:1e70ff28-7ca3-4e52-869c-f0f30514133c",
+      "artist": "N ²",
+      "title": "$.0.$",
+      "original_release_date": "2026-03-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1e70ff28-7ca3-4e52-869c-f0f30514133c"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586735+00:00"
+    },
+    {
       "id": "mb:afc4eee8-f2f8-41d5-bedd-04683663561b",
       "artist": "Ms Ray feat. Nourished by Time",
       "title": "Miss You",
@@ -498558,6 +499988,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/17af7dd7-14e8-4bc3-afb8-4f05a05fbee8"
       },
       "discovered_at": "2026-11-09T22:21:05.792576+00:00"
+    },
+    {
+      "id": "mb:ecb945a5-d898-4946-a5a1-b86c7ecd5978",
+      "artist": "N_dog",
+      "title": "Needed You",
+      "original_release_date": "2026-03-01",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ecb945a5-d898-4946-a5a1-b86c7ecd5978"
+      },
+      "discovered_at": "2026-12-20T12:13:01.586637+00:00"
     },
     {
       "id": "mb:9804a382-d6f5-4d16-9f33-46586750e924",
@@ -531605,6 +533057,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/5ec4b69d-269c-4c32-a66f-e92a50c2c379"
       },
       "discovered_at": "2026-10-21T21:42:21.654812+00:00"
+    },
+    {
+      "id": "mb:b9aa109d-8e3d-47ba-89f3-d20e2d2dec26",
+      "artist": "Terrace Martin",
+      "title": "Snakes, Rats, and Pigeons",
+      "original_release_date": "2026-02-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b9aa109d-8e3d-47ba-89f3-d20e2d2dec26"
+      },
+      "discovered_at": "2026-12-20T12:12:29.665229+00:00"
     },
     {
       "id": "mb:ff2d6f03-a889-4ba1-ae28-d39543838059",
@@ -582324,6 +583798,50 @@
       "discovered_at": "2026-10-24T10:57:55.712824+00:00"
     },
     {
+      "id": "mb:d757ba54-fd7c-4b77-838e-6a07e7c59e2d",
+      "artist": "Local Woman",
+      "title": "Flockade (War)",
+      "original_release_date": "2026-01-22",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d757ba54-fd7c-4b77-838e-6a07e7c59e2d"
+      },
+      "discovered_at": "2026-12-20T12:12:57.236447+00:00"
+    },
+    {
+      "id": "mb:d47dbacc-8acc-43ba-a82c-1f0c8e2e2604",
+      "artist": "Local Woman",
+      "title": "Flockade (Peace)",
+      "original_release_date": "2026-01-22",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d47dbacc-8acc-43ba-a82c-1f0c8e2e2604"
+      },
+      "discovered_at": "2026-12-20T12:12:57.236432+00:00"
+    },
+    {
       "id": "mb:71ef046b-efa2-48cb-b0fb-3b988e891757",
       "artist": "Kenny Dope feat. Róisín Murphy",
       "title": "Born Under Punches (The Heat Goes on)",
@@ -622464,15 +623982,15 @@
     }
   ],
   "stats": {
-    "total": 28287,
-    "released": 28286,
+    "total": 28356,
+    "released": 28355,
     "upcoming": 1,
-    "pending": 15520,
+    "pending": 15557,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 12766,
+    "review_queue": 12798,
     "discarded": 0,
-    "louder_yes": 15521,
-    "review": 12766
+    "louder_yes": 15558,
+    "review": 12798
   }
 }
