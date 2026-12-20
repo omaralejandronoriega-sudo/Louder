@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-20T12:13:12.159259+00:00",
-  "scan_cursor": 4792,
+  "updated_at": "2026-12-20T17:20:11.764368+00:00",
+  "scan_cursor": 4852,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -50588,6 +50588,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/eed05d36-92ee-4f2c-ad37-1cda4490506a"
       },
       "discovered_at": "2026-10-23T11:37:44.948340+00:00"
+    },
+    {
+      "id": "mb:47ead68a-4602-42f6-8cd4-a7e3d41692cf",
+      "artist": "Iris Mourn",
+      "title": "rainier ave (10sec loop)",
+      "original_release_date": "2026-10-16",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/47ead68a-4602-42f6-8cd4-a7e3d41692cf"
+      },
+      "discovered_at": "2026-12-20T17:19:51.076705+00:00"
     },
     {
       "id": "mb:4021f316-bbac-416c-b9fa-e95d5b0ec9bd",
@@ -157573,6 +157595,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/9ee9e211-0e35-47a8-97fa-a025b623e99a"
       },
       "discovered_at": "2026-11-13T06:43:18.265704+00:00"
+    },
+    {
+      "id": "mb:7ef510cc-e566-4f3b-9cbf-fbfece0025d8",
+      "artist": "mourn",
+      "title": "flipping the script",
+      "original_release_date": "2026-08-17",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7ef510cc-e566-4f3b-9cbf-fbfece0025d8"
+      },
+      "discovered_at": "2026-12-20T17:19:51.076570+00:00"
     },
     {
       "id": "mb:7f580c2b-6fc1-44ed-ab8b-c2693ffbead5",
@@ -611771,6 +611815,28 @@
       "discovered_at": "2026-09-25T21:32:02.460637+00:00"
     },
     {
+      "id": "mb:a5c9a47c-9684-405f-81ef-e0268c51bcd0",
+      "artist": "mourn",
+      "title": "at fåult",
+      "original_release_date": "2026-01-01",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/a5c9a47c-9684-405f-81ef-e0268c51bcd0"
+      },
+      "discovered_at": "2026-12-20T17:19:51.076628+00:00"
+    },
+    {
       "id": "mb:864c5e35-1c5b-441f-bbf6-edbd4e4f1eb5",
       "artist": "Moby",
       "title": "Extreme Ways DJ Tiësto's instrumental remix)",
@@ -623982,15 +624048,15 @@
     }
   ],
   "stats": {
-    "total": 28356,
-    "released": 28355,
+    "total": 28359,
+    "released": 28358,
     "upcoming": 1,
-    "pending": 15557,
+    "pending": 15559,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 12798,
+    "review_queue": 12799,
     "discarded": 0,
-    "louder_yes": 15558,
-    "review": 12798
+    "louder_yes": 15560,
+    "review": 12799
   }
 }
