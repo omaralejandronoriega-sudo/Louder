@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T08:18:00.496641+00:00",
+  "updated_at": "2026-12-20T14:28:30.273044+00:00",
   "artists": {
     "haute-freddy": {
       "name": "Haute & Freddy",
@@ -1079,13 +1079,13 @@
     },
     "dip": {
       "name": "Dip",
-      "verified": false,
-      "status": "retry",
-      "checked_at": "2026-12-20T08:01:57.009453+00:00",
+      "verified": true,
+      "status": "partial",
+      "checked_at": "2026-12-20T14:28:24.013805+00:00",
       "musicbrainz_id": "a6a1bb5f-c687-49a9-ab75-a5f2de6f9b45",
-      "canonical_name": "dip",
+      "canonical_name": "Dip",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {
         "facebook": "",
@@ -1097,24 +1097,23 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/521a3572d3e13d42bfa08f2985aad77d/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_checked_at": "2026-12-20T08:01:57.009453+00:00",
-      "profile_status": "retry",
+      "profile_checked_at": "2026-12-20T14:28:24.013805+00:00",
+      "profile_status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-20T14:01:57.009453+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://musicbrainz.org/ws/2/artist/a6a1bb5f-c687-49a9-ab75-a5f2de6f9b45?inc=url-rels%2Baliases%2Bgenres&fmt=json"
+      "next_retry_at": "2026-12-23T14:28:24.013805+00:00",
+      "attempt_count": 27
     },
     "goon": {
       "name": "GOON",
-      "verified": false,
-      "status": "retry",
-      "checked_at": "2026-12-20T08:02:00.245004+00:00",
+      "verified": true,
+      "status": "partial",
+      "checked_at": "2026-12-20T14:28:25.498413+00:00",
       "musicbrainz_id": "b3617ef6-d29c-47b0-9bd0-e11decc1c248",
-      "canonical_name": "Goon",
+      "canonical_name": "GOON",
       "match_score": 94,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "https://www.goonisaband.com/",
       "social": {
         "facebook": "https://www.facebook.com/goonmusic",
@@ -1126,14 +1125,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/76cfd2cd6de72bec96a6d24de02f3d50/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_checked_at": "2026-12-20T08:02:00.245004+00:00",
-      "profile_status": "retry",
+      "profile_checked_at": "2026-12-20T14:28:25.498413+00:00",
+      "profile_status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-20T14:02:00.245004+00:00",
-      "attempt_count": 26,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "next_retry_at": "2026-12-23T14:28:25.498413+00:00",
+      "attempt_count": 27
     },
     "soft-vein": {
       "name": "SOFT VEIN",
@@ -44199,13 +44197,13 @@
     },
     "phantom-handshakes": {
       "name": "Phantom Handshakes",
-      "verified": false,
-      "profile_checked_at": "2026-12-20T08:05:27.906608+00:00",
-      "checked_at": "2026-12-20T08:05:27.906608+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-20T14:28:26.536385+00:00",
+      "checked_at": "2026-12-20T14:28:26.536385+00:00",
       "musicbrainz_id": "90f2745a-c051-4b56-8b09-555ae5032f88",
       "canonical_name": "Phantom Handshakes",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {
         "facebook": "https://www.facebook.com/phantomhandshakes",
@@ -44217,14 +44215,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/e0025e34e789e458c7aa9396ca9b798e/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-20T14:05:27.906608+00:00",
-      "attempt_count": 25,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "next_retry_at": "2026-12-23T14:28:26.536385+00:00",
+      "attempt_count": 26
     },
     "swaine-delgado": {
       "name": "Swaine Delgado",
@@ -111558,8 +111555,8 @@
     "154": {
       "name": "154",
       "verified": false,
-      "profile_checked_at": "2026-12-06T11:46:16.476853+00:00",
-      "checked_at": "2026-12-06T11:46:16.476853+00:00",
+      "profile_checked_at": "2026-12-20T14:28:29.055568+00:00",
+      "checked_at": "2026-12-20T14:28:29.055568+00:00",
       "musicbrainz_id": "63d05e63-3fa8-4108-b796-e73b139f4d0b",
       "canonical_name": "154",
       "match_score": 100,
@@ -111577,8 +111574,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-20T11:46:16.476853+00:00",
-      "attempt_count": 13
+      "next_retry_at": "2027-01-03T14:28:29.055568+00:00",
+      "attempt_count": 14
     },
     "24-boy-friend": {
       "name": "24 Boy Friend",
