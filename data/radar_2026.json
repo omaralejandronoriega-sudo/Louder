@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-20T21:35:40.218205+00:00",
-  "scan_cursor": 4912,
+  "updated_at": "2026-12-21T05:38:19.330992+00:00",
+  "scan_cursor": 4972,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -4212,6 +4212,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/ddc047eb-0580-47fc-9313-7e42a3169ef4"
       },
       "discovered_at": "2026-12-05T07:44:21.600837+00:00"
+    },
+    {
+      "id": "mb:dc238ee7-4538-414a-a202-f8d7df0d1baa",
+      "artist": "Foreign Body",
+      "title": "Torn Asunder",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/dc238ee7-4538-414a-a202-f8d7df0d1baa"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398673+00:00"
     },
     {
       "id": "mb:2af43bd8-7c45-45f9-a674-8a4cd6c0dc2d",
@@ -11210,6 +11232,160 @@
       "discovered_at": "2026-12-13T21:31:43.006064+00:00"
     },
     {
+      "id": "mb:3c31131c-1ee7-4a5e-8eb6-c842ec96f881",
+      "artist": "Sw@da & Niczos",
+      "title": "Čyrvone Nebo",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/3c31131c-1ee7-4a5e-8eb6-c842ec96f881"
+      },
+      "discovered_at": "2026-12-21T05:37:29.068876+00:00"
+    },
+    {
+      "id": "mb:b3ef8c9a-c228-481c-893a-3d83ad868dae",
+      "artist": "Sw@da & Niczos",
+      "title": "Synchronija",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b3ef8c9a-c228-481c-893a-3d83ad868dae"
+      },
+      "discovered_at": "2026-12-21T05:37:29.068907+00:00"
+    },
+    {
+      "id": "mb:244ed056-8b03-465f-ad5d-35c6609e7dfb",
+      "artist": "Sw@da & Niczos",
+      "title": "Skinuta Zbroja",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/244ed056-8b03-465f-ad5d-35c6609e7dfb"
+      },
+      "discovered_at": "2026-12-21T05:37:29.068840+00:00"
+    },
+    {
+      "id": "mb:1faf942c-6168-4ba8-9551-6f3fc3fdcd2a",
+      "artist": "Sw@da & Niczos",
+      "title": "Podlasie Bounce Karnavał",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1faf942c-6168-4ba8-9551-6f3fc3fdcd2a"
+      },
+      "discovered_at": "2026-12-21T05:37:29.068826+00:00"
+    },
+    {
+      "id": "mb:f805ad4e-f806-4636-aef4-b5a7f4ceb130",
+      "artist": "Sw@da & Niczos",
+      "title": "Nedospane Noče",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f805ad4e-f806-4636-aef4-b5a7f4ceb130"
+      },
+      "discovered_at": "2026-12-21T05:37:29.068894+00:00"
+    },
+    {
+      "id": "mb:1225c644-8872-4ea7-891e-ac096f99db36",
+      "artist": "Sw@da & Niczos",
+      "title": "Huknie Wesele",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1225c644-8872-4ea7-891e-ac096f99db36"
+      },
+      "discovered_at": "2026-12-21T05:37:29.068791+00:00"
+    },
+    {
+      "id": "mb:71575465-3c82-4997-8285-671441341148",
+      "artist": "Sw@da & Niczos",
+      "title": "A Bodaj Tebe",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/71575465-3c82-4997-8285-671441341148"
+      },
+      "discovered_at": "2026-12-21T05:37:29.068805+00:00"
+    },
+    {
       "id": "mb:7948d645-b7e5-4f7e-856c-bcc245938ba0",
       "artist": "Steve Lacy",
       "title": "The New Duck",
@@ -14620,6 +14796,28 @@
       "discovered_at": "2026-10-31T05:39:38.300858+00:00"
     },
     {
+      "id": "mb:efcf5289-7697-45fb-b7a7-afdf987e61ac",
+      "artist": "Foreign Hands",
+      "title": "The Promise of Garnet Eyes",
+      "original_release_date": "2026-11-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/efcf5289-7697-45fb-b7a7-afdf987e61ac"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398494+00:00"
+    },
+    {
       "id": "mb:4ec05e8e-a3ee-4860-8399-64702ba1bfbd",
       "artist": "Bruce Springsteen",
       "title": "The River",
@@ -17456,6 +17654,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/c631303c-729f-4b69-9741-9f03715fc502"
       },
       "discovered_at": "2026-11-16T06:25:42.588966+00:00"
+    },
+    {
+      "id": "mb:1b1acbfd-c983-48d1-b733-786366fdcf3d",
+      "artist": "SW.",
+      "title": "FIVteenBITween",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1b1acbfd-c983-48d1-b733-786366fdcf3d"
+      },
+      "discovered_at": "2026-12-21T05:37:29.068677+00:00"
     },
     {
       "id": "mb:f101c8ee-82e2-4775-b34a-a7abc0f4e7a7",
@@ -112050,6 +112270,226 @@
         "musicbrainz": "https://musicbrainz.org/recording/50bf0b26-acca-42a8-8ef9-a11d4e9b439e"
       },
       "discovered_at": "2026-10-21T04:45:56.871515+00:00"
+    },
+    {
+      "id": "mb:d687f180-0ddd-4065-93aa-c21e3eae12cb",
+      "artist": "Foreign Body",
+      "title": "White Lord of Hell",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d687f180-0ddd-4065-93aa-c21e3eae12cb"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398646+00:00"
+    },
+    {
+      "id": "mb:173983f8-0241-49cb-96d6-d9abb43f95cd",
+      "artist": "Foreign Body",
+      "title": "When Sex Is Not Enough",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/173983f8-0241-49cb-96d6-d9abb43f95cd"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398661+00:00"
+    },
+    {
+      "id": "mb:489f6abf-f7ad-4e70-ad69-03304ac83914",
+      "artist": "Foreign Body",
+      "title": "Trophy",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/489f6abf-f7ad-4e70-ad69-03304ac83914"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398534+00:00"
+    },
+    {
+      "id": "mb:034fbe8e-74f2-41a0-82d6-bbad8d514756",
+      "artist": "Foreign Body",
+      "title": "Strung Out",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/034fbe8e-74f2-41a0-82d6-bbad8d514756"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398410+00:00"
+    },
+    {
+      "id": "mb:d090c314-9633-4ee9-a7ff-69b4959e38bf",
+      "artist": "Foreign Body",
+      "title": "Passed Around",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d090c314-9633-4ee9-a7ff-69b4959e38bf"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398444+00:00"
+    },
+    {
+      "id": "mb:58788429-7880-437a-b656-a6af668f7674",
+      "artist": "Foreign Body",
+      "title": "Man Was Meant To Take Advantage",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/58788429-7880-437a-b656-a6af668f7674"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398395+00:00"
+    },
+    {
+      "id": "mb:62d8c9a1-cae4-4a38-844c-dc092f9cdc1c",
+      "artist": "Foreign Body",
+      "title": "Libertines",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/62d8c9a1-cae4-4a38-844c-dc092f9cdc1c"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398508+00:00"
+    },
+    {
+      "id": "mb:29acef71-94f0-4873-940a-bc0a773ad103",
+      "artist": "Foreign Body",
+      "title": "Hind Legs",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/29acef71-94f0-4873-940a-bc0a773ad103"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398631+00:00"
+    },
+    {
+      "id": "mb:0a0a32fa-a065-4459-9494-c12e4d9d6aaf",
+      "artist": "Foreign Body",
+      "title": "Born For This",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0a0a32fa-a065-4459-9494-c12e4d9d6aaf"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398522+00:00"
+    },
+    {
+      "id": "mb:ba7c49ee-df2c-4167-a110-48700686e70e",
+      "artist": "Foreign Body",
+      "title": "Beauty is a Hammer",
+      "original_release_date": "2026-09-11",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ba7c49ee-df2c-4167-a110-48700686e70e"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398429+00:00"
     },
     {
       "id": "mb:9f764741-970e-480d-a571-db1e920ee734",
@@ -449665,6 +450105,116 @@
       "discovered_at": "2026-10-18T04:31:26.680832+00:00"
     },
     {
+      "id": "mb:8edcef8b-3bf2-462a-a12d-9c6882caaa54",
+      "artist": "Fivio Foreign",
+      "title": "Still Standing",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8edcef8b-3bf2-462a-a12d-9c6882caaa54"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398548+00:00"
+    },
+    {
+      "id": "mb:9b283aed-4239-4e91-a9f2-72388ca551f2",
+      "artist": "Fivio Foreign",
+      "title": "Plaqueboymax",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/9b283aed-4239-4e91-a9f2-72388ca551f2"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398604+00:00"
+    },
+    {
+      "id": "mb:81de3201-7d91-47d8-b256-9d56703dbcc6",
+      "artist": "Fivio Foreign",
+      "title": "Movie on Movie",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/81de3201-7d91-47d8-b256-9d56703dbcc6"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398591+00:00"
+    },
+    {
+      "id": "mb:d97702a9-e810-4afd-9714-5dd2b5e0536d",
+      "artist": "Fivio Foreign",
+      "title": "Mad Bags",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d97702a9-e810-4afd-9714-5dd2b5e0536d"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398560+00:00"
+    },
+    {
+      "id": "mb:65b956f2-a2e6-439a-8c1a-28177b85f4cd",
+      "artist": "Fivio Foreign",
+      "title": "Big Drip 2.0",
+      "original_release_date": "2026-03-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/65b956f2-a2e6-439a-8c1a-28177b85f4cd"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398324+00:00"
+    },
+    {
       "id": "mb:e2a0ba59-4a1d-45f0-a77e-85dbea3a4b3c",
       "artist": "Fcukers",
       "title": "TTYGF",
@@ -510924,6 +511474,72 @@
         "musicbrainz": "https://musicbrainz.org/recording/bedb650d-5eea-4e7b-9e51-2f5e906533ba"
       },
       "discovered_at": "2026-12-05T07:43:40.692190+00:00"
+    },
+    {
+      "id": "mb:3c371d67-cb03-4c0e-a3df-e9a4b8355aa4",
+      "artist": "Foreign Material",
+      "title": "Sphenic Mirages",
+      "original_release_date": "2026-02-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/3c371d67-cb03-4c0e-a3df-e9a4b8355aa4"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398577+00:00"
+    },
+    {
+      "id": "mb:4ab734f4-22ff-41ec-be5e-864199e5db57",
+      "artist": "Foreign Material",
+      "title": "Kantae Niskae",
+      "original_release_date": "2026-02-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/4ab734f4-22ff-41ec-be5e-864199e5db57"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398458+00:00"
+    },
+    {
+      "id": "mb:48624e65-4c91-4ac3-bfa4-15c5ec2f54e0",
+      "artist": "Foreign Material",
+      "title": "Drums of Kaltjär",
+      "original_release_date": "2026-02-27",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/48624e65-4c91-4ac3-bfa4-15c5ec2f54e0"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398373+00:00"
     },
     {
       "id": "mb:3df58dc5-dbdc-42ab-bd87-22b9af08ecd3",
@@ -577638,6 +578254,50 @@
       "discovered_at": "2026-09-25T21:32:02.460529+00:00"
     },
     {
+      "id": "mb:63ffe5eb-c119-4310-a8de-8bfa9b1be0a3",
+      "artist": "The Foreign Landers",
+      "title": "Made to Wonder",
+      "original_release_date": "2026-01-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/63ffe5eb-c119-4310-a8de-8bfa9b1be0a3"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398702+00:00"
+    },
+    {
+      "id": "mb:b3d46df8-bdb3-4f4e-a1e2-deb8408b628b",
+      "artist": "The Foreign Landers",
+      "title": "Is It a Dream?",
+      "original_release_date": "2026-01-23",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/b3d46df8-bdb3-4f4e-a1e2-deb8408b628b"
+      },
+      "discovered_at": "2026-12-21T05:37:45.398688+00:00"
+    },
+    {
       "id": "mb:15d5e95f-2db5-4b0e-bf7f-6b208581ea0d",
       "artist": "The Clause",
       "title": "Shut Me Out",
@@ -624422,15 +625082,15 @@
     }
   ],
   "stats": {
-    "total": 28376,
-    "released": 28375,
+    "total": 28406,
+    "released": 28405,
     "upcoming": 1,
-    "pending": 15572,
+    "pending": 15573,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 12803,
+    "review_queue": 12832,
     "discarded": 0,
-    "louder_yes": 15573,
-    "review": 12803
+    "louder_yes": 15574,
+    "review": 12832
   }
 }
