@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T18:56:24.493053+00:00",
+  "updated_at": "2026-12-22T01:22:20.432007+00:00",
   "artists": {
     "haute-freddy": {
       "name": "Haute & Freddy",
@@ -57660,10 +57660,10 @@
     "apples-eve": {
       "name": "APPLES & EVE",
       "verified": false,
-      "profile_checked_at": "2026-12-21T18:53:39.823569+00:00",
-      "checked_at": "2026-12-21T18:53:39.823569+00:00",
+      "profile_checked_at": "2026-12-22T01:22:14.343343+00:00",
+      "checked_at": "2026-12-22T01:22:14.343343+00:00",
       "musicbrainz_id": "62de49f4-f5d4-4687-8889-889d49cecf0f",
-      "canonical_name": "Apples & Eve",
+      "canonical_name": "APPLES & EVE",
       "match_score": 100,
       "verification_source": "MusicBrainz",
       "official_url": "http://www.applesandeve.co.uk/",
@@ -57677,15 +57677,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "not_found",
+      "status": "not_found",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-22T00:53:39.823569+00:00",
-      "attempt_count": 18,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Apples+%26+Eve&limit=6"
+      "next_retry_at": "2027-01-05T01:22:14.343343+00:00",
+      "attempt_count": 19
     },
     "birds-in-the-airport": {
       "name": "Birds in the Airport",
@@ -73243,8 +73242,8 @@
     "it-hated-silence": {
       "name": "It Hated Silence",
       "verified": false,
-      "profile_checked_at": "2026-12-21T18:54:16.280142+00:00",
-      "checked_at": "2026-12-21T18:54:16.280142+00:00",
+      "profile_checked_at": "2026-12-22T01:22:15.558107+00:00",
+      "checked_at": "2026-12-22T01:22:15.558107+00:00",
       "musicbrainz_id": "39378d7d-8795-46d9-ba8d-4952c194d9fc",
       "canonical_name": "It Hated Silence",
       "match_score": 100,
@@ -73256,15 +73255,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "not_found",
+      "status": "not_found",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-22T00:54:16.280142+00:00",
-      "attempt_count": 11,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=It+Hated+Silence&limit=6"
+      "next_retry_at": "2027-01-05T01:22:15.558107+00:00",
+      "attempt_count": 12
     },
     "george-harrison": {
       "name": "George Harrison",
@@ -105721,9 +105719,9 @@
     },
     "fauns": {
       "name": "Fauns",
-      "verified": false,
-      "profile_checked_at": "2026-12-21T18:56:07.271241+00:00",
-      "checked_at": "2026-12-21T18:56:07.271241+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-22T01:22:16.669832+00:00",
+      "checked_at": "2026-12-22T01:22:16.669832+00:00",
       "musicbrainz_id": "acb669e7-1a28-4050-b081-a71718bca5e1",
       "canonical_name": "Fauns",
       "match_score": 100,
@@ -105735,14 +105733,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/b5ddf03bbb4be0f769edfe43a5ac33e7/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-22T00:56:07.271241+00:00",
-      "attempt_count": 21,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "next_retry_at": "2026-12-25T01:22:16.669832+00:00",
+      "attempt_count": 22
     },
     "folie-adieu": {
       "name": "folie adieu",
@@ -131893,9 +131890,9 @@
     },
     "coast-jumper": {
       "name": "Coast Jumper",
-      "verified": true,
-      "profile_checked_at": "2026-12-18T19:44:18.201369+00:00",
-      "checked_at": "2026-12-18T19:44:18.201369+00:00",
+      "verified": false,
+      "profile_checked_at": "2026-12-22T01:22:19.825592+00:00",
+      "checked_at": "2026-12-22T01:22:19.825592+00:00",
       "musicbrainz_id": "a31cb53c-8704-4d86-84ec-16ce1a0b1191",
       "canonical_name": "Coast Jumper",
       "match_score": 100,
@@ -131907,14 +131904,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "partial",
-      "status": "partial",
+      "profile_status": "not_found",
+      "status": "not_found",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-21T19:44:18.201369+00:00",
-      "attempt_count": 10
+      "next_retry_at": "2027-01-05T01:22:19.825592+00:00",
+      "attempt_count": 11
     },
     "tanlines": {
       "name": "Tanlines",
