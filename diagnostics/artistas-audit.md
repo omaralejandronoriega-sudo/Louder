@@ -1,6 +1,6 @@
 # Auditoría Louder Artistas
 
-Generada: 2026-12-22T07:00:14.561862+00:00
+Generada: 2026-12-22T16:07:58.158126+00:00
 
 ## Resumen
 
