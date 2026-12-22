@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T16:07:58.158126+00:00",
+  "generated_at": "2026-12-22T21:40:01.292473+00:00",
   "source_updates": {
-    "artists": "2026-12-22T16:07:52.825186Z",
-    "galleries": "2026-12-22T08:32:34.827222+00:00",
-    "album_art": "2026-12-22T14:56:55.655794+00:00"
+    "artists": "2026-12-22T21:39:55.038599Z",
+    "galleries": "2026-12-22T21:30:10.852018+00:00",
+    "album_art": "2026-12-22T20:49:26.111043+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-22T16:07:52.825186Z"
+      "merged_at": "2026-12-22T21:39:55.038599Z"
     }
   },
   "profile_enrichment": {
@@ -262,9 +262,9 @@
     {
       "name": "Nick Murphy / Chet Faker",
       "slug": "nick-murphy-chet-faker",
-      "plays": 124,
+      "plays": 125,
       "first_played": "14 jul 2022",
-      "last_played": "19 dic 2026 · 09:15",
+      "last_played": "22 dic 2026 · 13:17",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -3635,9 +3635,9 @@
     {
       "name": "Nick Murphy / Chet Faker",
       "slug": "nick-murphy-chet-faker",
-      "plays": 124,
+      "plays": 125,
       "first_played": "14 jul 2022",
-      "last_played": "19 dic 2026 · 09:15",
+      "last_played": "22 dic 2026 · 13:17",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -5004,6 +5004,43 @@
       "profile_complete": false
     },
     {
+      "name": "JJerome87, alt-J",
+      "slug": "jjerome87-alt-j",
+      "plays": 28,
+      "first_played": "6 sep 2026",
+      "last_played": "22 dic 2026 · 10:21",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 10,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Orla Gartland, Matt Maltese",
       "slug": "orla-gartland-matt-maltese",
       "plays": 28,
@@ -5176,43 +5213,6 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "JJerome87, alt-J",
-      "slug": "jjerome87-alt-j",
-      "plays": 27,
-      "first_played": "6 sep 2026",
-      "last_played": "21 dic 2026 · 13:35",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 10,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5652,6 +5652,44 @@
       "profile_complete": false
     },
     {
+      "name": "Dent May/Jordana",
+      "slug": "dent-may-jordana",
+      "plays": 25,
+      "first_played": "4 mar 2025",
+      "last_played": "22 dic 2026 · 12:06",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Eyedress/Cuco",
       "slug": "eyedress-cuco",
       "plays": 25,
@@ -5884,44 +5922,6 @@
       "tracks_with_artwork": 2,
       "tracks_missing_artwork": 1,
       "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Dent May/Jordana",
-      "slug": "dent-may-jordana",
-      "plays": 24,
-      "first_played": "4 mar 2025",
-      "last_played": "18 dic 2026 · 09:05",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -6873,6 +6873,41 @@
       "profile_complete": false
     },
     {
+      "name": "The Klittens",
+      "slug": "the-klittens",
+      "plays": 22,
+      "first_played": "22 sep 2026",
+      "last_played": "22 dic 2026 · 11:01",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "wing!",
       "slug": "wing",
       "plays": 22,
@@ -6973,6 +7008,41 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Honey I'm Home",
+      "slug": "honey-i-m-home",
+      "plays": 21,
+      "first_played": "19 sep 2026",
+      "last_played": "22 dic 2026 · 10:56",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -7122,81 +7192,11 @@
       "profile_complete": false
     },
     {
-      "name": "The Klittens",
-      "slug": "the-klittens",
-      "plays": 21,
-      "first_played": "22 sep 2026",
-      "last_played": "16 dic 2026 · 16:44",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Cusk",
       "slug": "cusk",
       "plays": 20,
       "first_played": "20 sep 2026",
       "last_played": "18 dic 2026 · 21:33",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Doggone",
-      "slug": "doggone",
-      "plays": 20,
-      "first_played": "21 sep 2026",
-      "last_played": "17 dic 2026 · 08:13",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -7336,9 +7336,9 @@
     {
       "name": "Nick Murphy / Chet Faker",
       "slug": "nick-murphy-chet-faker",
-      "plays": 124,
+      "plays": 125,
       "first_played": "14 jul 2022",
-      "last_played": "19 dic 2026 · 09:15",
+      "last_played": "22 dic 2026 · 13:17",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
