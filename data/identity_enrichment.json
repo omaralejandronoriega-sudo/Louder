@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T09:08:17.736450+00:00",
+  "updated_at": "2026-12-23T16:34:27.738702+00:00",
   "artists": {
     "haute-freddy": {
       "name": "Haute & Freddy",
@@ -637,9 +637,9 @@
     },
     "geometric-vision": {
       "name": "Geometric Vision",
-      "verified": false,
-      "status": "retry",
-      "checked_at": "2026-12-23T08:48:18.552911+00:00",
+      "verified": true,
+      "status": "partial",
+      "checked_at": "2026-12-23T16:33:20.742626+00:00",
       "musicbrainz_id": "c3000ac5-cc2d-41f5-93b8-98e544a308d8",
       "canonical_name": "Geometric Vision",
       "match_score": 100,
@@ -655,14 +655,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/90015b61efcaf911eb4d64f85043d823/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_checked_at": "2026-12-23T08:48:18.552911+00:00",
-      "profile_status": "retry",
+      "profile_checked_at": "2026-12-23T16:33:20.742626+00:00",
+      "profile_status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:48:18.552911+00:00",
-      "attempt_count": 27,
-      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Max retries exceeded with url: /ws/2/artist/?query=artist%3A%22Geometric+Vision%22&fmt=json&limit=8 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+      "next_retry_at": "2026-12-26T16:33:20.742626+00:00",
+      "attempt_count": 28
     },
     "glass-spells": {
       "name": "Glass Spells",
@@ -943,13 +942,13 @@
     },
     "death-bells": {
       "name": "Death Bells",
-      "verified": false,
-      "status": "retry",
-      "checked_at": "2026-12-23T08:48:44.251881+00:00",
+      "verified": true,
+      "status": "partial",
+      "checked_at": "2026-12-23T16:33:22.626485+00:00",
       "musicbrainz_id": "da9c1ec9-6ac1-4cfb-b24d-1932e22b7b37",
       "canonical_name": "Death Bells",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {
         "facebook": "https://www.facebook.com/bellsofdeath",
@@ -961,14 +960,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/b5a9c6d876deee15925239925edb47ee/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_checked_at": "2026-12-23T08:48:44.251881+00:00",
-      "profile_status": "retry",
+      "profile_checked_at": "2026-12-23T16:33:22.626485+00:00",
+      "profile_status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:48:44.251881+00:00",
-      "attempt_count": 27,
-      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Max retries exceeded with url: /ws/2/artist/?query=artist%3A%22Death+Bells%22&fmt=json&limit=8 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+      "next_retry_at": "2026-12-26T16:33:22.626485+00:00",
+      "attempt_count": 28
     },
     "cutscene": {
       "name": "Cutscene",
@@ -1083,11 +1081,11 @@
       "name": "Dip",
       "verified": true,
       "status": "partial",
-      "checked_at": "2026-12-20T14:28:24.013805+00:00",
+      "checked_at": "2026-12-23T16:33:23.988782+00:00",
       "musicbrainz_id": "a6a1bb5f-c687-49a9-ab75-a5f2de6f9b45",
-      "canonical_name": "Dip",
+      "canonical_name": "dip",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {
         "facebook": "",
@@ -1099,19 +1097,19 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/521a3572d3e13d42bfa08f2985aad77d/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_checked_at": "2026-12-20T14:28:24.013805+00:00",
+      "profile_checked_at": "2026-12-23T16:33:23.988782+00:00",
       "profile_status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:28:24.013805+00:00",
-      "attempt_count": 27
+      "next_retry_at": "2026-12-26T16:33:23.988782+00:00",
+      "attempt_count": 28
     },
     "goon": {
       "name": "GOON",
       "verified": true,
       "status": "partial",
-      "checked_at": "2026-12-20T14:28:25.498413+00:00",
+      "checked_at": "2026-12-23T16:33:26.326861+00:00",
       "musicbrainz_id": "b3617ef6-d29c-47b0-9bd0-e11decc1c248",
       "canonical_name": "GOON",
       "match_score": 94,
@@ -1127,13 +1125,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/76cfd2cd6de72bec96a6d24de02f3d50/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_checked_at": "2026-12-20T14:28:25.498413+00:00",
+      "profile_checked_at": "2026-12-23T16:33:26.326861+00:00",
       "profile_status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:28:25.498413+00:00",
-      "attempt_count": 27
+      "next_retry_at": "2026-12-26T16:33:26.326861+00:00",
+      "attempt_count": 28
     },
     "soft-vein": {
       "name": "SOFT VEIN",
@@ -2266,9 +2264,9 @@
     },
     "rinse": {
       "name": "Rinse",
-      "verified": false,
-      "status": "retry",
-      "checked_at": "2026-12-23T08:50:01.385479+00:00",
+      "verified": true,
+      "status": "partial",
+      "checked_at": "2026-12-23T16:33:27.551496+00:00",
       "musicbrainz_id": "4c1579f0-a4ab-4004-b9ed-c00a97837ed8",
       "canonical_name": "Rinse",
       "match_score": 100,
@@ -2284,14 +2282,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/20182e4ab277ca0766c81df246ab357c/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_checked_at": "2026-12-23T08:50:01.385479+00:00",
-      "profile_status": "retry",
+      "profile_checked_at": "2026-12-23T16:33:27.551496+00:00",
+      "profile_status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:50:01.385479+00:00",
-      "attempt_count": 27,
-      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Max retries exceeded with url: /ws/2/artist/4c1579f0-a4ab-4004-b9ed-c00a97837ed8?inc=url-rels%2Baliases%2Bgenres&fmt=json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "next_retry_at": "2026-12-26T16:33:27.551496+00:00",
+      "attempt_count": 28
     },
     "wants": {
       "name": "wants",
@@ -3644,9 +3641,9 @@
     },
     "villagerrr": {
       "name": "villagerrr",
-      "verified": false,
-      "status": "retry",
-      "checked_at": "2026-12-23T08:51:28.235062+00:00",
+      "verified": true,
+      "status": "partial",
+      "checked_at": "2026-12-23T16:33:28.968292+00:00",
       "musicbrainz_id": "b9739f4d-8eae-4aa7-a7a0-d7e9797af4a6",
       "canonical_name": "villagerrr",
       "match_score": 100,
@@ -3662,14 +3659,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/df3e254581c78995604c43538d28b4c8/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_checked_at": "2026-12-23T08:51:28.235062+00:00",
-      "profile_status": "retry",
+      "profile_checked_at": "2026-12-23T16:33:28.968292+00:00",
+      "profile_status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:51:28.235062+00:00",
-      "attempt_count": 27,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "next_retry_at": "2026-12-26T16:33:28.968292+00:00",
+      "attempt_count": 28
     },
     "big-deal": {
       "name": "Big Deal",
@@ -43625,9 +43621,9 @@
     },
     "das-beat": {
       "name": "Das Beat",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T08:52:14.722824+00:00",
-      "checked_at": "2026-12-23T08:52:14.722824+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:33:29.952718+00:00",
+      "checked_at": "2026-12-23T16:33:29.952718+00:00",
       "musicbrainz_id": "db7a1ffc-64eb-4d54-aa18-2d9a58a3b669",
       "canonical_name": "Das Beat",
       "match_score": 100,
@@ -43643,14 +43639,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/d3318faa73955d5f95815e12ea966304/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:52:14.722824+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://musicbrainz.org/ws/2/artist/db7a1ffc-64eb-4d54-aa18-2d9a58a3b669?inc=url-rels%2Baliases%2Bgenres&fmt=json"
+      "next_retry_at": "2026-12-26T16:33:29.952718+00:00",
+      "attempt_count": 27
     },
     "kunzite": {
       "name": "KUNZITE",
@@ -43708,9 +43703,9 @@
     },
     "hi-frisco": {
       "name": "Hi Frisco",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T08:52:18.537249+00:00",
-      "checked_at": "2026-12-23T08:52:18.537249+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:33:31.363448+00:00",
+      "checked_at": "2026-12-23T16:33:31.363448+00:00",
       "musicbrainz_id": "2f03d37e-d55c-4ab3-9318-f23e56732396",
       "canonical_name": "Hi Frisco",
       "match_score": 100,
@@ -43726,14 +43721,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/bb3ddd4aa5dc85b3502d16c7acf08380/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:52:18.537249+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://musicbrainz.org/ws/2/artist/2f03d37e-d55c-4ab3-9318-f23e56732396?inc=url-rels%2Baliases%2Bgenres&fmt=json"
+      "next_retry_at": "2026-12-26T16:33:31.363448+00:00",
+      "attempt_count": 27
     },
     "gustaf": {
       "name": "Gustaf",
@@ -43765,13 +43759,13 @@
     },
     "burs": {
       "name": "Burs",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T08:52:25.871124+00:00",
-      "checked_at": "2026-12-23T08:52:25.871124+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:33:32.643515+00:00",
+      "checked_at": "2026-12-23T16:33:32.643515+00:00",
       "musicbrainz_id": "01429f51-100e-4210-ac42-4730949e3fe3",
       "canonical_name": "Burs",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {
         "facebook": "https://www.facebook.com/bursmusic",
@@ -43783,14 +43777,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/1147ffb2d31b24670ff09dfe0af4e189/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:52:25.871124+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://musicbrainz.org/ws/2/artist/01429f51-100e-4210-ac42-4730949e3fe3?inc=url-rels%2Baliases%2Bgenres&fmt=json"
+      "next_retry_at": "2026-12-26T16:33:32.643515+00:00",
+      "attempt_count": 27
     },
     "zayde-w-lf": {
       "name": "Zayde Wølf",
@@ -44205,8 +44198,8 @@
     "phantom-handshakes": {
       "name": "Phantom Handshakes",
       "verified": true,
-      "profile_checked_at": "2026-12-20T14:28:26.536385+00:00",
-      "checked_at": "2026-12-20T14:28:26.536385+00:00",
+      "profile_checked_at": "2026-12-23T16:33:33.747595+00:00",
+      "checked_at": "2026-12-23T16:33:33.747595+00:00",
       "musicbrainz_id": "90f2745a-c051-4b56-8b09-555ae5032f88",
       "canonical_name": "Phantom Handshakes",
       "match_score": 100,
@@ -44227,8 +44220,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:28:26.536385+00:00",
-      "attempt_count": 26
+      "next_retry_at": "2026-12-26T16:33:33.747595+00:00",
+      "attempt_count": 27
     },
     "swaine-delgado": {
       "name": "Swaine Delgado",
@@ -44340,13 +44333,13 @@
     },
     "search-for-hiraeth": {
       "name": "Search For Hiraeth",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T08:53:00.750496+00:00",
-      "checked_at": "2026-12-23T08:53:00.750496+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:33:36.354891+00:00",
+      "checked_at": "2026-12-23T16:33:36.354891+00:00",
       "musicbrainz_id": "3337f82b-4d97-475c-99a7-2e27d23f0e7e",
       "canonical_name": "Search For Hiraeth",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {},
       "genre": "",
@@ -44354,14 +44347,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/c3b98f343ebc91095e25e488b7bee32a/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:53:00.750496+00:00",
-      "attempt_count": 26,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "next_retry_at": "2026-12-26T16:33:36.354891+00:00",
+      "attempt_count": 27
     },
     "kidpunk": {
       "name": "KIDPUNK",
@@ -44612,9 +44604,9 @@
     },
     "hey-steve": {
       "name": "Hey Steve",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T08:53:23.233245+00:00",
-      "checked_at": "2026-12-23T08:53:23.233245+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:33:37.550112+00:00",
+      "checked_at": "2026-12-23T16:33:37.550112+00:00",
       "musicbrainz_id": "e68b5f29-fbe7-4457-998f-fac6bc38b084",
       "canonical_name": "Hey Steve",
       "match_score": 100,
@@ -44626,14 +44618,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/8bdf80b1ca0f03e3fd48a32f7dd5d119/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:53:23.233245+00:00",
-      "attempt_count": 26,
-      "error": "504 Server Error: Gateway Time-out for url: https://musicbrainz.org/ws/2/artist/e68b5f29-fbe7-4457-998f-fac6bc38b084?inc=url-rels%2Baliases%2Bgenres&fmt=json"
+      "next_retry_at": "2026-12-26T16:33:37.550112+00:00",
+      "attempt_count": 27
     },
     "hoko": {
       "name": "HOKO",
@@ -45078,9 +45069,9 @@
     },
     "quinton-brock": {
       "name": "Quinton Brock",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T08:54:21.126445+00:00",
-      "checked_at": "2026-12-23T08:54:21.126445+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:33:38.750213+00:00",
+      "checked_at": "2026-12-23T16:33:38.750213+00:00",
       "musicbrainz_id": "82a4320b-f062-4fde-846f-ab19a378b460",
       "canonical_name": "Quinton Brock",
       "match_score": 100,
@@ -45092,14 +45083,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/88121a3fd3ea7e9d70d657388592e6cd/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:54:21.126445+00:00",
-      "attempt_count": 26,
-      "error": "504 Server Error: Gateway Time-out for url: https://musicbrainz.org/ws/2/artist/82a4320b-f062-4fde-846f-ab19a378b460?inc=url-rels%2Baliases%2Bgenres&fmt=json"
+      "next_retry_at": "2026-12-26T16:33:38.750213+00:00",
+      "attempt_count": 27
     },
     "also-joe": {
       "name": "Also Joe",
@@ -47768,9 +47758,9 @@
     },
     "prehistoricos": {
       "name": "Prehistöricos",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T08:57:12.135721+00:00",
-      "checked_at": "2026-12-23T08:57:12.135721+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:33:39.906617+00:00",
+      "checked_at": "2026-12-23T16:33:39.906617+00:00",
       "musicbrainz_id": "a5a94986-9ce4-466c-bb28-477f33181e71",
       "canonical_name": "Prehistöricos",
       "match_score": 100,
@@ -47786,14 +47776,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/94d45534c078219d4608e4688b012906/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:57:12.135721+00:00",
-      "attempt_count": 26,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "next_retry_at": "2026-12-26T16:33:39.906617+00:00",
+      "attempt_count": 27
     },
     "marineros": {
       "name": "Marineros",
@@ -48434,9 +48423,9 @@
     },
     "swimwear": {
       "name": "swimwear",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T08:58:00.214122+00:00",
-      "checked_at": "2026-12-23T08:58:00.214122+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:33:53.080141+00:00",
+      "checked_at": "2026-12-23T16:33:53.080141+00:00",
       "musicbrainz_id": "88e28353-17ee-4e60-87b4-572e8a19d728",
       "canonical_name": "Swimwear",
       "match_score": 100,
@@ -48452,14 +48441,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/acbfdeb723443730eb8942482ab5c4ea/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:58:00.214122+00:00",
-      "attempt_count": 26,
-      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Max retries exceeded with url: /ws/2/artist/?query=artist%3A%22swimwear%22&fmt=json&limit=8 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+      "next_retry_at": "2026-12-26T16:33:53.080141+00:00",
+      "attempt_count": 27
     },
     "youngfuck": {
       "name": "youngfuck",
@@ -49102,9 +49090,9 @@
     },
     "the-popopopops": {
       "name": "The Popopopops",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T08:58:43.893821+00:00",
-      "checked_at": "2026-12-23T08:58:43.893821+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:33:58.179962+00:00",
+      "checked_at": "2026-12-23T16:33:58.179962+00:00",
       "musicbrainz_id": "74f6fd86-f477-46cf-b324-94e1fc42aa54",
       "canonical_name": "The Popopopops",
       "match_score": 100,
@@ -49120,14 +49108,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/9c54e119f21cb4bcf31836351dca4399/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:58:43.893821+00:00",
-      "attempt_count": 26,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "next_retry_at": "2026-12-26T16:33:58.179962+00:00",
+      "attempt_count": 27
     },
     "director": {
       "name": "Director",
@@ -49822,13 +49809,13 @@
     },
     "no-ceremony": {
       "name": "No Ceremony",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T08:59:15.527599+00:00",
-      "checked_at": "2026-12-23T08:59:15.527599+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:34:00.527996+00:00",
+      "checked_at": "2026-12-23T16:34:00.527996+00:00",
       "musicbrainz_id": "b84f25cd-ffd3-4be8-9f05-9515adb6f2df",
-      "canonical_name": "NO CEREMONY///",
+      "canonical_name": "No Ceremony",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "http://noceremony.com/",
       "social": {
         "facebook": "https://www.facebook.com/noceremony",
@@ -49840,14 +49827,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/b100ae281f0c48e28ea2d96721213ceb/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T14:59:15.527599+00:00",
-      "attempt_count": 26,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "next_retry_at": "2026-12-26T16:34:00.527996+00:00",
+      "attempt_count": 27
     },
     "made-in-japan": {
       "name": "Made in Japan",
@@ -50864,9 +50850,9 @@
     },
     "the-range": {
       "name": "The Range",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T09:00:27.046190+00:00",
-      "checked_at": "2026-12-23T09:00:27.046190+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:34:02.171257+00:00",
+      "checked_at": "2026-12-23T16:34:02.171257+00:00",
       "musicbrainz_id": "be647fda-2bae-4cff-b14c-0e6dad018dee",
       "canonical_name": "The Range",
       "match_score": 95,
@@ -50882,20 +50868,19 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/951f747947b4431533699288d1d89af8/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T15:00:27.046190+00:00",
-      "attempt_count": 26,
-      "error": "504 Server Error: Gateway Time-out for url: https://musicbrainz.org/ws/2/artist/be647fda-2bae-4cff-b14c-0e6dad018dee?inc=url-rels%2Baliases%2Bgenres&fmt=json"
+      "next_retry_at": "2026-12-26T16:34:02.171257+00:00",
+      "attempt_count": 27
     },
     "pins": {
       "name": "PINS",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T09:00:39.118606+00:00",
-      "checked_at": "2026-12-23T09:00:39.118606+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:34:04.508960+00:00",
+      "checked_at": "2026-12-23T16:34:04.508960+00:00",
       "musicbrainz_id": "863dd609-c532-4663-be8c-c00bd6b2a378",
       "canonical_name": "PINS",
       "match_score": 100,
@@ -50911,14 +50896,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/f4b73facec3ea3fed78b52bf5cf2679f/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T15:00:39.118606+00:00",
-      "attempt_count": 26,
-      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Max retries exceeded with url: /ws/2/artist/?query=artist%3A%22PINS%22&fmt=json&limit=8 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+      "next_retry_at": "2026-12-26T16:34:04.508960+00:00",
+      "attempt_count": 27
     },
     "love-ssega": {
       "name": "Love Ssega",
@@ -51781,13 +51765,13 @@
     },
     "mausi": {
       "name": "Mausi",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T09:01:24.356305+00:00",
-      "checked_at": "2026-12-23T09:01:24.356305+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:34:06.099016+00:00",
+      "checked_at": "2026-12-23T16:34:06.099016+00:00",
       "musicbrainz_id": "3532be07-e3d7-4fd9-80b3-2f465820f846",
       "canonical_name": "Mausi",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "http://wearemausi.com/",
       "social": {
         "facebook": "https://www.facebook.com/wearemausi",
@@ -51799,14 +51783,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/345d9c5b1b69a1d1fc0334c3504078c8/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T15:01:24.356305+00:00",
-      "attempt_count": 26,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "next_retry_at": "2026-12-26T16:34:06.099016+00:00",
+      "attempt_count": 27
     },
     "essential-machine": {
       "name": "Essential Machine",
@@ -52207,9 +52190,9 @@
     },
     "nova-and-the-experience": {
       "name": "Nova and the Experience",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T09:01:56.428580+00:00",
-      "checked_at": "2026-12-23T09:01:56.428580+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:34:08.609939+00:00",
+      "checked_at": "2026-12-23T16:34:08.609939+00:00",
       "musicbrainz_id": "8c3216a6-b835-4922-8aab-97cb455d9c51",
       "canonical_name": "Nova and the Experience",
       "match_score": 100,
@@ -52226,14 +52209,13 @@
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
       "alias_suggestion": "Nova & the Experience",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T15:01:56.428580+00:00",
-      "attempt_count": 26,
-      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Max retries exceeded with url: /ws/2/artist/8c3216a6-b835-4922-8aab-97cb455d9c51?inc=url-rels%2Baliases%2Bgenres&fmt=json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "next_retry_at": "2026-12-26T16:34:08.609939+00:00",
+      "attempt_count": 27
     },
     "fierce-bad-rabbit": {
       "name": "Fierce Bad Rabbit",
@@ -52433,13 +52415,13 @@
     },
     "i-am-in-love": {
       "name": "I Am in Love",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T09:02:16.846065+00:00",
-      "checked_at": "2026-12-23T09:02:16.846065+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:34:10.198164+00:00",
+      "checked_at": "2026-12-23T16:34:10.198164+00:00",
       "musicbrainz_id": "dcd9f7b2-9642-438d-8b56-772d00611c59",
-      "canonical_name": "I Am in Love",
+      "canonical_name": "I Am In Love",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {
         "facebook": "https://www.facebook.com/iaminlovemusic",
@@ -52451,14 +52433,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/6217e6557b63ce6938ac22e1caca5950/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T15:02:16.846065+00:00",
-      "attempt_count": 26,
-      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Max retries exceeded with url: /ws/2/artist/?query=artist%3A%22I+Am+in+Love%22&fmt=json&limit=8 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+      "next_retry_at": "2026-12-26T16:34:10.198164+00:00",
+      "attempt_count": 27
     },
     "noble-oak": {
       "name": "Noble Oak",
@@ -53056,9 +53037,9 @@
     },
     "silk-rhodes": {
       "name": "Silk Rhodes",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T09:03:19.771156+00:00",
-      "checked_at": "2026-12-23T09:03:19.771156+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:34:12.684930+00:00",
+      "checked_at": "2026-12-23T16:34:12.684930+00:00",
       "musicbrainz_id": "96eb1aa8-b108-458e-ad45-413bfda3d3be",
       "canonical_name": "Silk Rhodes",
       "match_score": 100,
@@ -53074,14 +53055,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/b8c0fc35d1409dbdf3a15766d0e6184e/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T15:03:19.771156+00:00",
-      "attempt_count": 26,
-      "error": "HTTPSConnectionPool(host='musicbrainz.org', port=443): Max retries exceeded with url: /ws/2/artist/?query=artist%3A%22Silk+Rhodes%22&fmt=json&limit=8 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+      "next_retry_at": "2026-12-26T16:34:12.684930+00:00",
+      "attempt_count": 27
     },
     "the-burning-of-rome": {
       "name": "The Burning of Rome",
@@ -86284,9 +86264,9 @@
     },
     "gran-ronde": {
       "name": "Gran Ronde",
-      "verified": false,
-      "profile_checked_at": "2026-12-09T12:43:26.026097+00:00",
-      "checked_at": "2026-12-09T12:43:26.026097+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:34:13.842078+00:00",
+      "checked_at": "2026-12-23T16:34:13.842078+00:00",
       "musicbrainz_id": "6eb00616-c70c-4a2a-a326-419aa62bc2b9",
       "canonical_name": "Gran Ronde",
       "match_score": 100,
@@ -86298,14 +86278,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-23T12:43:26.026097+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2026-12-26T16:34:13.842078+00:00",
+      "attempt_count": 15
     },
     "nephew": {
       "name": "Nephew",
@@ -89001,8 +88981,8 @@
     "total-warr": {
       "name": "Total Warr",
       "verified": false,
-      "profile_checked_at": "2026-12-09T12:43:30.717297+00:00",
-      "checked_at": "2026-12-09T12:43:30.717297+00:00",
+      "profile_checked_at": "2026-12-23T16:34:15.730216+00:00",
+      "checked_at": "2026-12-23T16:34:15.730216+00:00",
       "musicbrainz_id": "031e5967-2c62-498a-965f-05fe252742fb",
       "canonical_name": "Total Warr",
       "match_score": 100,
@@ -89024,8 +89004,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-23T12:43:30.717297+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2027-01-06T16:34:15.730216+00:00",
+      "attempt_count": 15
     },
     "thee-ahs": {
       "name": "Thee Ahs",
@@ -91184,9 +91164,9 @@
     },
     "cruel-black-dove": {
       "name": "Cruel Black Dove",
-      "verified": false,
-      "profile_checked_at": "2026-12-09T12:43:34.701728+00:00",
-      "checked_at": "2026-12-09T12:43:34.701728+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:34:17.228432+00:00",
+      "checked_at": "2026-12-23T16:34:17.228432+00:00",
       "musicbrainz_id": "d11f7c3a-eb58-4d73-bc97-67226304ff01",
       "canonical_name": "Cruel Black Dove",
       "match_score": 100,
@@ -91202,14 +91182,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-23T12:43:34.701728+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2026-12-26T16:34:17.228432+00:00",
+      "attempt_count": 15
     },
     "cult-of-youth": {
       "name": "Cult of Youth",
@@ -98482,8 +98462,8 @@
     "063": {
       "name": "063",
       "verified": false,
-      "profile_checked_at": "2026-12-09T12:43:49.925957+00:00",
-      "checked_at": "2026-12-09T12:43:49.925957+00:00",
+      "profile_checked_at": "2026-12-23T16:34:20.030600+00:00",
+      "checked_at": "2026-12-23T16:34:20.030600+00:00",
       "musicbrainz_id": "5dcc86fb-4b4c-41f7-84c5-dd7d77d1fe5f",
       "canonical_name": "063",
       "match_score": 100,
@@ -98501,8 +98481,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-23T12:43:49.925957+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2027-01-06T16:34:20.030600+00:00",
+      "attempt_count": 15
     },
     "19-northern-lite": {
       "name": "19 Northern Lite",
@@ -101032,8 +101012,8 @@
     "the-virgin-tongues": {
       "name": "The Virgin Tongues",
       "verified": false,
-      "profile_checked_at": "2026-12-09T12:43:55.110479+00:00",
-      "checked_at": "2026-12-09T12:43:55.110479+00:00",
+      "profile_checked_at": "2026-12-23T16:34:21.072091+00:00",
+      "checked_at": "2026-12-23T16:34:21.072091+00:00",
       "musicbrainz_id": "320205a7-6b8c-43d9-838e-53984cd9c62c",
       "canonical_name": "The Virgin Tongues",
       "match_score": 100,
@@ -101051,8 +101031,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-23T12:43:55.110479+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2027-01-06T16:34:21.072091+00:00",
+      "attempt_count": 15
     },
     "x-wife": {
       "name": "X Wife",
@@ -117161,8 +117141,8 @@
     "mynameisjohnmichael": {
       "name": "Mynameisjohnmichael",
       "verified": false,
-      "profile_checked_at": "2026-12-09T12:44:11.829714+00:00",
-      "checked_at": "2026-12-09T12:44:11.829714+00:00",
+      "profile_checked_at": "2026-12-23T16:34:22.496135+00:00",
+      "checked_at": "2026-12-23T16:34:22.496135+00:00",
       "musicbrainz_id": "85bb0d91-22cb-4b7f-a181-b57641e2596d",
       "canonical_name": "Mynameisjohnmichael",
       "match_score": 100,
@@ -117184,8 +117164,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-23T12:44:11.829714+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2027-01-06T16:34:22.496135+00:00",
+      "attempt_count": 15
     },
     "newvillager": {
       "name": "NewVillager",
@@ -131588,8 +131568,8 @@
     "ko-ko": {
       "name": "KO KO",
       "verified": false,
-      "profile_checked_at": "2026-12-09T12:44:15.497466+00:00",
-      "checked_at": "2026-12-09T12:44:15.497466+00:00",
+      "profile_checked_at": "2026-12-23T16:34:23.728055+00:00",
+      "checked_at": "2026-12-23T16:34:23.728055+00:00",
       "musicbrainz_id": "6abd94d4-2506-4e79-bfca-b225fcd16a7d",
       "canonical_name": "KO KO",
       "match_score": 97,
@@ -131606,8 +131586,8 @@
       "missing_fields": [
         "image"
       ],
-      "next_retry_at": "2026-12-23T12:44:15.497466+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2027-01-06T16:34:23.728055+00:00",
+      "attempt_count": 15
     },
     "yus": {
       "name": "YUS",
@@ -132392,9 +132372,9 @@
     },
     "os-serranos": {
       "name": "Os Serranos",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T09:05:17.895510+00:00",
-      "checked_at": "2026-12-23T09:05:17.895510+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:34:24.902943+00:00",
+      "checked_at": "2026-12-23T16:34:24.902943+00:00",
       "musicbrainz_id": "317be1ac-34f9-4d69-9b9b-caf395780ed9",
       "canonical_name": "Os Serranos",
       "match_score": 100,
@@ -132406,14 +132386,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/e7f16017ef8c198b5150ae81c83835a1/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T15:05:17.895510+00:00",
-      "attempt_count": 25,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "next_retry_at": "2026-12-26T16:34:24.902943+00:00",
+      "attempt_count": 26
     },
     "alice-cooper-and-others": {
       "name": "Alice Cooper and Others",
@@ -136301,9 +136280,9 @@
     },
     "vidulgi-ooyoo": {
       "name": "Vidulgi OoyoO",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T09:06:50.565854+00:00",
-      "checked_at": "2026-12-23T09:06:50.565854+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-23T16:34:26.628462+00:00",
+      "checked_at": "2026-12-23T16:34:26.628462+00:00",
       "musicbrainz_id": "fc5e27cc-746c-4459-a38c-3f11a5177dbe",
       "canonical_name": "Vidulgi OoyoO",
       "match_score": 100,
@@ -136319,14 +136298,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/4fae6579f1712e6044dc9b40f16e4aac/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-23T15:06:50.565854+00:00",
-      "attempt_count": 25,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "next_retry_at": "2026-12-26T16:34:26.628462+00:00",
+      "attempt_count": 26
     },
     "cliff-richard": {
       "name": "Cliff Richard",
