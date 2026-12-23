@@ -1,7 +1,7 @@
 {
-  "cursor": 5240,
+  "cursor": 5260,
   "total_catalog": 7988,
-  "updated_at": "2026-12-23T01:45:08.169640+00:00",
+  "updated_at": "2026-12-23T08:44:29.497744+00:00",
   "artists": {
     "(((s)))": {
       "name": "(((S)))",
@@ -80638,6 +80638,216 @@
       "status": "manual_review",
       "reason": "ambiguous_or_missing",
       "matches": 0
+    },
+    "phoenix / ezra koenig": {
+      "name": "Phoenix / Ezra Koenig",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "phoria": {
+      "name": "Phoria",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 2
+    },
+    "phosphorescent": {
+      "name": "Phosphorescent",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "phox": {
+      "name": "Phox",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 2
+    },
+    "phyllotaxis": {
+      "name": "phyllotaxis",
+      "status": "retry",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+    },
+    "pia fraus": {
+      "name": "Pia Fraus",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "piano club": {
+      "name": "Piano Club",
+      "status": "identity_candidate_only",
+      "mbid": "c40f804b-e46a-44f2-aa5b-f5f1405d65e4",
+      "type": "Group",
+      "country": "BE",
+      "disambiguation": "Belgian synth-pop group",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/c40f804b-e46a-44f2-aa5b-f5f1405d65e4",
+      "evidence_links": [
+        {
+          "type": "bandcamp",
+          "url": "https://pianoclub.bandcamp.com/"
+        },
+        {
+          "type": "social network",
+          "url": "https://www.facebook.com/pianoclub"
+        },
+        {
+          "type": "social network",
+          "url": "https://www.instagram.com/pianoclubmusic/"
+        },
+        {
+          "type": "soundcloud",
+          "url": "https://soundcloud.com/pianopiano-1"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/user/PianoClubMusic"
+        }
+      ],
+      "life_span": {
+        "begin": "2006",
+        "ended": false,
+        "end": null
+      }
+    },
+    "pick a piper": {
+      "name": "Pick a Piper",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "pickle darling": {
+      "name": "Pickle Darling",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "pictoria vark": {
+      "name": "Pictoria Vark",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "picture parlour": {
+      "name": "Picture Parlour",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "picture this": {
+      "name": "Picture This",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 2
+    },
+    "pierre henry": {
+      "name": "Pierre Henry",
+      "status": "identity_candidate_only",
+      "mbid": "24e0aaa1-7961-4ab8-865e-e736226e41c9",
+      "type": "Person",
+      "country": "FR",
+      "disambiguation": "French musique concrète composer",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/24e0aaa1-7961-4ab8-865e-e736226e41c9",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "pierre mottron": {
+      "name": "Pierre Mottron",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "pierz barry": {
+      "name": "Pierz Barry",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "pigeon hole": {
+      "name": "Pigeon Hole",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "pigs pigs pigs pigs pigs pigs pigs": {
+      "name": "Pigs Pigs Pigs Pigs Pigs Pigs Pigs",
+      "status": "identity_candidate_only",
+      "mbid": "611c226a-6eda-486a-ab1c-cd8573e68c00",
+      "type": "Group",
+      "country": "GB",
+      "disambiguation": "British stoner metal band",
+      "genres": [
+        "doom metal",
+        "heavy metal",
+        "krautrock",
+        "psychedelic",
+        "psychedelic rock",
+        "sludge metal",
+        "stoner metal",
+        "stoner rock"
+      ],
+      "source": "https://musicbrainz.org/artist/611c226a-6eda-486a-ab1c-cd8573e68c00",
+      "evidence_links": [
+        {
+          "type": "bandcamp",
+          "url": "https://pigspigspigspigspigspigspigs.bandcamp.com/"
+        },
+        {
+          "type": "social network",
+          "url": "https://www.facebook.com/PigsPigsPigsPigsPigsPigsPigs"
+        },
+        {
+          "type": "social network",
+          "url": "https://www.instagram.com/pigsx7/"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q93962241"
+        }
+      ],
+      "life_span": {
+        "ended": false,
+        "end": null,
+        "begin": "2012"
+      }
+    },
+    "pin tweaks": {
+      "name": "Pin Tweaks",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 0
+    },
+    "pinback": {
+      "name": "Pinback",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "pine barons": {
+      "name": "Pine Barons",
+      "status": "identity_candidate_only",
+      "mbid": "a5d24a75-f1f8-4b12-ba61-a828b29c1c11",
+      "type": "Group",
+      "country": "",
+      "disambiguation": "",
+      "genres": [
+        "dream pop",
+        "garage rock",
+        "indie rock",
+        "new wave",
+        "psychedelic rock",
+        "rock"
+      ],
+      "source": "https://musicbrainz.org/artist/a5d24a75-f1f8-4b12-ba61-a828b29c1c11",
+      "evidence_links": [
+        {
+          "type": "bandcamp",
+          "url": "https://pinebarons.bandcamp.com/"
+        },
+        {
+          "type": "social network",
+          "url": "https://www.facebook.com/pinebarons"
+        },
+        {
+          "type": "social network",
+          "url": "https://www.instagram.com/pinebarons/"
+        }
+      ],
+      "life_span": {
+        "end": null,
+        "begin": null,
+        "ended": false
+      }
     }
   }
 }
