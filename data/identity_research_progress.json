@@ -1,7 +1,7 @@
 {
-  "cursor": 5360,
+  "cursor": 5380,
   "total_catalog": 7988,
-  "updated_at": "2026-12-24T16:26:40.769728+00:00",
+  "updated_at": "2026-12-24T21:31:52.306791+00:00",
   "artists": {
     "(((s)))": {
       "name": "(((S)))",
@@ -81633,6 +81633,198 @@
     },
     "presents for sally": {
       "name": "Presents For Sally",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "press club": {
+      "name": "Press Club",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "pretenders": {
+      "name": "Pretenders",
+      "status": "identity_candidate_only",
+      "mbid": "e9c832b0-384b-4ee6-aec0-111372784aac",
+      "type": "Group",
+      "country": "GB",
+      "disambiguation": "English‐American rock band",
+      "genres": [
+        "hard rock",
+        "jangle pop",
+        "new wave",
+        "pop",
+        "pop rock",
+        "punk",
+        "punk rock",
+        "rock"
+      ],
+      "source": "https://musicbrainz.org/artist/e9c832b0-384b-4ee6-aec0-111372784aac",
+      "evidence_links": [
+        {
+          "type": "social network",
+          "url": "https://www.facebook.com/pretenders"
+        },
+        {
+          "type": "social network",
+          "url": "https://www.instagram.com/thepretendershq/"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q667389"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/channel/UC4oEfUAo2t1rJgM73BtO--g"
+        }
+      ],
+      "life_span": {
+        "ended": false,
+        "end": null,
+        "begin": "1978-03"
+      }
+    },
+    "pretty & nice": {
+      "name": "Pretty & Nice",
+      "status": "identity_candidate_only",
+      "mbid": "bb8349b8-3c7f-4268-8a4b-ea58c6842a9d",
+      "type": "Group",
+      "country": "US",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/bb8349b8-3c7f-4268-8a4b-ea58c6842a9d",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "pretty lights": {
+      "name": "Pretty Lights",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "pretty sick": {
+      "name": "Pretty Sick",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "pretty vicious": {
+      "name": "Pretty Vicious",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 2
+    },
+    "pretty.": {
+      "name": "Pretty.",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 0
+    },
+    "prewn": {
+      "name": "Prewn",
+      "status": "identity_candidate_only",
+      "mbid": "9546cb60-dae3-46f0-a94f-d7d87a3e1ef2",
+      "type": "Person",
+      "country": "",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/9546cb60-dae3-46f0-a94f-d7d87a3e1ef2",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "prides": {
+      "name": "Prides",
+      "status": "identity_candidate_only",
+      "mbid": "842fb1aa-f073-4fd0-a9d3-ef8ec834791a",
+      "type": "Group",
+      "country": "GB",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/842fb1aa-f073-4fd0-a9d3-ef8ec834791a",
+      "evidence_links": [
+        {
+          "type": "social network",
+          "url": "https://www.facebook.com/Pridesband"
+        },
+        {
+          "type": "soundcloud",
+          "url": "https://soundcloud.com/pridesband"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15052728"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/channel/UCywGsPZ_RLIRVG-SWfmFgnQ"
+        }
+      ],
+      "life_span": {
+        "begin": "2013",
+        "end": null,
+        "ended": false
+      }
+    },
+    "priest": {
+      "name": "Priest",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "priestgate": {
+      "name": "Priestgate",
+      "status": "identity_candidate_only",
+      "mbid": "2ea9770b-3876-4c6d-9696-3b0aae189229",
+      "type": "Group",
+      "country": "GB",
+      "disambiguation": "",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/2ea9770b-3876-4c6d-9696-3b0aae189229",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "prietto viaja al cosmos con mariano": {
+      "name": "Prietto Viaja al Cosmos con Mariano",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "prima queen": {
+      "name": "Prima Queen",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "primal scream": {
+      "name": "Primal Scream",
+      "status": "identity_candidate_only",
+      "mbid": "55704c38-224f-4b75-b29f-d43653f8bc9a",
+      "type": "Group",
+      "country": "GB",
+      "disambiguation": "Scottish rock band",
+      "genres": [],
+      "source": "https://musicbrainz.org/artist/55704c38-224f-4b75-b29f-d43653f8bc9a",
+      "details_warning": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "primal scream feat. sky ferreira": {
+      "name": "Primal Scream feat. Sky Ferreira",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "primal scream/george drakoulias/david bianco": {
+      "name": "Primal Scream/George Drakoulias/David Bianco",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "primal scream/kate moss": {
+      "name": "Primal Scream/Kate Moss",
+      "status": "manual_review",
+      "reason": "ambiguous_or_missing",
+      "matches": 0
+    },
+    "primitive partners": {
+      "name": "Primitive Partners",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "prince & the revolution": {
+      "name": "Prince & The Revolution",
+      "status": "retry",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    "prince innocence": {
+      "name": "Prince Innocence",
       "status": "retry",
       "error": "HTTP Error 503: Service Temporarily Unavailable"
     }
