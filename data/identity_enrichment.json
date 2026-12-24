@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-24T02:33:52.816511+00:00",
+  "updated_at": "2026-12-24T10:15:29.445568+00:00",
   "artists": {
     "haute-freddy": {
       "name": "Haute & Freddy",
@@ -4074,9 +4074,9 @@
     },
     "swiims": {
       "name": "SWiiMS",
-      "verified": false,
-      "status": "retry",
-      "checked_at": "2026-12-23T21:55:27.687313+00:00",
+      "verified": true,
+      "status": "partial",
+      "checked_at": "2026-12-24T10:12:16.964133+00:00",
       "musicbrainz_id": "a271dede-fa9e-4df9-ba58-b5c1884accf9",
       "canonical_name": "SWiiMS",
       "match_score": 100,
@@ -4092,14 +4092,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/a1642410d2f27a209ae26b937ae567cc/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_checked_at": "2026-12-23T21:55:27.687313+00:00",
-      "profile_status": "retry",
+      "profile_checked_at": "2026-12-24T10:12:16.964133+00:00",
+      "profile_status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:55:27.687313+00:00",
-      "attempt_count": 28,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=SWiiMS&limit=6"
+      "next_retry_at": "2026-12-27T10:12:16.964133+00:00",
+      "attempt_count": 29
     },
     "catastrophe-cure": {
       "name": "Catastrophe & Cure",
@@ -4403,13 +4402,13 @@
     },
     "naina": {
       "name": "Naina",
-      "verified": false,
-      "status": "retry",
-      "checked_at": "2026-12-23T21:55:41.835806+00:00",
+      "verified": true,
+      "status": "partial",
+      "checked_at": "2026-12-24T10:12:19.707962+00:00",
       "musicbrainz_id": "9fde63c4-41a5-44ba-82ce-b747be6a6599",
-      "canonical_name": "NAINA",
+      "canonical_name": "Naina",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {
         "facebook": "",
@@ -4418,17 +4417,16 @@
       },
       "genre": "",
       "bio_en": "",
-      "image": "https://cdn-images.dzcdn.net/images/artist/2d74901290f848a49975ebe7a5f9accc/1000x1000-000000-80-0-0.jpg",
+      "image": "https://cdn-images.dzcdn.net/images/artist/d41d8cd98f00b204e9800998ecf8427e/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_checked_at": "2026-12-23T21:55:41.835806+00:00",
-      "profile_status": "retry",
+      "profile_checked_at": "2026-12-24T10:12:19.707962+00:00",
+      "profile_status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:55:41.835806+00:00",
-      "attempt_count": 28,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Naina&limit=6"
+      "next_retry_at": "2026-12-27T10:12:19.707962+00:00",
+      "attempt_count": 29
     },
     "polyverso": {
       "name": "Polyverso",
@@ -4571,11 +4569,11 @@
       "name": "Peter Mol",
       "verified": true,
       "status": "partial",
-      "checked_at": "2026-12-21T08:48:21.098142+00:00",
+      "checked_at": "2026-12-24T10:13:09.058955+00:00",
       "musicbrainz_id": "cbf3edf9-11b4-4dd8-b8f6-64c5220574a6",
       "canonical_name": "Peter Mol",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {
         "facebook": "",
@@ -4587,13 +4585,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/4f62fb4103be8356334dcae70b3094f2/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_checked_at": "2026-12-21T08:48:21.098142+00:00",
+      "profile_checked_at": "2026-12-24T10:13:09.058955+00:00",
       "profile_status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:21.098142+00:00",
-      "attempt_count": 27
+      "next_retry_at": "2026-12-27T10:13:09.058955+00:00",
+      "attempt_count": 28
     },
     "zerbin": {
       "name": "Zerbin",
@@ -11267,13 +11265,13 @@
     },
     "wingtips": {
       "name": "WINGTIPS",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T21:56:01.332235+00:00",
-      "checked_at": "2026-12-23T21:56:01.332235+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:20.498821+00:00",
+      "checked_at": "2026-12-24T10:12:20.498821+00:00",
       "musicbrainz_id": "0d6ba8ae-2c2c-4f01-bd56-a3971bfcfc03",
-      "canonical_name": "WINGTIPS",
+      "canonical_name": "Wingtips",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "http://www.wingtipswebsite.com/",
       "social": {
         "facebook": "https://www.facebook.com/wingtipschicago",
@@ -11285,14 +11283,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/da1e033ff837d773d2552ce9fe5a48f8/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:56:01.332235+00:00",
-      "attempt_count": 28,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Wingtips&limit=6"
+      "next_retry_at": "2026-12-27T10:12:20.498821+00:00",
+      "attempt_count": 29
     },
     "c-y-m-day-wave": {
       "name": "C.Y.M., Day Wave",
@@ -11320,9 +11317,9 @@
     },
     "still-ruins": {
       "name": "Still Ruins",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T21:56:03.340806+00:00",
-      "checked_at": "2026-12-23T21:56:03.340806+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:22.983004+00:00",
+      "checked_at": "2026-12-24T10:12:22.983004+00:00",
       "musicbrainz_id": "a0082a61-7d2a-448e-bde9-2b1ef547d883",
       "canonical_name": "Still Ruins",
       "match_score": 100,
@@ -11334,24 +11331,23 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/87523138428a403a00677972df733601/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:56:03.340806+00:00",
-      "attempt_count": 28,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Still+Ruins&limit=6"
+      "next_retry_at": "2026-12-27T10:12:22.983004+00:00",
+      "attempt_count": 29
     },
     "kindest-cuts": {
       "name": "Kindest Cuts",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T21:56:04.524990+00:00",
-      "checked_at": "2026-12-23T21:56:04.524990+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:24.297761+00:00",
+      "checked_at": "2026-12-24T10:12:24.297761+00:00",
       "musicbrainz_id": "062d00e7-4795-4f86-a225-b94ca8a51ff4",
       "canonical_name": "Kindest Cuts",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "http://www.kindestcuts.ca/",
       "social": {
         "facebook": "https://www.facebook.com/kindestcuts",
@@ -11363,14 +11359,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/66cce399e125eec64100cf196b9e1b11/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:56:04.524990+00:00",
-      "attempt_count": 28,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Kindest+Cuts&limit=6"
+      "next_retry_at": "2026-12-27T10:12:24.297761+00:00",
+      "attempt_count": 29
     },
     "nite-rosegarden-funeral-party": {
       "name": "NiTE, Rosegarden Funeral Party",
@@ -11532,13 +11527,13 @@
     },
     "silque": {
       "name": "Silque",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T21:56:13.329868+00:00",
-      "checked_at": "2026-12-23T21:56:13.329868+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:25.718186+00:00",
+      "checked_at": "2026-12-24T10:12:25.718186+00:00",
       "musicbrainz_id": "af705f03-42fe-4037-9f6b-3dff609810cb",
       "canonical_name": "Silque",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {
         "facebook": "https://www.facebook.com/Silqueofficial",
@@ -11550,14 +11545,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/c23a2a6ddf4f9d08b63c3fe559d07889/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:56:13.329868+00:00",
-      "attempt_count": 28,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Silque&limit=6"
+      "next_retry_at": "2026-12-27T10:12:25.718186+00:00",
+      "attempt_count": 29
     },
     "kidsmoke": {
       "name": "(Kidsmoke)",
@@ -11725,9 +11719,9 @@
     },
     "b7lanket": {
       "name": "b7lanket",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T21:56:21.956015+00:00",
-      "checked_at": "2026-12-23T21:56:21.956015+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:28.110166+00:00",
+      "checked_at": "2026-12-24T10:12:28.110166+00:00",
       "musicbrainz_id": "57c20dbb-fc15-4f31-a666-b75292ba9177",
       "canonical_name": "b7lanket",
       "match_score": 100,
@@ -11739,14 +11733,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/3c4ebffc8769d39d652d9425ee52199c/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:56:21.956015+00:00",
-      "attempt_count": 28,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=b7lanket&limit=6"
+      "next_retry_at": "2026-12-27T10:12:28.110166+00:00",
+      "attempt_count": 29
     },
     "don-leisure": {
       "name": "Don Leisure",
@@ -12459,12 +12452,12 @@
     "darkroads": {
       "name": "Darkroads",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:14.462128+00:00",
-      "checked_at": "2026-12-21T08:48:14.462128+00:00",
+      "profile_checked_at": "2026-12-24T10:12:29.594745+00:00",
+      "checked_at": "2026-12-24T10:12:29.594745+00:00",
       "musicbrainz_id": "88bfa650-f499-4352-99c7-dd20f12c7c2f",
       "canonical_name": "Darkroads",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {},
       "genre": "",
@@ -12477,8 +12470,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:14.462128+00:00",
-      "attempt_count": 28
+      "next_retry_at": "2026-12-27T10:12:29.594745+00:00",
+      "attempt_count": 29
     },
     "annabelle-dinda": {
       "name": "Annabelle Dinda",
@@ -12509,12 +12502,12 @@
     "divebar-youth": {
       "name": "DIVEBAR YOUTH",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:16.454760+00:00",
-      "checked_at": "2026-12-21T08:48:16.454760+00:00",
+      "profile_checked_at": "2026-12-24T10:12:32.609082+00:00",
+      "checked_at": "2026-12-24T10:12:32.609082+00:00",
       "musicbrainz_id": "1f4c6de4-dcd5-4e3d-8375-65737ac32887",
-      "canonical_name": "DIVEBAR YOUTH",
+      "canonical_name": "Divebar Youth",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "https://www.divebaryouth.com/",
       "social": {
         "facebook": "https://www.facebook.com/DivebarYouth",
@@ -12531,8 +12524,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:16.454760+00:00",
-      "attempt_count": 28
+      "next_retry_at": "2026-12-27T10:12:32.609082+00:00",
+      "attempt_count": 29
     },
     "the-sweet-serenades": {
       "name": "The Sweet Serenades",
@@ -13113,13 +13106,13 @@
     },
     "lathe-of-heaven": {
       "name": "Lathe of Heaven",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T21:57:05.461570+00:00",
-      "checked_at": "2026-12-23T21:57:05.461570+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:35.063183+00:00",
+      "checked_at": "2026-12-24T10:12:35.063183+00:00",
       "musicbrainz_id": "de8bfb19-8320-4078-b750-27195ea0378c",
       "canonical_name": "Lathe of Heaven",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {
         "facebook": "",
@@ -13131,14 +13124,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/398343bc23affc3b8bbe66ca7ef77222/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:57:05.461570+00:00",
-      "attempt_count": 28,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Lathe+of+Heaven&limit=6"
+      "next_retry_at": "2026-12-27T10:12:35.063183+00:00",
+      "attempt_count": 29
     },
     "maruja": {
       "name": "Maruja",
@@ -14220,8 +14212,8 @@
     "shelly": {
       "name": "Shelly",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:16.974230+00:00",
-      "checked_at": "2026-12-21T08:48:16.974230+00:00",
+      "profile_checked_at": "2026-12-24T10:12:36.509019+00:00",
+      "checked_at": "2026-12-24T10:12:36.509019+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Shelly",
       "match_score": 0,
@@ -14238,8 +14230,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:16.974230+00:00",
-      "attempt_count": 28
+      "next_retry_at": "2026-12-27T10:12:36.509019+00:00",
+      "attempt_count": 29
     },
     "tele-novella": {
       "name": "Tele Novella",
@@ -14699,13 +14691,13 @@
     },
     "callow-youth": {
       "name": "Callow Youth",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T21:57:36.017793+00:00",
-      "checked_at": "2026-12-23T21:57:36.017793+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:37.512465+00:00",
+      "checked_at": "2026-12-24T10:12:37.512465+00:00",
       "musicbrainz_id": "29108adc-4fa3-4898-9720-1e36c0d5f47f",
       "canonical_name": "Callow Youth",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {
         "facebook": "https://www.facebook.com/callowyouth.band",
@@ -14714,17 +14706,16 @@
       },
       "genre": "",
       "bio_en": "",
-      "image": "https://cdn-images.dzcdn.net/images/artist//1000x1000-000000-80-0-0.jpg",
+      "image": "https://cdn-images.dzcdn.net/images/artist/bc36f6f72aaa1fc9f4a1f965cc16d4ee/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:57:36.017793+00:00",
-      "attempt_count": 28,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Callow+Youth&limit=6"
+      "next_retry_at": "2026-12-27T10:12:37.512465+00:00",
+      "attempt_count": 29
     },
     "kiss-of-the-whip": {
       "name": "KISS OF THE WHIP",
@@ -15010,28 +15001,27 @@
     },
     "llora": {
       "name": "Llora",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T21:57:44.179784+00:00",
-      "checked_at": "2026-12-23T21:57:44.179784+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:40.899501+00:00",
+      "checked_at": "2026-12-24T10:12:40.899501+00:00",
       "musicbrainz_id": "b9732668-add3-43b3-9852-9b38e9d02794",
-      "canonical_name": "LLORA",
+      "canonical_name": "Llora",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {},
       "genre": "",
       "bio_en": "",
-      "image": "https://cdn-images.dzcdn.net/images/artist/4533db2adf32562725b6bce0456f142c/1000x1000-000000-80-0-0.jpg",
+      "image": "https://cdn-images.dzcdn.net/images/artist/d41d8cd98f00b204e9800998ecf8427e/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:57:44.179784+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Llora&limit=6"
+      "next_retry_at": "2026-12-27T10:12:40.899501+00:00",
+      "attempt_count": 28
     },
     "wet-world": {
       "name": "Wet World",
@@ -16140,8 +16130,8 @@
     "the-letrasets": {
       "name": "The Letrasets",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:18.230134+00:00",
-      "checked_at": "2026-12-21T08:48:18.230134+00:00",
+      "profile_checked_at": "2026-12-24T10:12:41.689118+00:00",
+      "checked_at": "2026-12-24T10:12:41.689118+00:00",
       "musicbrainz_id": "",
       "canonical_name": "The Letrasets",
       "match_score": 0,
@@ -16158,8 +16148,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:18.230134+00:00",
-      "attempt_count": 27
+      "next_retry_at": "2026-12-27T10:12:41.689118+00:00",
+      "attempt_count": 28
     },
     "the-oceans": {
       "name": "The Oceans",
@@ -16916,9 +16906,9 @@
     },
     "cold-comfort": {
       "name": "Cold Comfort",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T21:59:02.890689+00:00",
-      "checked_at": "2026-12-23T21:59:02.890689+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:42.783745+00:00",
+      "checked_at": "2026-12-24T10:12:42.783745+00:00",
       "musicbrainz_id": "1d7993b5-c4ae-4018-8136-c9916604e829",
       "canonical_name": "Cold Comfort",
       "match_score": 100,
@@ -16934,14 +16924,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/bb27e709bfd8965da5051126d51f7ca6/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:59:02.890689+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Cold+Comfort&limit=6"
+      "next_retry_at": "2026-12-27T10:12:42.783745+00:00",
+      "attempt_count": 28
     },
     "deus-ex-lumina-antipole": {
       "name": "Deus Ex Lumina, Antipole",
@@ -17022,9 +17011,9 @@
     },
     "the-final-sound": {
       "name": "The Final Sound",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T21:59:05.453032+00:00",
-      "checked_at": "2026-12-23T21:59:05.453032+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:44.575434+00:00",
+      "checked_at": "2026-12-24T10:12:44.575434+00:00",
       "musicbrainz_id": "b0f154a8-eb7b-4f1c-b57e-478f7f455c32",
       "canonical_name": "The Final Sound",
       "match_score": 100,
@@ -17040,14 +17029,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/44a6b35449ddc461ef840f45d4176cbd/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:59:05.453032+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=The+Final+Sound&limit=6"
+      "next_retry_at": "2026-12-27T10:12:44.575434+00:00",
+      "attempt_count": 28
     },
     "vacios-cuerpos": {
       "name": "Vacíos Cuerpos",
@@ -17822,9 +17810,9 @@
     },
     "agregat": {
       "name": "Agregat",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T21:59:35.452294+00:00",
-      "checked_at": "2026-12-23T21:59:35.452294+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:46.020620+00:00",
+      "checked_at": "2026-12-24T10:12:46.020620+00:00",
       "musicbrainz_id": "5a26ca50-27f3-432a-849e-c9a1f5235b06",
       "canonical_name": "Agregat",
       "match_score": 100,
@@ -17836,14 +17824,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/825d52d6750bd5cf49296423a6e1392e/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T03:59:35.452294+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Agregat&limit=6"
+      "next_retry_at": "2026-12-27T10:12:46.020620+00:00",
+      "attempt_count": 28
     },
     "alewya-dagmawit-ameha": {
       "name": "Alewya, Dagmawit Ameha",
@@ -18442,9 +18429,9 @@
     },
     "demmers": {
       "name": "Demmers",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:00:03.072906+00:00",
-      "checked_at": "2026-12-23T22:00:03.072906+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:46.855256+00:00",
+      "checked_at": "2026-12-24T10:12:46.855256+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Demmers",
       "match_score": 0,
@@ -18456,14 +18443,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/f1e7f715c30fa72518b2dd385c6ab11f/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:00:03.072906+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Demmers&limit=6"
+      "next_retry_at": "2026-12-27T10:12:46.855256+00:00",
+      "attempt_count": 28
     },
     "derya-y-ld-r-m-grup-simsek": {
       "name": "Derya Yıldırım & Grup Şimşek",
@@ -18523,9 +18509,9 @@
     },
     "echo-market": {
       "name": "Echo Market",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:00:06.937694+00:00",
-      "checked_at": "2026-12-23T22:00:06.937694+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:48.522324+00:00",
+      "checked_at": "2026-12-24T10:12:48.522324+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Echo Market",
       "match_score": 0,
@@ -18537,14 +18523,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/61a3770724404717b479532e02e9e54a/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:00:06.937694+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Echo+Market&limit=6"
+      "next_retry_at": "2026-12-27T10:12:48.522324+00:00",
+      "attempt_count": 28
     },
     "emmon": {
       "name": "Emmon",
@@ -18763,9 +18748,9 @@
     },
     "george-riley": {
       "name": "George Riley",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:00:15.764201+00:00",
-      "checked_at": "2026-12-23T22:00:15.764201+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:50.670255+00:00",
+      "checked_at": "2026-12-24T10:12:50.670255+00:00",
       "musicbrainz_id": "fa90156a-5067-425b-895e-c47a8c3147ae",
       "canonical_name": "George Riley",
       "match_score": 100,
@@ -18781,14 +18766,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/ffc885ddbe8d46b7e13298578a45997b/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:00:15.764201+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=George+Riley&limit=6"
+      "next_retry_at": "2026-12-27T10:12:50.670255+00:00",
+      "attempt_count": 28
     },
     "ghostbells": {
       "name": "ghostbells",
@@ -18917,9 +18901,9 @@
     },
     "hause-plants": {
       "name": "Hause Plants",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:00:20.890576+00:00",
-      "checked_at": "2026-12-23T22:00:20.890576+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:51.315921+00:00",
+      "checked_at": "2026-12-24T10:12:51.315921+00:00",
       "musicbrainz_id": "305dd19a-e4c4-4696-8a74-40a80f9487e2",
       "canonical_name": "Hause Plants",
       "match_score": 100,
@@ -18935,14 +18919,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/13bebfba2ef7147c42c02f9c71be27dd/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:00:20.890576+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Hause+Plants&limit=6"
+      "next_retry_at": "2026-12-27T10:12:51.315921+00:00",
+      "attempt_count": 28
     },
     "hayes-y": {
       "name": "Hayes & Y",
@@ -18998,13 +18981,13 @@
     },
     "heaven-process": {
       "name": "Heaven Process",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:00:25.230510+00:00",
-      "checked_at": "2026-12-23T22:00:25.230510+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:52.924275+00:00",
+      "checked_at": "2026-12-24T10:12:52.924275+00:00",
       "musicbrainz_id": "e771aa9e-9511-45c1-b0a3-e13180c407c3",
       "canonical_name": "Heaven Process",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {},
       "genre": "",
@@ -19012,14 +18995,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/8d858a43d5dff6516726d83a978c7ab5/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:00:25.230510+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Heaven+Process&limit=6"
+      "next_retry_at": "2026-12-27T10:12:52.924275+00:00",
+      "attempt_count": 28
     },
     "hola-chica": {
       "name": "Hola Chica",
@@ -19750,9 +19732,9 @@
     },
     "my-wonderful-boyfriend": {
       "name": "My Wonderful Boyfriend",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:00:59.208747+00:00",
-      "checked_at": "2026-12-23T22:00:59.208747+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:55.238527+00:00",
+      "checked_at": "2026-12-24T10:12:55.238527+00:00",
       "musicbrainz_id": "02132f3f-a1a7-44bf-8753-2926e05a36ba",
       "canonical_name": "My Wonderful Boyfriend",
       "match_score": 100,
@@ -19764,14 +19746,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/38e6651b7766c1609b5721fd4a58991c/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:00:59.208747+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=My+Wonderful+Boyfriend&limit=6"
+      "next_retry_at": "2026-12-27T10:12:55.238527+00:00",
+      "attempt_count": 28
     },
     "nastyjoe": {
       "name": "NASTYJOE",
@@ -20040,8 +20021,8 @@
     "olan-monk": {
       "name": "Olan Monk",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:20.060709+00:00",
-      "checked_at": "2026-12-21T08:48:20.060709+00:00",
+      "profile_checked_at": "2026-12-24T10:12:56.517772+00:00",
+      "checked_at": "2026-12-24T10:12:56.517772+00:00",
       "musicbrainz_id": "0c6fb9be-70b8-4b97-8de4-15e54cf24807",
       "canonical_name": "Olan Monk",
       "match_score": 100,
@@ -20062,14 +20043,14 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:20.060709+00:00",
-      "attempt_count": 27
+      "next_retry_at": "2026-12-27T10:12:56.517772+00:00",
+      "attempt_count": 28
     },
     "palais-ideal": {
       "name": "Palais Ideal",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:01:14.145202+00:00",
-      "checked_at": "2026-12-23T22:01:14.145202+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:12:57.871450+00:00",
+      "checked_at": "2026-12-24T10:12:57.871450+00:00",
       "musicbrainz_id": "d4ce714d-20fd-425d-8068-0e835158c1e1",
       "canonical_name": "Palais Ideal",
       "match_score": 100,
@@ -20085,14 +20066,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/5715e54db5a42ab307d206d488a6f75f/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:01:14.145202+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Palais+Ideal&limit=6"
+      "next_retry_at": "2026-12-27T10:12:57.871450+00:00",
+      "attempt_count": 28
     },
     "palissade": {
       "name": "Palissade",
@@ -20429,13 +20409,13 @@
     },
     "shadowing": {
       "name": "shadowing",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:01:34.027008+00:00",
-      "checked_at": "2026-12-23T22:01:34.027008+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:00.826927+00:00",
+      "checked_at": "2026-12-24T10:13:00.826927+00:00",
       "musicbrainz_id": "8aff06cb-4cb8-4625-8f70-209633844176",
-      "canonical_name": "shadowing",
+      "canonical_name": "Shadowing",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {},
       "genre": "",
@@ -20443,14 +20423,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/070438ab6a33b218a3ead73c60aea023/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:01:34.027008+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=shadowing&limit=6"
+      "next_retry_at": "2026-12-27T10:13:00.826927+00:00",
+      "attempt_count": 28
     },
     "she-pleasures-herself": {
       "name": "She Pleasures Herself",
@@ -20904,9 +20883,9 @@
     },
     "total-wife": {
       "name": "Total Wife",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:01:52.513753+00:00",
-      "checked_at": "2026-12-23T22:01:52.513753+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:03.682477+00:00",
+      "checked_at": "2026-12-24T10:13:03.682477+00:00",
       "musicbrainz_id": "cd6ad129-0dfc-4ca0-b681-1dd20c04bdc0",
       "canonical_name": "Total Wife",
       "match_score": 100,
@@ -20922,14 +20901,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/3cea443b4419137663f93ec123b88a0e/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:01:52.513753+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Total+Wife&limit=6"
+      "next_retry_at": "2026-12-27T10:13:03.682477+00:00",
+      "attempt_count": 28
     },
     "true-faith-sculpture-club": {
       "name": "True Faith, Sculpture Club",
@@ -21094,13 +21072,13 @@
     },
     "vlimmer": {
       "name": "Vlimmer",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:02:01.051450+00:00",
-      "checked_at": "2026-12-23T22:02:01.051450+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:04.589844+00:00",
+      "checked_at": "2026-12-24T10:13:04.589844+00:00",
       "musicbrainz_id": "df7afa52-611b-4eb0-a713-3ad92e326b9a",
       "canonical_name": "Vlimmer",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {},
       "genre": "dark wave",
@@ -21108,14 +21086,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/49fd312992a385baacfcf2ef12f88904/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:02:01.051450+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Vlimmer&limit=6"
+      "next_retry_at": "2026-12-27T10:13:04.589844+00:00",
+      "attempt_count": 28
     },
     "vr-sex": {
       "name": "VR SEX",
@@ -21171,13 +21148,13 @@
     },
     "weird-nightmare": {
       "name": "Weird Nightmare",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:02:05.978195+00:00",
-      "checked_at": "2026-12-23T22:02:05.978195+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:05.799550+00:00",
+      "checked_at": "2026-12-24T10:13:05.799550+00:00",
       "musicbrainz_id": "846693e7-792d-419d-b4c4-3810053f44f9",
       "canonical_name": "Weird Nightmare",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "https://www.weirdnightmare.net/",
       "social": {
         "facebook": "https://www.facebook.com/weirdnightmare",
@@ -21189,14 +21166,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/a943e1caeee1ea833ff4467115163bd5/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:02:05.978195+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Weird+Nightmare&limit=6"
+      "next_retry_at": "2026-12-27T10:13:05.799550+00:00",
+      "attempt_count": 28
     },
     "wildive": {
       "name": "Wildive",
@@ -22338,9 +22314,9 @@
     },
     "hands": {
       "name": "Hands",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:03:05.193629+00:00",
-      "checked_at": "2026-12-23T22:03:05.193629+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:12.068770+00:00",
+      "checked_at": "2026-12-24T10:13:12.068770+00:00",
       "musicbrainz_id": "47a0d94f-ca0a-4144-a25f-df258dd5ac0d",
       "canonical_name": "Hands",
       "match_score": 94,
@@ -22352,14 +22328,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/06510a386803237c21c12aaeeadd797f/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:03:05.193629+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Hands&limit=6"
+      "next_retry_at": "2026-12-27T10:13:12.068770+00:00",
+      "attempt_count": 28
     },
     "basic-comfort": {
       "name": "Basic Comfort",
@@ -23627,13 +23602,13 @@
     },
     "cross-record": {
       "name": "Cross Record",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:03:19.655514+00:00",
-      "checked_at": "2026-12-23T22:03:19.655514+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:12.795579+00:00",
+      "checked_at": "2026-12-24T10:13:12.795579+00:00",
       "musicbrainz_id": "245c2dea-cf58-4c79-a90f-840d4b1a1d6b",
       "canonical_name": "Cross Record",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "http://www.crossrecord.com/",
       "social": {
         "facebook": "https://www.facebook.com/crossrecordmusic",
@@ -23645,14 +23620,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/907b934cadddf55848f65de75bd6386f/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:03:19.655514+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Cross+Record&limit=6"
+      "next_retry_at": "2026-12-27T10:13:12.795579+00:00",
+      "attempt_count": 28
     },
     "shannon-the-clams": {
       "name": "Shannon & The Clams",
@@ -23766,9 +23740,9 @@
     },
     "eut": {
       "name": "EUT",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:03:24.199940+00:00",
-      "checked_at": "2026-12-23T22:03:24.199940+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:15.766371+00:00",
+      "checked_at": "2026-12-24T10:13:15.766371+00:00",
       "musicbrainz_id": "f665e56e-3d1c-4827-bdd2-122cdfc1e66f",
       "canonical_name": "EUT",
       "match_score": 100,
@@ -23784,14 +23758,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/bdf8a8c068c412ff0044cac1e16c6e52/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:03:24.199940+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=EUT&limit=6"
+      "next_retry_at": "2026-12-27T10:13:15.766371+00:00",
+      "attempt_count": 28
     },
     "cancamusa": {
       "name": "Cancamusa",
@@ -24928,9 +24901,9 @@
     },
     "nina-lobo": {
       "name": "Niña Lobo",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:04:01.572436+00:00",
-      "checked_at": "2026-12-23T22:04:01.572436+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:16.650566+00:00",
+      "checked_at": "2026-12-24T10:13:16.650566+00:00",
       "musicbrainz_id": "bfa81290-3c89-4753-9b07-9d3c0f6823ea",
       "canonical_name": "Niña Lobo",
       "match_score": 100,
@@ -24946,14 +24919,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/892d2dd6d537a0ce39b61eb2c89feb7a/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:04:01.572436+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Ni%C3%B1a+Lobo&limit=6"
+      "next_retry_at": "2026-12-27T10:13:16.650566+00:00",
+      "attempt_count": 28
     },
     "juan-lopez": {
       "name": "Juan Lopez",
@@ -25039,13 +25011,13 @@
     },
     "oslo-twins": {
       "name": "Oslo Twins",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:04:06.796646+00:00",
-      "checked_at": "2026-12-23T22:04:06.796646+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:19.420025+00:00",
+      "checked_at": "2026-12-24T10:13:19.420025+00:00",
       "musicbrainz_id": "aa4ee7db-3067-490c-a801-55f992f43701",
       "canonical_name": "Oslo Twins",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "https://www.oslotwins.com/",
       "social": {
         "facebook": "",
@@ -25057,20 +25029,19 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/374c1584d3dca8e3646e3b4dfa27465a/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:04:06.796646+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Oslo+Twins&limit=6"
+      "next_retry_at": "2026-12-27T10:13:19.420025+00:00",
+      "attempt_count": 28
     },
     "caro": {
       "name": "Caro",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:04:07.716293+00:00",
-      "checked_at": "2026-12-23T22:04:07.716293+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:20.857549+00:00",
+      "checked_at": "2026-12-24T10:13:20.857549+00:00",
       "musicbrainz_id": "38bbbd07-9d89-4ff1-9a4e-28e48f57d63a",
       "canonical_name": "Caro",
       "match_score": 100,
@@ -25086,15 +25057,14 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/5a31b7042fa7293f76925d4125747afe/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:04:07.716293+00:00",
-      "attempt_count": 27,
-      "alias_suggestion": "Caro Emerald",
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Caro+Emerald&limit=6"
+      "next_retry_at": "2026-12-27T10:13:20.857549+00:00",
+      "attempt_count": 28,
+      "alias_suggestion": "Caro Emerald"
     },
     "dan-croll": {
       "name": "Dan Croll",
@@ -25124,9 +25094,9 @@
     },
     "cloth": {
       "name": "Cloth",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:04:10.135606+00:00",
-      "checked_at": "2026-12-23T22:04:10.135606+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:21.774656+00:00",
+      "checked_at": "2026-12-24T10:13:21.774656+00:00",
       "musicbrainz_id": "73de54cb-fd4e-45dc-9cb7-73145f73e0f8",
       "canonical_name": "Cloth",
       "match_score": 100,
@@ -25142,14 +25112,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/650e8923bbc79ecc6975b04bdd2501fc/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:04:10.135606+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Cloth&limit=6"
+      "next_retry_at": "2026-12-27T10:13:21.774656+00:00",
+      "attempt_count": 28
     },
     "girl-tones": {
       "name": "Girl Tones",
@@ -25324,13 +25293,13 @@
     },
     "maithili-raelle": {
       "name": "Maithili Raelle",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:04:16.625598+00:00",
-      "checked_at": "2026-12-23T22:04:16.625598+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:24.677459+00:00",
+      "checked_at": "2026-12-24T10:13:24.677459+00:00",
       "musicbrainz_id": "651f1dbf-057f-4866-b09a-2d2e5c7f65ea",
       "canonical_name": "Maithili Raelle",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {},
       "genre": "",
@@ -25338,14 +25307,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/286964e6a1f28ea3f0cabc9c32e7588b/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:04:16.625598+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Maithili+Raelle&limit=6"
+      "next_retry_at": "2026-12-27T10:13:24.677459+00:00",
+      "attempt_count": 28
     },
     "toro-y-moi-kenny-beats": {
       "name": "Toro Y Moi, Kenny Beats",
@@ -25450,9 +25418,9 @@
     },
     "yellows": {
       "name": "Yellows",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:04:21.299314+00:00",
-      "checked_at": "2026-12-23T22:04:21.299314+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:27.127260+00:00",
+      "checked_at": "2026-12-24T10:13:27.127260+00:00",
       "musicbrainz_id": "e468d5ef-fa5b-4381-b5e9-66e9ce703789",
       "canonical_name": "Yellows",
       "match_score": 100,
@@ -25468,14 +25436,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/c5261699878a3d5805e0d91d4052880d/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:04:21.299314+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Yellows&limit=6"
+      "next_retry_at": "2026-12-27T10:13:27.127260+00:00",
+      "attempt_count": 28
     },
     "superchunk-rosali": {
       "name": "Superchunk, Rosali",
@@ -25682,9 +25649,9 @@
     },
     "juku-ares": {
       "name": "Juku Ares",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:04:22.211240+00:00",
-      "checked_at": "2026-12-23T22:04:22.211240+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:28.982560+00:00",
+      "checked_at": "2026-12-24T10:13:28.982560+00:00",
       "musicbrainz_id": "399e57a1-8341-449b-8535-ba66ed422d0e",
       "canonical_name": "Juku Ares",
       "match_score": 100,
@@ -25700,14 +25667,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/724e5cb8e7a249f2c74295de010fd7e8/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:04:22.211240+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Juku+Ares&limit=6"
+      "next_retry_at": "2026-12-27T10:13:28.982560+00:00",
+      "attempt_count": 28
     },
     "terraplane-sun": {
       "name": "Terraplane Sun",
@@ -27432,8 +27398,8 @@
     "brian-d-addario": {
       "name": "Brian D'Addario",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:22.065891+00:00",
-      "checked_at": "2026-12-21T08:48:22.065891+00:00",
+      "profile_checked_at": "2026-12-24T10:13:30.071677+00:00",
+      "checked_at": "2026-12-24T10:13:30.071677+00:00",
       "musicbrainz_id": "10279b40-4870-4f9e-b559-6f4cee396bfa",
       "canonical_name": "Brian D’Addario",
       "match_score": 100,
@@ -27454,8 +27420,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:22.065891+00:00",
-      "attempt_count": 27
+      "next_retry_at": "2026-12-27T10:13:30.071677+00:00",
+      "attempt_count": 28
     },
     "tiberius": {
       "name": "Tiberius",
@@ -27586,8 +27552,8 @@
     "chris-fox-the-beasts": {
       "name": "Chris Fox & the Beasts",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:25.115994+00:00",
-      "checked_at": "2026-12-21T08:48:25.115994+00:00",
+      "profile_checked_at": "2026-12-24T10:13:32.620520+00:00",
+      "checked_at": "2026-12-24T10:13:32.620520+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Chris Fox & the Beasts",
       "match_score": 0,
@@ -27604,8 +27570,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:25.115994+00:00",
-      "attempt_count": 27
+      "next_retry_at": "2026-12-27T10:13:32.620520+00:00",
+      "attempt_count": 28
     },
     "lonnie-holley": {
       "name": "Lonnie Holley",
@@ -28469,9 +28435,9 @@
     },
     "rosamonte": {
       "name": "ROSAMONTE",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:05:10.889170+00:00",
-      "checked_at": "2026-12-23T22:05:10.889170+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:33.871717+00:00",
+      "checked_at": "2026-12-24T10:13:33.871717+00:00",
       "musicbrainz_id": "78b89fb3-1222-49e3-b49f-18c992a92be4",
       "canonical_name": "Rosamonte",
       "match_score": 100,
@@ -28483,14 +28449,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/a02c27d37adc292fcba9346771a70aad/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:05:10.889170+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Rosamonte&limit=6"
+      "next_retry_at": "2026-12-27T10:13:33.871717+00:00",
+      "attempt_count": 28
     },
     "the-vultures": {
       "name": "The Vultures",
@@ -28518,9 +28483,9 @@
     },
     "giant-day": {
       "name": "Giant Day",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:05:13.276760+00:00",
-      "checked_at": "2026-12-23T22:05:13.276760+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:36.659201+00:00",
+      "checked_at": "2026-12-24T10:13:36.659201+00:00",
       "musicbrainz_id": "b8ca4bfe-9f96-4b31-b89f-5d3c82a4a4be",
       "canonical_name": "Giant Day",
       "match_score": 100,
@@ -28532,14 +28497,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/fe87124e837fe7aed80a5288e1a6c3c0/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:05:13.276760+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Giant+Day&limit=6"
+      "next_retry_at": "2026-12-27T10:13:36.659201+00:00",
+      "attempt_count": 28
     },
     "sex-mex": {
       "name": "Sex Mex",
@@ -29211,9 +29175,9 @@
     },
     "un-muerto-mas": {
       "name": "un muerto mas",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:05:48.402178+00:00",
-      "checked_at": "2026-12-23T22:05:48.402178+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:38.404605+00:00",
+      "checked_at": "2026-12-24T10:13:38.404605+00:00",
       "musicbrainz_id": "55bc71e4-7981-4dd1-9387-2be4d3558504",
       "canonical_name": "un muerto mas",
       "match_score": 100,
@@ -29229,14 +29193,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/ce9599b206925660b61f27306dd71874/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:05:48.402178+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=un+muerto+mas&limit=6"
+      "next_retry_at": "2026-12-27T10:13:38.404605+00:00",
+      "attempt_count": 28
     },
     "jelly-crystal": {
       "name": "Jelly Crystal",
@@ -29663,13 +29626,13 @@
     },
     "witches-exist": {
       "name": "Witches Exist",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:06:01.634875+00:00",
-      "checked_at": "2026-12-23T22:06:01.634875+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:39.363667+00:00",
+      "checked_at": "2026-12-24T10:13:39.363667+00:00",
       "musicbrainz_id": "69c3c4a8-6909-46c2-b04c-668583184394",
       "canonical_name": "Witches Exist",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {
         "facebook": "",
@@ -29681,14 +29644,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/b12b9269992376e4150b0da8ead428ff/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:06:01.634875+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Witches+Exist&limit=6"
+      "next_retry_at": "2026-12-27T10:13:39.363667+00:00",
+      "attempt_count": 28
     },
     "dvtr": {
       "name": "DVTR",
@@ -29720,9 +29682,9 @@
     },
     "carr": {
       "name": "Carr",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:06:04.261521+00:00",
-      "checked_at": "2026-12-23T22:06:04.261521+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:41.884160+00:00",
+      "checked_at": "2026-12-24T10:13:41.884160+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Carr",
       "match_score": 0,
@@ -29734,14 +29696,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/49e0e9aa8c2129a738bfb05af51b411d/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:06:04.261521+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Carr&limit=6"
+      "next_retry_at": "2026-12-27T10:13:41.884160+00:00",
+      "attempt_count": 28
     },
     "alice-merton": {
       "name": "Alice Merton",
@@ -30104,13 +30065,13 @@
     },
     "art-feynman": {
       "name": "Art Feynman",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:06:11.653575+00:00",
-      "checked_at": "2026-12-23T22:06:11.653575+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:42.859583+00:00",
+      "checked_at": "2026-12-24T10:13:42.859583+00:00",
       "musicbrainz_id": "65ddd55d-7409-4ef4-8047-74373b909294",
       "canonical_name": "Art Feynman",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {},
       "genre": "",
@@ -30118,14 +30079,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/55c0400591beac2abba59ce1cdf9ad1a/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:06:11.653575+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Art+Feynman&limit=6"
+      "next_retry_at": "2026-12-27T10:13:42.859583+00:00",
+      "attempt_count": 28
     },
     "beach-riot": {
       "name": "Beach Riot",
@@ -30740,9 +30700,9 @@
     },
     "ananoduerme": {
       "name": "ananoduerme",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:06:24.131102+00:00",
-      "checked_at": "2026-12-23T22:06:24.131102+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:45.564476+00:00",
+      "checked_at": "2026-12-24T10:13:45.564476+00:00",
       "musicbrainz_id": "",
       "canonical_name": "ananoduerme",
       "match_score": 0,
@@ -30754,14 +30714,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/559c5264c596e2e437645262357dc436/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:06:24.131102+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=ananoduerme&limit=6"
+      "next_retry_at": "2026-12-27T10:13:45.564476+00:00",
+      "attempt_count": 28
     },
     "atras-hay-truenos": {
       "name": "Atrás Hay Truenos",
@@ -32446,12 +32405,12 @@
     "low-girl": {
       "name": "Low Girl",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:27.043652+00:00",
-      "checked_at": "2026-12-21T08:48:27.043652+00:00",
+      "profile_checked_at": "2026-12-24T10:13:46.876331+00:00",
+      "checked_at": "2026-12-24T10:13:46.876331+00:00",
       "musicbrainz_id": "176966c5-8807-4149-b64f-003ba5fbe60a",
       "canonical_name": "Low Girl",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "http://lowgirl.co.uk/",
       "social": {
         "facebook": "https://www.facebook.com/lowgirllowgirl",
@@ -32468,8 +32427,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:27.043652+00:00",
-      "attempt_count": 27
+      "next_retry_at": "2026-12-27T10:13:46.876331+00:00",
+      "attempt_count": 28
     },
     "lauren-mayberry": {
       "name": "Lauren Mayberry",
@@ -32679,9 +32638,9 @@
     },
     "cq-wrestling": {
       "name": "CQ Wrestling",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:07:04.589858+00:00",
-      "checked_at": "2026-12-23T22:07:04.589858+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:49.530573+00:00",
+      "checked_at": "2026-12-24T10:13:49.530573+00:00",
       "musicbrainz_id": "9065c2ee-0e4a-4f36-8e9e-92a572e1fa8e",
       "canonical_name": "CQ Wrestling",
       "match_score": 100,
@@ -32697,20 +32656,19 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/23fc9f9f5cd260db034b8a3cd8cc7f07/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:07:04.589858+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=CQ+Wrestling&limit=6"
+      "next_retry_at": "2026-12-27T10:13:49.530573+00:00",
+      "attempt_count": 28
     },
     "the-last-royals": {
       "name": "The Last Royals",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:07:05.270328+00:00",
-      "checked_at": "2026-12-23T22:07:05.270328+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:50.514565+00:00",
+      "checked_at": "2026-12-24T10:13:50.514565+00:00",
       "musicbrainz_id": "aff38af8-f53e-48de-95e2-c49553df261b",
       "canonical_name": "The Last Royals",
       "match_score": 100,
@@ -32726,14 +32684,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/612e6f894f34caa2496afb05dc9a6a22/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:07:05.270328+00:00",
-      "attempt_count": 27,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=The+Last+Royals&limit=6"
+      "next_retry_at": "2026-12-27T10:13:50.514565+00:00",
+      "attempt_count": 28
     },
     "candy-glam": {
       "name": "Candy Glam",
@@ -37162,9 +37119,9 @@
     },
     "mal": {
       "name": "Mal",
-      "verified": false,
-      "profile_checked_at": "2026-12-10T04:10:32.373389+00:00",
-      "checked_at": "2026-12-10T04:10:32.373389+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:51.841504+00:00",
+      "checked_at": "2026-12-24T10:13:51.841504+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Mal",
       "match_score": 0,
@@ -37173,16 +37130,16 @@
       "social": {},
       "genre": "",
       "bio_en": "",
-      "image": "https://cdn-images.dzcdn.net/images/artist/828c1b579f6e068f851061582f939e4b/1000x1000-000000-80-0-0.jpg",
+      "image": "https://cdn-images.dzcdn.net/images/artist/dfcab40628c0d5a686a9ad9a86b2f7cb/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:10:32.373389+00:00",
-      "attempt_count": 22
+      "next_retry_at": "2026-12-27T10:13:51.841504+00:00",
+      "attempt_count": 23
     },
     "seaside": {
       "name": "Seaside",
@@ -39530,9 +39487,9 @@
     },
     "the-medinas": {
       "name": "The Medinas",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:07:17.263778+00:00",
-      "checked_at": "2026-12-23T22:07:17.263778+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:52.831562+00:00",
+      "checked_at": "2026-12-24T10:13:52.831562+00:00",
       "musicbrainz_id": "",
       "canonical_name": "The Medinas",
       "match_score": 0,
@@ -39544,14 +39501,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/a3b03d088774a7d44bdce8fb1c657b78/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:07:17.263778+00:00",
-      "attempt_count": 23,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=The+Medinas&limit=6"
+      "next_retry_at": "2026-12-27T10:13:52.831562+00:00",
+      "attempt_count": 24
     },
     "revenge-wife": {
       "name": "Revenge Wife",
@@ -52410,8 +52366,8 @@
     "the-lunatic-the-lover-and-the-poet": {
       "name": "The Lunatic the Lover and the Poet",
       "verified": false,
-      "profile_checked_at": "2026-12-10T04:16:21.673589+00:00",
-      "checked_at": "2026-12-10T04:16:21.673589+00:00",
+      "profile_checked_at": "2026-12-24T10:13:54.533740+00:00",
+      "checked_at": "2026-12-24T10:13:54.533740+00:00",
       "musicbrainz_id": "0c4e4b7f-078b-499f-a1a3-a1e41ad7fc5b",
       "canonical_name": "The Lunatic the Lover and the Poet",
       "match_score": 100,
@@ -52429,8 +52385,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:16:21.673589+00:00",
-      "attempt_count": 15
+      "next_retry_at": "2027-01-07T10:13:54.533740+00:00",
+      "attempt_count": 16
     },
     "kalle-kaasinen": {
       "name": "Kalle Kaasinen",
@@ -53497,13 +53453,13 @@
     },
     "boy-girl-party": {
       "name": "Boy Girl Party",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:07:32.776562+00:00",
-      "checked_at": "2026-12-23T22:07:32.776562+00:00",
-      "profile_status": "retry",
-      "status": "retry",
-      "next_retry_at": "2026-12-24T04:07:32.776562+00:00",
-      "attempt_count": 27,
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:55.886003+00:00",
+      "checked_at": "2026-12-24T10:13:55.886003+00:00",
+      "profile_status": "partial",
+      "status": "partial",
+      "next_retry_at": "2026-12-27T10:13:55.886003+00:00",
+      "attempt_count": 28,
       "musicbrainz_id": "84c20643-6053-4556-9cfd-813481566947",
       "canonical_name": "Boy Girl Party",
       "match_score": 100,
@@ -53517,8 +53473,7 @@
       "wikipedia_url": "",
       "missing_fields": [
         "bio"
-      ],
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Boy+Girl+Party&limit=6"
+      ]
     },
     "jjamz": {
       "name": "JJAMZ",
@@ -53642,13 +53597,13 @@
     },
     "champions": {
       "name": "Champions",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:07:42.674435+00:00",
-      "checked_at": "2026-12-23T22:07:42.674435+00:00",
-      "profile_status": "retry",
-      "status": "retry",
-      "next_retry_at": "2026-12-24T04:07:42.674435+00:00",
-      "attempt_count": 27,
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:13:57.134998+00:00",
+      "checked_at": "2026-12-24T10:13:57.134998+00:00",
+      "profile_status": "partial",
+      "status": "partial",
+      "next_retry_at": "2026-12-27T10:13:57.134998+00:00",
+      "attempt_count": 28,
       "musicbrainz_id": "1a607e2d-05f4-4a0e-9fb9-badfdb3e4699",
       "canonical_name": "Champions",
       "match_score": 100,
@@ -53666,18 +53621,17 @@
       "wikipedia_url": "",
       "missing_fields": [
         "bio"
-      ],
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ]
     },
     "maps": {
       "name": "Maps",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:28.430317+00:00",
-      "checked_at": "2026-12-21T08:48:28.430317+00:00",
+      "profile_checked_at": "2026-12-24T10:13:59.445137+00:00",
+      "checked_at": "2026-12-24T10:13:59.445137+00:00",
       "profile_status": "partial",
       "status": "partial",
-      "next_retry_at": "2026-12-24T08:48:28.430317+00:00",
-      "attempt_count": 27,
+      "next_retry_at": "2026-12-27T10:13:59.445137+00:00",
+      "attempt_count": 28,
       "musicbrainz_id": "0dcf7f6e-da64-4fa7-bc80-5950c55fa8d2",
       "canonical_name": "Maps",
       "match_score": 100,
@@ -53700,12 +53654,12 @@
     "no": {
       "name": "No",
       "verified": false,
-      "profile_checked_at": "2026-12-10T04:16:22.344339+00:00",
-      "checked_at": "2026-12-10T04:16:22.344339+00:00",
+      "profile_checked_at": "2026-12-24T10:14:00.628920+00:00",
+      "checked_at": "2026-12-24T10:14:00.628920+00:00",
       "profile_status": "not_found",
       "status": "not_found",
-      "next_retry_at": "2026-12-24T04:16:22.344339+00:00",
-      "attempt_count": 19,
+      "next_retry_at": "2027-01-07T10:14:00.628920+00:00",
+      "attempt_count": 20,
       "musicbrainz_id": "",
       "canonical_name": "No",
       "match_score": 0,
@@ -53780,12 +53734,12 @@
     "ephemerals": {
       "name": "Ephemerals",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:29.004101+00:00",
-      "checked_at": "2026-12-21T08:48:29.004101+00:00",
+      "profile_checked_at": "2026-12-24T10:14:01.857603+00:00",
+      "checked_at": "2026-12-24T10:14:01.857603+00:00",
       "profile_status": "partial",
       "status": "partial",
-      "next_retry_at": "2026-12-24T08:48:29.004101+00:00",
-      "attempt_count": 27,
+      "next_retry_at": "2026-12-27T10:14:01.857603+00:00",
+      "attempt_count": 28,
       "musicbrainz_id": "36bd144a-b500-4023-92ad-3aeeb074d69a",
       "canonical_name": "Ephemerals",
       "match_score": 100,
@@ -54506,17 +54460,17 @@
     },
     "slaves": {
       "name": "Slaves",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:08:14.448579+00:00",
-      "checked_at": "2026-12-23T22:08:14.448579+00:00",
-      "profile_status": "retry",
-      "status": "retry",
-      "next_retry_at": "2026-12-24T04:08:14.448579+00:00",
-      "attempt_count": 27,
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:04.572617+00:00",
+      "checked_at": "2026-12-24T10:14:04.572617+00:00",
+      "profile_status": "partial",
+      "status": "partial",
+      "next_retry_at": "2026-12-27T10:14:04.572617+00:00",
+      "attempt_count": 28,
       "musicbrainz_id": "3ae5884b-716a-4e4b-933e-0442017c2661",
       "canonical_name": "Slaves",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {},
       "genre": "",
@@ -54526,8 +54480,7 @@
       "wikipedia_url": "",
       "missing_fields": [
         "bio"
-      ],
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Slaves&limit=6"
+      ]
     },
     "public-access-tv": {
       "name": "Public Access TV",
@@ -55955,9 +55908,9 @@
     },
     "nguzunguzu": {
       "name": "Nguzunguzu",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:09:06.468055+00:00",
-      "checked_at": "2026-12-23T22:09:06.468055+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:05.729399+00:00",
+      "checked_at": "2026-12-24T10:14:05.729399+00:00",
       "musicbrainz_id": "de7d7191-5ca6-4e19-a69e-006a09a63df2",
       "canonical_name": "Nguzunguzu",
       "match_score": 100,
@@ -55973,14 +55926,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/7ef05a52ac6bb74817cf629c2a40489a/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:09:06.468055+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Nguzunguzu&limit=6"
+      "next_retry_at": "2026-12-27T10:14:05.729399+00:00",
+      "attempt_count": 27
     },
     "noah-gundersen": {
       "name": "Noah Gundersen",
@@ -56059,9 +56011,9 @@
     },
     "i-can-chase-dragons": {
       "name": "I Can Chase Dragons!",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:09:07.314567+00:00",
-      "checked_at": "2026-12-23T22:09:07.314567+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:06.790824+00:00",
+      "checked_at": "2026-12-24T10:14:06.790824+00:00",
       "musicbrainz_id": "681714d3-ea23-4fd3-81fc-0d6f7e3a85c7",
       "canonical_name": "I Can Chase Dragons!",
       "match_score": 100,
@@ -56077,14 +56029,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/e3201c0a614e97e5699ca3cbd2463ef0/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:09:07.314567+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=I+Can+Chase+Dragons%21&limit=6"
+      "next_retry_at": "2026-12-27T10:14:06.790824+00:00",
+      "attempt_count": 27
     },
     "live": {
       "name": "Live",
@@ -56632,8 +56583,8 @@
     "minttu-olli": {
       "name": "Minttu & Olli",
       "verified": false,
-      "profile_checked_at": "2026-12-10T04:16:23.609929+00:00",
-      "checked_at": "2026-12-10T04:16:23.609929+00:00",
+      "profile_checked_at": "2026-12-24T10:14:09.525722+00:00",
+      "checked_at": "2026-12-24T10:14:09.525722+00:00",
       "musicbrainz_id": "da0bd3b4-e2b9-4cbc-b165-686a8d76263b",
       "canonical_name": "Minttu & Olli",
       "match_score": 100,
@@ -56651,8 +56602,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:16:23.609929+00:00",
-      "attempt_count": 11
+      "next_retry_at": "2027-01-07T10:14:09.525722+00:00",
+      "attempt_count": 12
     },
     "beta-frontiers": {
       "name": "Beta Frontiers",
@@ -57212,9 +57163,9 @@
     },
     "shattuck": {
       "name": "Shattuck",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:09:59.948667+00:00",
-      "checked_at": "2026-12-23T22:09:59.948667+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:10.559060+00:00",
+      "checked_at": "2026-12-24T10:14:10.559060+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Shattuck",
       "match_score": 0,
@@ -57226,14 +57177,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/7af409c95478a262f0cd35ebc6623826/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:09:59.948667+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Shattuck&limit=6"
+      "next_retry_at": "2026-12-27T10:14:10.559060+00:00",
+      "attempt_count": 27
     },
     "soft-pyramids": {
       "name": "Soft Pyramids",
@@ -57430,13 +57380,13 @@
     },
     "red-cabin": {
       "name": "Red Cabin",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:10:10.675073+00:00",
-      "checked_at": "2026-12-23T22:10:10.675073+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:12.918241+00:00",
+      "checked_at": "2026-12-24T10:14:12.918241+00:00",
       "musicbrainz_id": "3a04a370-3352-4630-a482-6c7d88569abb",
       "canonical_name": "Red Cabin",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {
         "facebook": "https://www.facebook.com/redcabinmusic",
@@ -57448,20 +57398,19 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/a297aec5b4000dcc42be09adc2b31f99/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:10:10.675073+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Red+Cabin&limit=6"
+      "next_retry_at": "2026-12-27T10:14:12.918241+00:00",
+      "attempt_count": 27
     },
     "the-bewitched-hands": {
       "name": "The Bewitched Hands",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:10:11.721083+00:00",
-      "checked_at": "2026-12-23T22:10:11.721083+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:13.844586+00:00",
+      "checked_at": "2026-12-24T10:14:13.844586+00:00",
       "musicbrainz_id": "7c31f8dc-9c01-4fab-9069-9c0791f481eb",
       "canonical_name": "The Bewitched Hands",
       "match_score": 100,
@@ -57477,14 +57426,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/c65d1f9a723c86e2a768ff1a0929f45a/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:10:11.721083+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=The+Bewitched+Hands&limit=6"
+      "next_retry_at": "2026-12-27T10:14:13.844586+00:00",
+      "attempt_count": 27
     },
     "the-cry-baby": {
       "name": "The Cry Baby",
@@ -57815,12 +57763,12 @@
     "pyyramids": {
       "name": "Pyyramids",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:32.720269+00:00",
-      "checked_at": "2026-12-21T08:48:32.720269+00:00",
+      "profile_checked_at": "2026-12-24T10:14:14.895713+00:00",
+      "checked_at": "2026-12-24T10:14:14.895713+00:00",
       "musicbrainz_id": "a93db3e6-7a19-4d56-a37b-ab4d8db467c9",
       "canonical_name": "Pyyramids",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "http://pyyramids.com/",
       "social": {
         "facebook": "https://www.facebook.com/Pyyramids",
@@ -57837,8 +57785,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:32.720269+00:00",
-      "attempt_count": 26
+      "next_retry_at": "2026-12-27T10:14:14.895713+00:00",
+      "attempt_count": 27
     },
     "cansei-de-ser-sexy": {
       "name": "Cansei de Ser Sexy",
@@ -57968,9 +57916,9 @@
     },
     "the-machismos": {
       "name": "The Machismo's",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:10:29.274617+00:00",
-      "checked_at": "2026-12-23T22:10:29.274617+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:17.450753+00:00",
+      "checked_at": "2026-12-24T10:14:17.450753+00:00",
       "musicbrainz_id": "",
       "canonical_name": "The Machismo's",
       "match_score": 0,
@@ -57979,17 +57927,16 @@
       "social": {},
       "genre": "",
       "bio_en": "",
-      "image": "https://cdn-images.dzcdn.net/images/artist//1000x1000-000000-80-0-0.jpg",
+      "image": "https://cdn-images.dzcdn.net/images/artist/d41d8cd98f00b204e9800998ecf8427e/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:10:29.274617+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=The+Machismo%27s&limit=6"
+      "next_retry_at": "2026-12-27T10:14:17.450753+00:00",
+      "attempt_count": 27
     },
     "bearhug": {
       "name": "Bearhug",
@@ -59247,9 +59194,9 @@
     },
     "atu": {
       "name": "Atu",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:11:03.262622+00:00",
-      "checked_at": "2026-12-23T22:11:03.262622+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:18.584683+00:00",
+      "checked_at": "2026-12-24T10:14:18.584683+00:00",
       "musicbrainz_id": "c9900c10-fe1d-497e-9484-60c03e756992",
       "canonical_name": "Atu",
       "match_score": 100,
@@ -59265,14 +59212,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/fd98492b2436710831d7be6854ef8771/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:11:03.262622+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Atu&limit=6"
+      "next_retry_at": "2026-12-27T10:14:18.584683+00:00",
+      "attempt_count": 27
     },
     "harrison-hudson": {
       "name": "Harrison Hudson",
@@ -59898,13 +59844,13 @@
     },
     "redtrack": {
       "name": "Redtrack",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:11:13.334763+00:00",
-      "checked_at": "2026-12-23T22:11:13.334763+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:19.967234+00:00",
+      "checked_at": "2026-12-24T10:14:19.967234+00:00",
       "musicbrainz_id": "5ca62b31-e2ec-4dc9-874f-025e7e02763a",
-      "canonical_name": "Redtrack",
+      "canonical_name": "REDTRACK",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {},
       "genre": "",
@@ -59912,20 +59858,19 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/41cf487ad2545575e8439bed5984bb4e/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:11:13.334763+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Redtrack&limit=6"
+      "next_retry_at": "2026-12-27T10:14:19.967234+00:00",
+      "attempt_count": 27
     },
     "one": {
       "name": "One",
       "verified": false,
-      "profile_checked_at": "2026-12-10T04:16:27.503927+00:00",
-      "checked_at": "2026-12-10T04:16:27.503927+00:00",
+      "profile_checked_at": "2026-12-24T10:14:22.634408+00:00",
+      "checked_at": "2026-12-24T10:14:22.634408+00:00",
       "musicbrainz_id": "",
       "canonical_name": "One",
       "match_score": 0,
@@ -59942,8 +59887,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:16:27.503927+00:00",
-      "attempt_count": 18
+      "next_retry_at": "2027-01-07T10:14:22.634408+00:00",
+      "attempt_count": 19
     },
     "mr-big": {
       "name": "Mr. Big",
@@ -60303,9 +60248,9 @@
     },
     "mypet": {
       "name": "MyPet",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:11:17.809768+00:00",
-      "checked_at": "2026-12-23T22:11:17.809768+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:23.769821+00:00",
+      "checked_at": "2026-12-24T10:14:23.769821+00:00",
       "musicbrainz_id": "b3e14d3c-ffa1-4a2d-9021-b85daa8e2e70",
       "canonical_name": "MyPet",
       "match_score": 100,
@@ -60317,14 +60262,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/fbaab2ed8a8d0f4b9f2ad359963fc10e/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:11:17.809768+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=MyPet&limit=6"
+      "next_retry_at": "2026-12-27T10:14:23.769821+00:00",
+      "attempt_count": 27
     },
     "goodbooks": {
       "name": "GoodBooks",
@@ -60372,13 +60316,13 @@
     },
     "the-right-ons": {
       "name": "The Right Ons",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:11:18.806077+00:00",
-      "checked_at": "2026-12-23T22:11:18.806077+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:25.129991+00:00",
+      "checked_at": "2026-12-24T10:14:25.129991+00:00",
       "musicbrainz_id": "9cc7ba50-244f-41b3-9ab1-631612d9469c",
       "canonical_name": "The Right Ons",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {
         "facebook": "https://www.facebook.com/therightons",
@@ -60390,14 +60334,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/d41d8cd98f00b204e9800998ecf8427e/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:11:18.806077+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=The+Right+Ons&limit=6"
+      "next_retry_at": "2026-12-27T10:14:25.129991+00:00",
+      "attempt_count": 27
     },
     "everlife": {
       "name": "Everlife",
@@ -60475,9 +60418,9 @@
     },
     "lakes-of-canada": {
       "name": "Lakes of Canada",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:11:20.007477+00:00",
-      "checked_at": "2026-12-23T22:11:20.007477+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:27.704094+00:00",
+      "checked_at": "2026-12-24T10:14:27.704094+00:00",
       "musicbrainz_id": "7d1f12d9-d6ea-4cf8-ab42-194a5963fac4",
       "canonical_name": "Lakes of Canada",
       "match_score": 100,
@@ -60489,14 +60432,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/3f18634595727b0e1d360e8a192108af/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:11:20.007477+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Lakes+of+Canada&limit=6"
+      "next_retry_at": "2026-12-27T10:14:27.704094+00:00",
+      "attempt_count": 27
     },
     "the-carpels": {
       "name": "The Carpels",
@@ -60871,12 +60813,12 @@
     "telefunka": {
       "name": "Telefunka",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:34.369836+00:00",
-      "checked_at": "2026-12-21T08:48:34.369836+00:00",
+      "profile_checked_at": "2026-12-24T10:14:29.179667+00:00",
+      "checked_at": "2026-12-24T10:14:29.179667+00:00",
       "musicbrainz_id": "a897b51c-282b-4ed0-924f-018ddc8e8d38",
       "canonical_name": "Telefunka",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {},
       "genre": "",
@@ -60889,8 +60831,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:34.369836+00:00",
-      "attempt_count": 26
+      "next_retry_at": "2026-12-27T10:14:29.179667+00:00",
+      "attempt_count": 27
     },
     "diablo-blvd": {
       "name": "Diablo Blvd.",
@@ -61643,13 +61585,13 @@
     },
     "the-raid": {
       "name": "The Raid",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:11:42.533719+00:00",
-      "checked_at": "2026-12-23T22:11:42.533719+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:31.188089+00:00",
+      "checked_at": "2026-12-24T10:14:31.188089+00:00",
       "musicbrainz_id": "be8a4a49-f0dd-49b6-a811-3dafd5d19b63",
-      "canonical_name": "The Raid",
+      "canonical_name": "the Raid.",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "http://the-raid.net/",
       "social": {
         "facebook": "",
@@ -61658,17 +61600,16 @@
       },
       "genre": "osare kei",
       "bio_en": "",
-      "image": "https://cdn-images.dzcdn.net/images/artist/c176c86f4d8553ca21548ea34f3f861f/1000x1000-000000-80-0-0.jpg",
+      "image": "https://cdn-images.dzcdn.net/images/artist/b30722f3fb143a3f3c788ed989832599/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:11:42.533719+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=the+Raid.&limit=6"
+      "next_retry_at": "2026-12-27T10:14:31.188089+00:00",
+      "attempt_count": 27
     },
     "ravens-in-paris": {
       "name": "ravens in paris",
@@ -62144,13 +62085,13 @@
     },
     "saint-pepsi": {
       "name": "Saint Pepsi",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:11:56.516834+00:00",
-      "checked_at": "2026-12-23T22:11:56.516834+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:34.181757+00:00",
+      "checked_at": "2026-12-24T10:14:34.181757+00:00",
       "musicbrainz_id": "f4b0e002-e40d-4ade-b3b0-61b9226f4d18",
-      "canonical_name": "SAINT PEPSI",
+      "canonical_name": "Saint Pepsi",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {},
       "genre": "vaporwave",
@@ -62158,14 +62099,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/388d58bd581cfecc1aaef8650fb7d4a9/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:11:56.516834+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=SAINT+PEPSI&limit=6"
+      "next_retry_at": "2026-12-27T10:14:34.181757+00:00",
+      "attempt_count": 27
     },
     "blunda": {
       "name": "Blunda",
@@ -62488,8 +62428,8 @@
     "mm": {
       "name": "MM",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:35.081255+00:00",
-      "checked_at": "2026-12-21T08:48:35.081255+00:00",
+      "profile_checked_at": "2026-12-24T10:14:35.040381+00:00",
+      "checked_at": "2026-12-24T10:14:35.040381+00:00",
       "musicbrainz_id": "8db71636-7442-4f9c-b210-b327bebee359",
       "canonical_name": "MM",
       "match_score": 100,
@@ -62506,14 +62446,14 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:35.081255+00:00",
-      "attempt_count": 26
+      "next_retry_at": "2026-12-27T10:14:35.040381+00:00",
+      "attempt_count": 27
     },
     "ng": {
       "name": "NG",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:12:09.536698+00:00",
-      "checked_at": "2026-12-23T22:12:09.536698+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:37.819130+00:00",
+      "checked_at": "2026-12-24T10:14:37.819130+00:00",
       "musicbrainz_id": "b62ad778-163f-4564-81ab-81e96d05196d",
       "canonical_name": "NG",
       "match_score": 92,
@@ -62525,14 +62465,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/452d0ec5d12b30d5c2c3331430670536/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:12:09.536698+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=NG&limit=6"
+      "next_retry_at": "2026-12-27T10:14:37.819130+00:00",
+      "attempt_count": 27
     },
     "sw": {
       "name": "SW",
@@ -62979,8 +62918,8 @@
     "dolphant": {
       "name": "Dolphant",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:38.219849+00:00",
-      "checked_at": "2026-12-21T08:48:38.219849+00:00",
+      "profile_checked_at": "2026-12-24T10:14:39.023613+00:00",
+      "checked_at": "2026-12-24T10:14:39.023613+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Dolphant",
       "match_score": 0,
@@ -62997,8 +62936,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:38.219849+00:00",
-      "attempt_count": 26
+      "next_retry_at": "2026-12-27T10:14:39.023613+00:00",
+      "attempt_count": 27
     },
     "kate-tempest": {
       "name": "Kate Tempest",
@@ -63233,8 +63172,8 @@
     "agesandages": {
       "name": "AgesandAges",
       "verified": false,
-      "profile_checked_at": "2026-12-10T04:16:32.199624+00:00",
-      "checked_at": "2026-12-10T04:16:32.199624+00:00",
+      "profile_checked_at": "2026-12-24T10:14:40.377914+00:00",
+      "checked_at": "2026-12-24T10:14:40.377914+00:00",
       "musicbrainz_id": "",
       "canonical_name": "AgesandAges",
       "match_score": 0,
@@ -63251,8 +63190,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:16:32.199624+00:00",
-      "attempt_count": 18
+      "next_retry_at": "2027-01-07T10:14:40.377914+00:00",
+      "attempt_count": 19
     },
     "millions": {
       "name": "Millions",
@@ -63736,9 +63675,9 @@
     },
     "halls": {
       "name": "Halls",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:13:02.315579+00:00",
-      "checked_at": "2026-12-23T22:13:02.315579+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:41.330956+00:00",
+      "checked_at": "2026-12-24T10:14:41.330956+00:00",
       "musicbrainz_id": "ca57dfc5-8338-48f7-9938-3fdbcfeada9b",
       "canonical_name": "Halls",
       "match_score": 100,
@@ -63754,14 +63693,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/70b5f00bde374dd647de20a29de9542d/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:13:02.315579+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Halls&limit=6"
+      "next_retry_at": "2026-12-27T10:14:41.330956+00:00",
+      "attempt_count": 27
     },
     "rayland-baxter": {
       "name": "Rayland Baxter",
@@ -63941,9 +63879,9 @@
     },
     "line-kasa": {
       "name": "Line Kasa",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:13:10.905419+00:00",
-      "checked_at": "2026-12-23T22:13:10.905419+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:42.813255+00:00",
+      "checked_at": "2026-12-24T10:14:42.813255+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Line Kasa",
       "match_score": 0,
@@ -63955,24 +63893,23 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/9131f140f5408599087f31649999c951/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:13:10.905419+00:00",
-      "attempt_count": 12,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Line+Kasa&limit=6"
+      "next_retry_at": "2026-12-27T10:14:42.813255+00:00",
+      "attempt_count": 13
     },
     "love-inks": {
       "name": "Love Inks",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:13:11.569713+00:00",
-      "checked_at": "2026-12-23T22:13:11.569713+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:44.253919+00:00",
+      "checked_at": "2026-12-24T10:14:44.253919+00:00",
       "musicbrainz_id": "7b86b54f-17bc-4082-8ded-b2f1b92f7606",
       "canonical_name": "Love Inks",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "http://loveinks.com/",
       "social": {
         "facebook": "https://www.facebook.com/loveinks",
@@ -63984,14 +63921,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/bcf17a71c5f1fd5dae953e52678ed2d6/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:13:11.569713+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Love+Inks&limit=6"
+      "next_retry_at": "2026-12-27T10:14:44.253919+00:00",
+      "attempt_count": 27
     },
     "morten-lohne": {
       "name": "Morten Lohne",
@@ -65369,13 +65305,13 @@
     },
     "the-woodlands": {
       "name": "The Woodlands",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:13:59.692794+00:00",
-      "checked_at": "2026-12-23T22:13:59.692794+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:47.051377+00:00",
+      "checked_at": "2026-12-24T10:14:47.051377+00:00",
       "musicbrainz_id": "95e4e4fd-2b29-424e-b39c-1f544f8b53bc",
       "canonical_name": "The Woodlands",
       "match_score": 100,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {
         "facebook": "https://www.facebook.com/thewoodlandsmusic",
@@ -65387,14 +65323,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/34e1fbe72fbd9427977373c8362332a0/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:13:59.692794+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=The+Woodlands&limit=6"
+      "next_retry_at": "2026-12-27T10:14:47.051377+00:00",
+      "attempt_count": 27
     },
     "akron": {
       "name": "Akron",
@@ -65554,13 +65489,13 @@
     },
     "ballet-school": {
       "name": "Ballet School",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:14:08.553314+00:00",
-      "checked_at": "2026-12-23T22:14:08.553314+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:48.059110+00:00",
+      "checked_at": "2026-12-24T10:14:48.059110+00:00",
       "musicbrainz_id": "4d7f9763-f947-4e85-a204-c13770c269db",
       "canonical_name": "Ballet School",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "http://www.balletschoolband.com/",
       "social": {
         "facebook": "https://www.facebook.com/balletschoolband",
@@ -65572,14 +65507,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/b5a8b0014cf0ad9be9b046f7516d5c29/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:14:08.553314+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Ballet+School&limit=6"
+      "next_retry_at": "2026-12-27T10:14:48.059110+00:00",
+      "attempt_count": 27
     },
     "get-a-life": {
       "name": "Get a Life",
@@ -65668,9 +65602,9 @@
     },
     "new-carnival": {
       "name": "New Carnival",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:14:14.210095+00:00",
-      "checked_at": "2026-12-23T22:14:14.210095+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:50.792607+00:00",
+      "checked_at": "2026-12-24T10:14:50.792607+00:00",
       "musicbrainz_id": "b26071e0-f457-4060-a6ba-cf1da2fcd846",
       "canonical_name": "New Carnival",
       "match_score": 100,
@@ -65686,14 +65620,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/5a72b61aedb98d841dc45a6e892bb6ef/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:14:14.210095+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=New+Carnival&limit=6"
+      "next_retry_at": "2026-12-27T10:14:50.792607+00:00",
+      "attempt_count": 27
     },
     "the-new-division-ft-keep-shelly-in-athens": {
       "name": "The New Division ft. Keep Shelly in Athens",
@@ -65722,9 +65655,9 @@
     },
     "gold-bears": {
       "name": "Gold-Bears",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:14:15.112747+00:00",
-      "checked_at": "2026-12-23T22:14:15.112747+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:51.976152+00:00",
+      "checked_at": "2026-12-24T10:14:51.976152+00:00",
       "musicbrainz_id": "d95cb9d2-61b2-4cdf-a100-36de0b90fdaa",
       "canonical_name": "Gold-Bears",
       "match_score": 100,
@@ -65740,14 +65673,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/579d9b907d157fc84f413728a175aecf/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:14:15.112747+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Gold-Bears&limit=6"
+      "next_retry_at": "2026-12-27T10:14:51.976152+00:00",
+      "attempt_count": 27
     },
     "the-northwest-man": {
       "name": "The Northwest Man",
@@ -65883,13 +65815,13 @@
     },
     "aan": {
       "name": "Aan",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:14:25.327671+00:00",
-      "checked_at": "2026-12-23T22:14:25.327671+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:53.145843+00:00",
+      "checked_at": "2026-12-24T10:14:53.145843+00:00",
       "musicbrainz_id": "f2d0e106-ee92-479e-a78d-db30ddeaf726",
       "canonical_name": "Aan",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {},
       "genre": "",
@@ -65897,14 +65829,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/46b67f6afa53177608417032d23442e0/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:14:25.327671+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Aan&limit=6"
+      "next_retry_at": "2026-12-27T10:14:53.145843+00:00",
+      "attempt_count": 27
     },
     "alpha-beta-fox": {
       "name": "Alpha Beta Fox",
@@ -66197,9 +66128,9 @@
     },
     "shimmering-stars": {
       "name": "Shimmering Stars",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:14:40.913734+00:00",
-      "checked_at": "2026-12-23T22:14:40.913734+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:55.741597+00:00",
+      "checked_at": "2026-12-24T10:14:55.741597+00:00",
       "musicbrainz_id": "1a7ea8da-93a6-44d6-b679-1c9154fa5bdd",
       "canonical_name": "Shimmering Stars",
       "match_score": 100,
@@ -66215,14 +66146,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/4ac77659df062896e07c66bb7417d7c7/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:14:40.913734+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Shimmering+Stars&limit=6"
+      "next_retry_at": "2026-12-27T10:14:55.741597+00:00",
+      "attempt_count": 27
     },
     "webelos": {
       "name": "webelos",
@@ -66350,13 +66280,13 @@
     },
     "internet-forever": {
       "name": "Internet Forever",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:14:49.280144+00:00",
-      "checked_at": "2026-12-23T22:14:49.280144+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:14:56.830887+00:00",
+      "checked_at": "2026-12-24T10:14:56.830887+00:00",
       "musicbrainz_id": "45e8edd0-e316-4413-839c-640f7a00e074",
       "canonical_name": "Internet Forever",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "http://www.internetforever.co.uk/",
       "social": {
         "facebook": "https://www.facebook.com/pages/Internet-Forever/136395863720",
@@ -66368,14 +66298,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/f3471bd717a9f54d4356e9cdbf9af7d3/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:14:49.280144+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Internet+Forever&limit=6"
+      "next_retry_at": "2026-12-27T10:14:56.830887+00:00",
+      "attempt_count": 27
     },
     "protocol-afro": {
       "name": "Protocol Afro",
@@ -66776,9 +66705,9 @@
     },
     "my-double-my-brother": {
       "name": "My Double, My Brother",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:15:08.517777+00:00",
-      "checked_at": "2026-12-23T22:15:08.517777+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:15:00.116061+00:00",
+      "checked_at": "2026-12-24T10:15:00.116061+00:00",
       "musicbrainz_id": "3c26d994-93d6-4372-acd4-445990488d7f",
       "canonical_name": "My Double, My Brother",
       "match_score": 100,
@@ -66790,14 +66719,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/63d102b4d4bcd40beb3c258ad8722777/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:15:08.517777+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=My+Double%2C+My+Brother&limit=6"
+      "next_retry_at": "2026-12-27T10:15:00.116061+00:00",
+      "attempt_count": 27
     },
     "petite-league": {
       "name": "Petite League",
@@ -67007,9 +66935,9 @@
     },
     "charity-children": {
       "name": "Charity Children",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:15:19.313543+00:00",
-      "checked_at": "2026-12-23T22:15:19.313543+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:15:01.043571+00:00",
+      "checked_at": "2026-12-24T10:15:01.043571+00:00",
       "musicbrainz_id": "37da5f65-a644-4dbc-8a41-80792cd20eb7",
       "canonical_name": "Charity Children",
       "match_score": 100,
@@ -67025,14 +66953,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/abac86eda7d00ce76347b24a2b296036/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:15:19.313543+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Charity+Children&limit=6"
+      "next_retry_at": "2026-12-27T10:15:01.043571+00:00",
+      "attempt_count": 27
     },
     "joyland": {
       "name": "Joyland",
@@ -67194,8 +67121,8 @@
     "wooly-the-mammoth": {
       "name": "Wooly & the Mammoth",
       "verified": false,
-      "profile_checked_at": "2026-12-10T04:16:36.410791+00:00",
-      "checked_at": "2026-12-10T04:16:36.410791+00:00",
+      "profile_checked_at": "2026-12-24T10:15:02.348583+00:00",
+      "checked_at": "2026-12-24T10:15:02.348583+00:00",
       "musicbrainz_id": "4c442759-e36a-414b-bfb8-5b354c30ccc6",
       "canonical_name": "Wooly & the Mammoth",
       "match_score": 100,
@@ -67217,8 +67144,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:16:36.410791+00:00",
-      "attempt_count": 11
+      "next_retry_at": "2027-01-07T10:15:02.348583+00:00",
+      "attempt_count": 12
     },
     "luke-lalonde": {
       "name": "Luke Lalonde",
@@ -67246,9 +67173,9 @@
     },
     "the-electric-sons": {
       "name": "The Electric Sons",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:15:30.629739+00:00",
-      "checked_at": "2026-12-23T22:15:30.629739+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:15:03.304749+00:00",
+      "checked_at": "2026-12-24T10:15:03.304749+00:00",
       "musicbrainz_id": "02990631-7911-4c14-a6d3-7260ec88aba0",
       "canonical_name": "The Electric Sons",
       "match_score": 100,
@@ -67264,14 +67191,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/d486452b01c2bd8f9c8166db53e5477f/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:15:30.629739+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=The+Electric+Sons&limit=6"
+      "next_retry_at": "2026-12-27T10:15:03.304749+00:00",
+      "attempt_count": 27
     },
     "bewilderbeast": {
       "name": "Bewilderbeast",
@@ -68183,9 +68109,9 @@
     },
     "stranger-in-the-alps": {
       "name": "Stranger in the Alps",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:16:03.722682+00:00",
-      "checked_at": "2026-12-23T22:16:03.722682+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:15:06.262477+00:00",
+      "checked_at": "2026-12-24T10:15:06.262477+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Stranger in the Alps",
       "match_score": 0,
@@ -68197,14 +68123,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/f559cb39033cb9106e4c34194d156d31/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:16:03.722682+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Stranger+in+the+Alps&limit=6"
+      "next_retry_at": "2026-12-27T10:15:06.262477+00:00",
+      "attempt_count": 27
     },
     "tamarron": {
       "name": "Tamarron",
@@ -68428,13 +68353,13 @@
     },
     "swim": {
       "name": "Swim",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:16:15.784300+00:00",
-      "checked_at": "2026-12-23T22:16:15.784300+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:15:07.540535+00:00",
+      "checked_at": "2026-12-24T10:15:07.540535+00:00",
       "musicbrainz_id": "ea8f4c9c-16ed-43b6-976c-fb1a89c398b9",
-      "canonical_name": "Swim",
+      "canonical_name": "SWIM",
       "match_score": 99,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {
         "facebook": "https://www.facebook.com/SWIM-114619083629139",
@@ -68443,17 +68368,16 @@
       },
       "genre": "",
       "bio_en": "",
-      "image": "https://cdn-images.dzcdn.net/images/artist/a953df8965b408f312a7e879e346e11d/1000x1000-000000-80-0-0.jpg",
+      "image": "https://cdn-images.dzcdn.net/images/artist/58941274c601af5460cf6f37500637fc/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:16:15.784300+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Swim&limit=6"
+      "next_retry_at": "2026-12-27T10:15:07.540535+00:00",
+      "attempt_count": 27
     },
     "catey-shaw": {
       "name": "Catey Shaw",
@@ -69107,9 +69031,9 @@
     },
     "delay-trees": {
       "name": "Delay Trees",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:16:46.013490+00:00",
-      "checked_at": "2026-12-23T22:16:46.013490+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:15:09.747280+00:00",
+      "checked_at": "2026-12-24T10:15:09.747280+00:00",
       "musicbrainz_id": "f11abcb9-c6e6-47a0-b95a-ae376bd79e1c",
       "canonical_name": "Delay Trees",
       "match_score": 100,
@@ -69125,14 +69049,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/1b1c017b14daaaf93a79bfcb0b095125/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:16:46.013490+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Delay+Trees&limit=6"
+      "next_retry_at": "2026-12-27T10:15:09.747280+00:00",
+      "attempt_count": 27
     },
     "sons-between-guns": {
       "name": "Sons Between Guns",
@@ -69414,9 +69337,9 @@
     },
     "the-luxembourg-signal": {
       "name": "The Luxembourg Signal",
-      "verified": false,
-      "profile_checked_at": "2026-12-23T22:17:02.118660+00:00",
-      "checked_at": "2026-12-23T22:17:02.118660+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:15:11.103717+00:00",
+      "checked_at": "2026-12-24T10:15:11.103717+00:00",
       "musicbrainz_id": "9c2b6266-adac-41bd-a317-10809bdde730",
       "canonical_name": "The Luxembourg Signal",
       "match_score": 100,
@@ -69432,14 +69355,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/2280790879bf4d2a4b750648afa9ac1d/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:17:02.118660+00:00",
-      "attempt_count": 26,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=The+Luxembourg+Signal&limit=6"
+      "next_retry_at": "2026-12-27T10:15:11.103717+00:00",
+      "attempt_count": 27
     },
     "031": {
       "name": "031",
@@ -69665,8 +69587,8 @@
     "022": {
       "name": "022",
       "verified": false,
-      "profile_checked_at": "2026-12-10T04:16:39.666875+00:00",
-      "checked_at": "2026-12-10T04:16:39.666875+00:00",
+      "profile_checked_at": "2026-12-24T10:15:14.028453+00:00",
+      "checked_at": "2026-12-24T10:15:14.028453+00:00",
       "musicbrainz_id": "970e86dd-ea10-4765-8f72-412c2e208b18",
       "canonical_name": "022",
       "match_score": 100,
@@ -69684,8 +69606,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:16:39.666875+00:00",
-      "attempt_count": 11
+      "next_retry_at": "2027-01-07T10:15:14.028453+00:00",
+      "attempt_count": 12
     },
     "024": {
       "name": "024",
@@ -69961,8 +69883,8 @@
     "016": {
       "name": "016",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:39.325033+00:00",
-      "checked_at": "2026-12-21T08:48:39.325033+00:00",
+      "profile_checked_at": "2026-12-24T10:15:14.771634+00:00",
+      "checked_at": "2026-12-24T10:15:14.771634+00:00",
       "musicbrainz_id": "",
       "canonical_name": "016",
       "match_score": 0,
@@ -69979,8 +69901,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:39.325033+00:00",
-      "attempt_count": 11
+      "next_retry_at": "2026-12-27T10:15:14.771634+00:00",
+      "attempt_count": 12
     },
     "019": {
       "name": "019",
@@ -90791,8 +90713,8 @@
     "hap": {
       "name": "Hap",
       "verified": false,
-      "profile_checked_at": "2026-12-10T04:25:51.530631+00:00",
-      "checked_at": "2026-12-10T04:25:51.530631+00:00",
+      "profile_checked_at": "2026-12-24T10:15:16.320898+00:00",
+      "checked_at": "2026-12-24T10:15:16.320898+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Hap",
       "match_score": 0,
@@ -90809,8 +90731,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:25:51.530631+00:00",
-      "attempt_count": 21
+      "next_retry_at": "2027-01-07T10:15:16.320898+00:00",
+      "attempt_count": 22
     },
     "jacuzzi-boys": {
       "name": "Jacuzzi Boys",
@@ -92033,8 +91955,8 @@
     "flash-lights": {
       "name": "Flash Lights",
       "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:41.325218+00:00",
-      "checked_at": "2026-12-21T08:48:41.325218+00:00",
+      "profile_checked_at": "2026-12-24T10:15:17.479410+00:00",
+      "checked_at": "2026-12-24T10:15:17.479410+00:00",
       "musicbrainz_id": "461dcd3f-ab26-4e20-bb16-67250c384a27",
       "canonical_name": "Flash Lights",
       "match_score": 100,
@@ -92051,8 +91973,8 @@
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:41.325218+00:00",
-      "attempt_count": 21
+      "next_retry_at": "2026-12-27T10:15:17.479410+00:00",
+      "attempt_count": 22
     },
     "plastique-noir": {
       "name": "Plastique Noir",
@@ -96195,8 +96117,8 @@
     "mining-boom": {
       "name": "MINING BOOM",
       "verified": false,
-      "profile_checked_at": "2026-12-10T04:28:55.139779+00:00",
-      "checked_at": "2026-12-10T04:28:55.139779+00:00",
+      "profile_checked_at": "2026-12-24T10:15:20.197193+00:00",
+      "checked_at": "2026-12-24T10:15:20.197193+00:00",
       "musicbrainz_id": "08f77975-4c1f-4c1a-a022-17c6c49482bb",
       "canonical_name": "MINING BOOM",
       "match_score": 100,
@@ -96218,8 +96140,8 @@
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:28:55.139779+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2027-01-07T10:15:20.197193+00:00",
+      "attempt_count": 15
     },
     "misfit-mod": {
       "name": "Misfit Mod",
@@ -104604,9 +104526,9 @@
     },
     "mvscles": {
       "name": "MVSCLES",
-      "verified": false,
-      "profile_checked_at": "2026-12-10T04:32:59.328008+00:00",
-      "checked_at": "2026-12-10T04:32:59.328008+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:15:21.584836+00:00",
+      "checked_at": "2026-12-24T10:15:21.584836+00:00",
       "musicbrainz_id": "a4c5f946-45e7-4899-887b-8a7c32501d33",
       "canonical_name": "MVSCLES",
       "match_score": 100,
@@ -104618,14 +104540,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:32:59.328008+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2026-12-27T10:15:21.584836+00:00",
+      "attempt_count": 15
     },
     "the-seamus": {
       "name": "The Seamus",
@@ -114097,28 +114019,27 @@
     },
     "y-y": {
       "name": "Y/Y",
-      "verified": false,
-      "profile_checked_at": "2026-12-10T04:36:05.069008+00:00",
-      "checked_at": "2026-12-10T04:36:05.069008+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:15:24.094648+00:00",
+      "checked_at": "2026-12-24T10:15:24.094648+00:00",
       "musicbrainz_id": "04fa9dc7-752b-4832-b952-0fb02bb73f59",
       "canonical_name": "Y/Y",
       "match_score": 92,
-      "verification_source": "MusicBrainz",
+      "verification_source": "Deezer exact artist match",
       "official_url": "",
       "social": {},
       "genre": "",
       "bio_en": "",
-      "image": "",
-      "image_source": "",
+      "image": "https://cdn-images.dzcdn.net/images/artist/570aa1f1fda0896470e1c3ec34ff55bf/1000x1000-000000-80-0-0.jpg",
+      "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
-        "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:36:05.069008+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2026-12-27T10:15:24.094648+00:00",
+      "attempt_count": 15
     },
     "silver-columns": {
       "name": "Silver Columns",
@@ -117091,9 +117012,9 @@
     },
     "leann-grimes": {
       "name": "Leann Grimes",
-      "verified": false,
-      "profile_checked_at": "2026-12-10T04:37:31.109229+00:00",
-      "checked_at": "2026-12-10T04:37:31.109229+00:00",
+      "verified": true,
+      "profile_checked_at": "2026-12-24T10:15:25.831204+00:00",
+      "checked_at": "2026-12-24T10:15:25.831204+00:00",
       "musicbrainz_id": "c1263528-c115-4182-87a9-edc5c1aab562",
       "canonical_name": "Leann Grimes",
       "match_score": 100,
@@ -117109,14 +117030,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "not_found",
-      "status": "not_found",
+      "profile_status": "partial",
+      "status": "partial",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-24T04:37:31.109229+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2026-12-27T10:15:25.831204+00:00",
+      "attempt_count": 15
     },
     "lets-whisper": {
       "name": "Let's Whisper",
@@ -126252,9 +126173,9 @@
     },
     "crawling-with-kings": {
       "name": "Crawling With Kings",
-      "verified": true,
-      "profile_checked_at": "2026-12-21T08:48:44.114737+00:00",
-      "checked_at": "2026-12-21T08:48:44.114737+00:00",
+      "verified": false,
+      "profile_checked_at": "2026-12-24T10:15:28.042715+00:00",
+      "checked_at": "2026-12-24T10:15:28.042715+00:00",
       "musicbrainz_id": "c3a20559-2bbb-450d-a295-2335fadf3696",
       "canonical_name": "Crawling With Kings",
       "match_score": 100,
@@ -126270,14 +126191,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "partial",
-      "status": "partial",
+      "profile_status": "not_found",
+      "status": "not_found",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-24T08:48:44.114737+00:00",
-      "attempt_count": 14
+      "next_retry_at": "2027-01-07T10:15:28.042715+00:00",
+      "attempt_count": 15
     },
     "fishlights": {
       "name": "Fishlights",
