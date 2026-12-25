@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T23:13:50.765600+00:00",
+  "generated_at": "2026-12-25T06:55:19.811307+00:00",
   "source_updates": {
-    "artists": "2026-12-24T23:13:43.837796Z",
-    "galleries": "2026-12-24T20:41:37.930772+00:00",
-    "album_art": "2026-12-24T21:30:45.489984+00:00"
+    "artists": "2026-12-25T06:55:13.755152Z",
+    "galleries": "2026-12-25T00:48:49.835361+00:00",
+    "album_art": "2026-12-25T01:47:22.795892+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-24T23:13:43.837796Z"
+      "merged_at": "2026-12-25T06:55:13.755152Z"
     }
   },
   "profile_enrichment": {
@@ -4749,6 +4749,41 @@
       "profile_complete": false
     },
     {
+      "name": "Thirteen Senses",
+      "slug": "thirteen-senses",
+      "plays": 32,
+      "first_played": "12 oct 2026",
+      "last_played": "24 dic 2026 · 22:46",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Dina Summer, Kalipo, Local Suicide",
       "slug": "dina-summer-kalipo-local-suicide",
       "plays": 31,
@@ -4779,41 +4814,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Thirteen Senses",
-      "slug": "thirteen-senses",
-      "plays": 31,
-      "first_played": "12 oct 2026",
-      "last_played": "20 dic 2026 · 10:43",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5469,6 +5469,79 @@
       "profile_complete": false
     },
     {
+      "name": "Bye Parula",
+      "slug": "bye-parula",
+      "plays": 26,
+      "first_played": "19 sep 2026",
+      "last_played": "24 dic 2026 · 20:40",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Eyedress/Cuco",
+      "slug": "eyedress-cuco",
+      "plays": 26,
+      "first_played": "4 mar 2025",
+      "last_played": "24 dic 2026 · 21:07",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Iron & Wine/Fiona Apple",
       "slug": "iron-wine-fiona-apple",
       "plays": 26,
@@ -5651,41 +5724,6 @@
       "profile_complete": false
     },
     {
-      "name": "Bye Parula",
-      "slug": "bye-parula",
-      "plays": 25,
-      "first_played": "19 sep 2026",
-      "last_played": "23 dic 2026 · 12:22",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "De Vito",
       "slug": "de-vito",
       "plays": 25,
@@ -5760,27 +5798,24 @@
       "profile_complete": false
     },
     {
-      "name": "Eyedress/Cuco",
-      "slug": "eyedress-cuco",
+      "name": "Internet Cafe",
+      "slug": "internet-cafe",
       "plays": 25,
-      "first_played": "4 mar 2025",
-      "last_played": "20 dic 2026 · 17:46",
-      "catalog_status": "wp_draft",
+      "first_played": "19 sep 2026",
+      "last_played": "24 dic 2026 · 20:50",
+      "catalog_status": "live_only",
       "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
         "yesstreaming_live"
       ],
       "tracks": 2,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
       "bio_source": "",
-      "gallery_checked": true,
+      "gallery_checked": false,
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
@@ -5790,7 +5825,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "not_found",
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5865,6 +5900,41 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Opus Kink, The New Eves",
+      "slug": "opus-kink-the-new-eves",
+      "plays": 25,
+      "first_played": "20 sep 2026",
+      "last_played": "24 dic 2026 · 22:49",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6019,41 +6089,6 @@
       "profile_complete": false
     },
     {
-      "name": "Internet Cafe",
-      "slug": "internet-cafe",
-      "plays": 24,
-      "first_played": "19 sep 2026",
-      "last_played": "18 dic 2026 · 19:27",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Modern Woman",
       "slug": "modern-woman",
       "plays": 24,
@@ -6165,41 +6200,6 @@
       "plays": 24,
       "first_played": "4 oct 2026",
       "last_played": "24 dic 2026 · 06:44",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Opus Kink, The New Eves",
-      "slug": "opus-kink-the-new-eves",
-      "plays": 24,
-      "first_played": "20 sep 2026",
-      "last_played": "23 dic 2026 · 10:17",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -6693,6 +6693,41 @@
       "profile_complete": false
     },
     {
+      "name": "wing!",
+      "slug": "wing",
+      "plays": 23,
+      "first_played": "19 sep 2026",
+      "last_played": "25 dic 2026 · 00:54",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Bullion/Carly Rae Jepsen",
       "slug": "bullion-carly-rae-jepsen",
       "plays": 22,
@@ -7008,41 +7043,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "wing!",
-      "slug": "wing",
-      "plays": 22,
-      "first_played": "19 sep 2026",
-      "last_played": "13 dic 2026 · 23:48",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
