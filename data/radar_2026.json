@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-24T22:52:55.968805+00:00",
-  "scan_cursor": 5572,
+  "updated_at": "2026-12-25T05:58:46.396359+00:00",
+  "scan_cursor": 5632,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -3639,6 +3639,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/85ad909d-7765-47d4-ad08-e5702633ed73"
       },
       "discovered_at": "2026-12-08T01:58:25.171560+00:00"
+    },
+    {
+      "id": "mb:0d7d8661-c07f-4f22-8079-4f3a76b1c248",
+      "artist": "Nadja",
+      "title": "δρόνια",
+      "original_release_date": "2026-12-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:tag:shoegaze"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0d7d8661-c07f-4f22-8079-4f3a76b1c248"
+      },
+      "discovered_at": "2026-12-25T05:58:41.717354+00:00"
     },
     {
       "id": "mb:1c304ded-56b4-494f-b45c-fdd5b71f858e",
@@ -21638,6 +21660,160 @@
       "discovered_at": "2026-12-17T22:02:54.268588+00:00"
     },
     {
+      "id": "mb:398c3b7e-954b-45a3-9b96-20b418ececd9",
+      "artist": "Katie Gregson-MacLeod",
+      "title": "The Big Lie",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/398c3b7e-954b-45a3-9b96-20b418ececd9"
+      },
+      "discovered_at": "2026-12-25T05:58:29.736026+00:00"
+    },
+    {
+      "id": "mb:fbe4816e-5854-49be-a815-c8b9b8e6f65e",
+      "artist": "Katie Gregson-MacLeod",
+      "title": "Second Hand",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/fbe4816e-5854-49be-a815-c8b9b8e6f65e"
+      },
+      "discovered_at": "2026-12-25T05:58:29.736061+00:00"
+    },
+    {
+      "id": "mb:8de8cda3-cbce-4853-ab9a-b40f4b867a41",
+      "artist": "Katie Gregson-MacLeod",
+      "title": "Same Eyes",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8de8cda3-cbce-4853-ab9a-b40f4b867a41"
+      },
+      "discovered_at": "2026-12-25T05:58:29.736040+00:00"
+    },
+    {
+      "id": "mb:64f5c108-41e8-4410-bf8d-b203359e3eb0",
+      "artist": "Katie Gregson-MacLeod",
+      "title": "How Were You to Know?",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/64f5c108-41e8-4410-bf8d-b203359e3eb0"
+      },
+      "discovered_at": "2026-12-25T05:58:29.736097+00:00"
+    },
+    {
+      "id": "mb:22b1c137-127c-4a1c-8e37-a57e26305442",
+      "artist": "Katie Gregson-MacLeod",
+      "title": "Daughter",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/22b1c137-127c-4a1c-8e37-a57e26305442"
+      },
+      "discovered_at": "2026-12-25T05:58:29.736108+00:00"
+    },
+    {
+      "id": "mb:d4313dcd-a3db-44ea-b54c-1aa30bc1db65",
+      "artist": "Katie Gregson-MacLeod",
+      "title": "Chicago",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d4313dcd-a3db-44ea-b54c-1aa30bc1db65"
+      },
+      "discovered_at": "2026-12-25T05:58:29.736051+00:00"
+    },
+    {
+      "id": "mb:6220aa65-88dc-4787-820d-332a8e53c5c6",
+      "artist": "Katie Gregson-MacLeod",
+      "title": "196",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6220aa65-88dc-4787-820d-332a8e53c5c6"
+      },
+      "discovered_at": "2026-12-25T05:58:29.735992+00:00"
+    },
+    {
       "id": "mb:c8c797b6-93d8-4160-ba4e-5231c8859d8a",
       "artist": "Karl Mattar",
       "title": "Perpetual Rain",
@@ -25970,6 +26146,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/888aa8bf-2f97-44ca-b941-0b5868eb493e"
       },
       "discovered_at": "2026-12-07T08:05:28.330123+00:00"
+    },
+    {
+      "id": "mb:70800d4e-6a03-4e54-9ad3-abbd86a40b4d",
+      "artist": "Katie Gregson-MacLeod",
+      "title": "Roadkill",
+      "original_release_date": "2026-11-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/70800d4e-6a03-4e54-9ad3-abbd86a40b4d"
+      },
+      "discovered_at": "2026-12-25T05:58:29.736154+00:00"
     },
     {
       "id": "mb:b1c2ffc7-1e98-43d2-a619-6ca996812f62",
@@ -41944,6 +42142,28 @@
       "discovered_at": "2026-11-21T19:14:35.311432+00:00"
     },
     {
+      "id": "mb:696986c6-f31b-42c4-bbd4-cdd0031a73d3",
+      "artist": "K.Flay",
+      "title": "Blood Cells",
+      "original_release_date": "2026-10-23",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/696986c6-f31b-42c4-bbd4-cdd0031a73d3"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688590+00:00"
+    },
+    {
       "id": "mb:ee3110f2-0ce5-41eb-9a8c-68d45d328c7d",
       "artist": "John Mayer",
       "title": "Tom and Jerry",
@@ -55463,6 +55683,28 @@
       "discovered_at": "2026-11-19T07:23:37.175024+00:00"
     },
     {
+      "id": "mb:fdb9eff3-4232-43c0-ac68-896cde91448e",
+      "artist": "Levity & K.Flay",
+      "title": "Slipping Away",
+      "original_release_date": "2026-10-14",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/fdb9eff3-4232-43c0-ac68-896cde91448e"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688683+00:00"
+    },
+    {
       "id": "mb:ea0a3ff0-3c24-448b-a8e0-9d4f92393d6f",
       "artist": "Katie Gregson-MacLeod",
       "title": "Sometimes",
@@ -55483,72 +55725,6 @@
         "musicbrainz": "https://musicbrainz.org/recording/ea0a3ff0-3c24-448b-a8e0-9d4f92393d6f"
       },
       "discovered_at": "2026-10-25T11:26:49.879923+00:00"
-    },
-    {
-      "id": "mb:f8dec7ac-87fc-46b0-b254-0a25f1ee992b",
-      "artist": "Katie Gregson-MacLeod",
-      "title": "Nothing Really Changes",
-      "original_release_date": "2026-10-14",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "released",
-      "download_status": "pending",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/f8dec7ac-87fc-46b0-b254-0a25f1ee992b"
-      },
-      "discovered_at": "2026-10-25T11:26:49.879895+00:00"
-    },
-    {
-      "id": "mb:e8f839e6-8cb1-45f1-83eb-4179ac897847",
-      "artist": "Katie Gregson-MacLeod",
-      "title": "I Don't Think of Kissing You",
-      "original_release_date": "2026-10-14",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "released",
-      "download_status": "pending",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/e8f839e6-8cb1-45f1-83eb-4179ac897847"
-      },
-      "discovered_at": "2026-10-25T11:26:49.879951+00:00"
-    },
-    {
-      "id": "mb:c38f5a41-53a0-4d0a-a690-0b3be5c85317",
-      "artist": "Katie Gregson-MacLeod",
-      "title": "Good Guess",
-      "original_release_date": "2026-10-14",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "released",
-      "download_status": "pending",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/c38f5a41-53a0-4d0a-a690-0b3be5c85317"
-      },
-      "discovered_at": "2026-10-25T11:26:49.879936+00:00"
     },
     {
       "id": "mb:2bcfb017-b8e1-406a-a1b3-7ec1d3bb6874",
@@ -118872,6 +119048,28 @@
       "discovered_at": "2026-10-03T21:14:15.150467+00:00"
     },
     {
+      "id": "mb:c38f5a41-53a0-4d0a-a690-0b3be5c85317",
+      "artist": "Katie Gregson-MacLeod",
+      "title": "Good Guess",
+      "original_release_date": "2026-09-09",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c38f5a41-53a0-4d0a-a690-0b3be5c85317"
+      },
+      "discovered_at": "2026-10-25T11:26:49.879936+00:00"
+    },
+    {
       "id": "mb:ef1841e6-2a6b-4f47-a6a6-1fec7a724103",
       "artist": "Jere Klein, Justin Quiles & Adan La Amenaza",
       "title": "ICE",
@@ -124396,6 +124594,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/f4d21040-c8cb-409d-b0a7-6e0070bb707f"
       },
       "discovered_at": "2026-09-25T21:30:56.051601+00:00"
+    },
+    {
+      "id": "mb:69e5f675-d0d6-4613-8cb4-6a41478d4288",
+      "artist": "K.Flay",
+      "title": "Ants",
+      "original_release_date": "2026-09-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/69e5f675-d0d6-4613-8cb4-6a41478d4288"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688544+00:00"
     },
     {
       "id": "mb:954f207d-e67e-4a88-b099-4d2d4b7d5c5a",
@@ -167081,6 +167301,50 @@
       "discovered_at": "2026-09-29T05:43:33.855311+00:00"
     },
     {
+      "id": "mb:274429fa-8ad6-464a-a502-3bc0cd9dfb5f",
+      "artist": "Kevin Walkman & Justus Bennetts",
+      "title": "its complicated :(",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/274429fa-8ad6-464a-a502-3bc0cd9dfb5f"
+      },
+      "discovered_at": "2026-12-25T05:58:35.313799+00:00"
+    },
+    {
+      "id": "mb:7c7e3964-3166-405f-969a-083ec7491542",
+      "artist": "Kevin Walkman",
+      "title": "will someone hang out with me?",
+      "original_release_date": "2026-08-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7c7e3964-3166-405f-969a-083ec7491542"
+      },
+      "discovered_at": "2026-12-25T05:58:35.313748+00:00"
+    },
+    {
       "id": "mb:0d3729f8-aa5d-4168-a82a-c033cc3a15e4",
       "artist": "Kate Boy",
       "title": "Still",
@@ -171039,6 +171303,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/16a944c4-732e-495b-8f28-5cb2248ee050"
       },
       "discovered_at": "2026-10-21T17:11:36.621139+00:00"
+    },
+    {
+      "id": "mb:f8dec7ac-87fc-46b0-b254-0a25f1ee992b",
+      "artist": "Katie Gregson-MacLeod",
+      "title": "Nothing Really Changes",
+      "original_release_date": "2026-08-12",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f8dec7ac-87fc-46b0-b254-0a25f1ee992b"
+      },
+      "discovered_at": "2026-10-25T11:26:49.879895+00:00"
     },
     {
       "id": "mb:3086c8c9-b4db-4dec-961a-99f05c8ccce1",
@@ -271283,6 +271569,28 @@
       "discovered_at": "2026-10-15T21:22:26.929432+00:00"
     },
     {
+      "id": "mb:e8f839e6-8cb1-45f1-83eb-4179ac897847",
+      "artist": "Katie Gregson-MacLeod",
+      "title": "I Don't Think of Kissing You",
+      "original_release_date": "2026-06-16",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e8f839e6-8cb1-45f1-83eb-4179ac897847"
+      },
+      "discovered_at": "2026-10-25T11:26:49.879951+00:00"
+    },
+    {
       "id": "mb:3b3c9264-1023-4d80-93e5-3e042941226b",
       "artist": "Johnny Marr",
       "title": "Spin",
@@ -272381,6 +272689,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/22c45625-8191-40bb-8b4c-93362ba63e80"
       },
       "discovered_at": "2026-09-27T21:21:30.207795+00:00"
+    },
+    {
+      "id": "mb:45510078-8678-4382-9252-2d82cc3c77ce",
+      "artist": "Crashout",
+      "title": "Tweakin'",
+      "original_release_date": "2026-06-14",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:tag:indie rock"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/45510078-8678-4382-9252-2d82cc3c77ce"
+      },
+      "discovered_at": "2026-12-25T05:58:37.638685+00:00"
     },
     {
       "id": "mb:bedbd376-1284-4b7b-ac1a-759f7faa00a9",
@@ -345540,6 +345870,160 @@
       "discovered_at": "2026-11-03T00:58:02.285534+00:00"
     },
     {
+      "id": "mb:1afe02f4-f43d-4925-9297-008f75f4f9bf",
+      "artist": "2XT & K.Flay",
+      "title": "Y HESITATE",
+      "original_release_date": "2026-05-15",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1afe02f4-f43d-4925-9297-008f75f4f9bf"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688606+00:00"
+    },
+    {
+      "id": "mb:0b4c4330-c29b-4059-b2eb-b2e18e8a8004",
+      "artist": "2XT & K.Flay",
+      "title": "UP",
+      "original_release_date": "2026-05-15",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0b4c4330-c29b-4059-b2eb-b2e18e8a8004"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688650+00:00"
+    },
+    {
+      "id": "mb:0040b077-ee48-46f1-a2fb-303b0a8985e4",
+      "artist": "2XT & K.Flay",
+      "title": "TOYOTA",
+      "original_release_date": "2026-05-15",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0040b077-ee48-46f1-a2fb-303b0a8985e4"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688714+00:00"
+    },
+    {
+      "id": "mb:462ac20f-259a-4cce-b18d-eaf1fbd1b9fa",
+      "artist": "2XT & K.Flay",
+      "title": "PEOPLE OUTSIDE",
+      "original_release_date": "2026-05-15",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/462ac20f-259a-4cce-b18d-eaf1fbd1b9fa"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688704+00:00"
+    },
+    {
+      "id": "mb:07e76b1a-4180-434e-af56-7a47ab57811b",
+      "artist": "2XT & K.Flay",
+      "title": "PAINKILL",
+      "original_release_date": "2026-05-15",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/07e76b1a-4180-434e-af56-7a47ab57811b"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688693+00:00"
+    },
+    {
+      "id": "mb:0e411416-ead3-4557-b9cf-f36d9d747b2b",
+      "artist": "2XT & K.Flay",
+      "title": "CHAIN BETWEEN US",
+      "original_release_date": "2026-05-15",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/0e411416-ead3-4557-b9cf-f36d9d747b2b"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688618+00:00"
+    },
+    {
+      "id": "mb:2ab4b6fb-923f-4106-8e64-034d3b23bc6c",
+      "artist": "2XT & K.Flay",
+      "title": "# ON ME",
+      "original_release_date": "2026-05-15",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2ab4b6fb-923f-4106-8e64-034d3b23bc6c"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688724+00:00"
+    },
+    {
       "id": "mb:37d5e50c-7d2e-4c89-be44-171200bd8c3c",
       "artist": "twen express",
       "title": "Ode To December",
@@ -347650,6 +348134,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/d91ece5c-28ee-4e16-be53-3744e1ab9f6b"
       },
       "discovered_at": "2026-10-09T22:37:41.311451+00:00"
+    },
+    {
+      "id": "mb:2db2699d-f004-4531-aad6-34aaaedf85b7",
+      "artist": "2XT & K.Flay",
+      "title": "RINGING IN MY HEAD",
+      "original_release_date": "2026-05-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2db2699d-f004-4531-aad6-34aaaedf85b7"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688661+00:00"
     },
     {
       "id": "mb:97469091-780a-4df9-b082-355491fe0063",
@@ -429274,6 +429780,28 @@
       "discovered_at": "2026-10-20T21:37:35.250355+00:00"
     },
     {
+      "id": "mb:ff45dab8-5043-4da4-a30d-bf7636cbe8a2",
+      "artist": "2XT & K.Flay",
+      "title": "ALL IN",
+      "original_release_date": "2026-04-08",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ff45dab8-5043-4da4-a30d-bf7636cbe8a2"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688640+00:00"
+    },
+    {
       "id": "mb:0af8fb7e-2f50-4710-aca4-7f39feb8d5e8",
       "artist": "Travis Savoie",
       "title": "Svalich Woods",
@@ -497149,6 +497677,28 @@
       "discovered_at": "2026-10-25T11:26:58.441291+00:00"
     },
     {
+      "id": "mb:44b003c9-14c1-49be-aede-efc9b1a0af60",
+      "artist": "Kevin Walkman",
+      "title": "Billy Doesn't Want U",
+      "original_release_date": "2026-03-06",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/44b003c9-14c1-49be-aede-efc9b1a0af60"
+      },
+      "discovered_at": "2026-12-25T05:58:35.313781+00:00"
+    },
+    {
       "id": "mb:cfb5d874-3f21-419e-81df-2fd278bd15a8",
       "artist": "Katherine Priddy & TORRES",
       "title": "Madeleine",
@@ -503244,6 +503794,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/9664b763-2b1c-499f-9d92-020bd64e7324"
       },
       "discovered_at": "2026-10-01T05:52:05.419306+00:00"
+    },
+    {
+      "id": "mb:8e740124-ec27-490b-bc11-7d6eca42d0d5",
+      "artist": "Farveblind & K.Flay",
+      "title": "Things",
+      "original_release_date": "2026-03-04",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8e740124-ec27-490b-bc11-7d6eca42d0d5"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688672+00:00"
     },
     {
       "id": "mb:7418b251-be88-4376-8a33-1b0340fea7c9",
@@ -522430,6 +523002,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/4a464c20-7f6b-463a-a237-5035a19cc5d9"
       },
       "discovered_at": "2026-10-20T11:34:15.318366+00:00"
+    },
+    {
+      "id": "mb:f0f2271c-49db-4709-8338-b973ef597139",
+      "artist": "2XT & K.Flay",
+      "title": "ANGEL",
+      "original_release_date": "2026-02-25",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f0f2271c-49db-4709-8338-b973ef597139"
+      },
+      "discovered_at": "2026-12-25T05:58:25.688630+00:00"
     },
     {
       "id": "mb:042cfca6-e16f-45b4-b229-504f78b495f7",
@@ -630472,15 +631066,15 @@
     }
   ],
   "stats": {
-    "total": 28651,
-    "released": 28650,
+    "total": 28678,
+    "released": 28677,
     "upcoming": 1,
-    "pending": 15674,
+    "pending": 15686,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 12976,
+    "review_queue": 12991,
     "discarded": 0,
-    "louder_yes": 15675,
-    "review": 12976
+    "louder_yes": 15687,
+    "review": 12991
   }
 }
