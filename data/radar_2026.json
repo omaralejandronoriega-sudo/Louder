@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-25T22:53:14.905167+00:00",
-  "scan_cursor": 5752,
+  "updated_at": "2026-12-26T05:52:13.192001+00:00",
+  "scan_cursor": 5812,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -10,6 +10,50 @@
     "reject_pre_2026_originals": true
   },
   "tracks": [
+    {
+      "id": "mb:10eb32a4-1b08-45cd-8c07-7d795b09f023",
+      "artist": "Local Natives",
+      "title": "Lydon",
+      "original_release_date": "2026-12-26",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/10eb32a4-1b08-45cd-8c07-7d795b09f023"
+      },
+      "discovered_at": "2026-11-10T19:43:30.633566+00:00"
+    },
+    {
+      "id": "mb:88103992-4b9b-4c11-a957-4ac240dc1e74",
+      "artist": "Sam Gellaitry",
+      "title": "\\\\\\\\ Long Distance \\\\\\\\ JBarr Remix \\\\\\\\",
+      "original_release_date": "2026-12-23",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/88103992-4b9b-4c11-a957-4ac240dc1e74"
+      },
+      "discovered_at": "2026-12-26T05:51:38.946740+00:00"
+    },
     {
       "id": "mb:c091667a-145f-41c8-b1ce-eb8cbd4a93fe",
       "artist": "Yulatraktors",
@@ -75,6 +119,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/2ef2c52b-da50-43ad-b74b-7d2b452a6210"
       },
       "discovered_at": "2026-12-22T00:32:45.746649+00:00"
+    },
+    {
+      "id": "mb:c415fb8a-b3de-4da0-928d-c752030ea63c",
+      "artist": "Vanessa Paradis",
+      "title": "Be My Baby",
+      "original_release_date": "2026-12-18",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c415fb8a-b3de-4da0-928d-c752030ea63c"
+      },
+      "discovered_at": "2026-12-26T05:50:46.821326+00:00"
     },
     {
       "id": "mb:94e47c5c-375e-44af-9d81-00c397f8b14b",
@@ -10836,6 +10902,314 @@
       "discovered_at": "2026-12-03T07:14:47.159529+00:00"
     },
     {
+      "id": "mb:ad3164d7-32e0-4e18-8f89-0a4b2136328d",
+      "artist": "Search Results",
+      "title": "The World Is Over",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/ad3164d7-32e0-4e18-8f89-0a4b2136328d"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823109+00:00"
+    },
+    {
+      "id": "mb:9a81611d-34d9-4a64-a8d7-d7cd608efb06",
+      "artist": "Search Results",
+      "title": "The Movie “Click”",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/9a81611d-34d9-4a64-a8d7-d7cd608efb06"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823137+00:00"
+    },
+    {
+      "id": "mb:8a11c103-26fc-4b5f-ab99-3b9d761ef16a",
+      "artist": "Search Results",
+      "title": "The Death of All My Crane Flies",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8a11c103-26fc-4b5f-ab99-3b9d761ef16a"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823022+00:00"
+    },
+    {
+      "id": "mb:5498d102-aa44-461b-992b-b41b1a85d07e",
+      "artist": "Search Results",
+      "title": "Secret Bench in the Bardo",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5498d102-aa44-461b-992b-b41b1a85d07e"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823053+00:00"
+    },
+    {
+      "id": "mb:1cde503d-816d-40ad-a53f-90c1663da05b",
+      "artist": "Search Results",
+      "title": "Participating Heavyweight",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/1cde503d-816d-40ad-a53f-90c1663da05b"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823172+00:00"
+    },
+    {
+      "id": "mb:89053f83-5034-476f-890d-98287ed20af8",
+      "artist": "Search Results",
+      "title": "Little Chips",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/89053f83-5034-476f-890d-98287ed20af8"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823121+00:00"
+    },
+    {
+      "id": "mb:5451610b-d283-4110-8f7d-ed65a3dc3132",
+      "artist": "Search Results",
+      "title": "Is It Alright If I’m Fun",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5451610b-d283-4110-8f7d-ed65a3dc3132"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823097+00:00"
+    },
+    {
+      "id": "mb:e63adfc8-8604-4f36-8e70-f548ee46830d",
+      "artist": "Search Results",
+      "title": "General Cargo",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/e63adfc8-8604-4f36-8e70-f548ee46830d"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823149+00:00"
+    },
+    {
+      "id": "mb:7ea54a13-a24f-412a-a9b5-b91df2b747e5",
+      "artist": "Search Results",
+      "title": "Excruciating Heights",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7ea54a13-a24f-412a-a9b5-b91df2b747e5"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823038+00:00"
+    },
+    {
+      "id": "mb:8c9a7804-819a-464a-b5e4-733725229b54",
+      "artist": "Search Results",
+      "title": "Down From There",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8c9a7804-819a-464a-b5e4-733725229b54"
+      },
+      "discovered_at": "2026-12-26T05:51:53.822985+00:00"
+    },
+    {
+      "id": "mb:d531bac5-9993-4f3c-8609-77c1694876ce",
+      "artist": "Search Results",
+      "title": "David Holiday",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/d531bac5-9993-4f3c-8609-77c1694876ce"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823183+00:00"
+    },
+    {
+      "id": "mb:96595251-777a-4866-87c8-940481094668",
+      "artist": "Search Results",
+      "title": "Damascus Goat",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/96595251-777a-4866-87c8-940481094668"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823159+00:00"
+    },
+    {
+      "id": "mb:61395530-6306-4177-aaa8-af78aafb2b57",
+      "artist": "Search Results",
+      "title": "Cookie Boy",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/61395530-6306-4177-aaa8-af78aafb2b57"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823075+00:00"
+    },
+    {
+      "id": "mb:688a6384-f54d-475c-adef-1c6c3f011fe8",
+      "artist": "Search Results",
+      "title": "Cake Array",
+      "original_release_date": "2026-11-14",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/688a6384-f54d-475c-adef-1c6c3f011fe8"
+      },
+      "discovered_at": "2026-12-26T05:51:53.823064+00:00"
+    },
+    {
       "id": "mb:bd09e138-dc0c-4a9d-9b0d-ffd2be13c43e",
       "artist": "Oh Wonder",
       "title": "This Christmas",
@@ -12596,6 +12970,28 @@
       "discovered_at": "2026-12-03T07:15:33.233444+00:00"
     },
     {
+      "id": "mb:af7473ac-e827-415d-a29d-9620158f552e",
+      "artist": "Picture This",
+      "title": "Aisling",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/af7473ac-e827-415d-a29d-9620158f552e"
+      },
+      "discovered_at": "2026-12-26T05:50:54.910729+00:00"
+    },
+    {
       "id": "mb:351b8ee0-2df9-43b6-a256-e6bd5172e3cc",
       "artist": "Orbital Ensemble",
       "title": "Landro",
@@ -14354,6 +14750,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/3bb93a99-7fb5-42ba-b55c-a7e18e9b377d"
       },
       "discovered_at": "2026-12-24T13:51:32.017987+00:00"
+    },
+    {
+      "id": "mb:6488acde-ef61-423f-af0e-b2f73e1148ad",
+      "artist": "DJ HEARTSTRING & Sam Gellaitry",
+      "title": "So Many Things to Say",
+      "original_release_date": "2026-11-13",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/6488acde-ef61-423f-af0e-b2f73e1148ad"
+      },
+      "discovered_at": "2026-12-26T05:51:38.946821+00:00"
     },
     {
       "id": "mb:650ccb33-e306-47a4-8945-1ac356676a19",
@@ -19414,6 +19832,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/d1a1e3a8-881d-422c-a5d4-4dd61732c4a7"
       },
       "discovered_at": "2026-09-27T05:18:13.216272+00:00"
+    },
+    {
+      "id": "mb:067495ce-ed7e-435a-ab24-a787abb10543",
+      "artist": "Rival Consoles & Max Cooper",
+      "title": "AO",
+      "original_release_date": "2026-11-06",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/067495ce-ed7e-435a-ab24-a787abb10543"
+      },
+      "discovered_at": "2026-12-26T05:51:24.757400+00:00"
     },
     {
       "id": "mb:287522fd-edd4-4089-a2a1-b6465a7e1ee5",
@@ -26168,6 +26608,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/fd8d29ba-6753-4885-a346-a5b6bbf212d6"
       },
       "discovered_at": "2026-09-27T05:18:13.216316+00:00"
+    },
+    {
+      "id": "mb:8b91d3cd-c584-45a4-b31b-190573ead64f",
+      "artist": "Quivers",
+      "title": "Bottle the Nervous",
+      "original_release_date": "2026-11-04",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8b91d3cd-c584-45a4-b31b-190573ead64f"
+      },
+      "discovered_at": "2026-12-26T05:51:15.094508+00:00"
     },
     {
       "id": "mb:679ead48-1794-4a74-ad56-a2d269ecadf6",
@@ -34792,6 +35254,138 @@
         "musicbrainz": "https://musicbrainz.org/recording/e8defb02-89e3-47c8-95dd-878b250020f3"
       },
       "discovered_at": "2026-11-04T19:44:26.640928+00:00"
+    },
+    {
+      "id": "mb:f2cd0241-f063-441f-8183-90e2ac99957e",
+      "artist": "quannnic",
+      "title": "Nothing Trail",
+      "original_release_date": "2026-10-29",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/f2cd0241-f063-441f-8183-90e2ac99957e"
+      },
+      "discovered_at": "2026-12-26T05:51:13.079980+00:00"
+    },
+    {
+      "id": "mb:85c9dd22-2290-4f27-9905-59006a25b7e0",
+      "artist": "quannnic",
+      "title": "Korg",
+      "original_release_date": "2026-10-29",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/85c9dd22-2290-4f27-9905-59006a25b7e0"
+      },
+      "discovered_at": "2026-12-26T05:51:13.080010+00:00"
+    },
+    {
+      "id": "mb:744ce04c-cf1a-4ead-ad61-72678806a0b1",
+      "artist": "quannnic",
+      "title": "Dot",
+      "original_release_date": "2026-10-29",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/744ce04c-cf1a-4ead-ad61-72678806a0b1"
+      },
+      "discovered_at": "2026-12-26T05:51:13.080000+00:00"
+    },
+    {
+      "id": "mb:c4bf346a-7a27-4bb8-8560-e4c5633e402f",
+      "artist": "quannnic",
+      "title": "Dart Routine",
+      "original_release_date": "2026-10-29",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c4bf346a-7a27-4bb8-8560-e4c5633e402f"
+      },
+      "discovered_at": "2026-12-26T05:51:13.079900+00:00"
+    },
+    {
+      "id": "mb:384e52d2-0256-4fa1-9440-7029f0199535",
+      "artist": "quannnic",
+      "title": "Clipped",
+      "original_release_date": "2026-10-29",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/384e52d2-0256-4fa1-9440-7029f0199535"
+      },
+      "discovered_at": "2026-12-26T05:51:13.079991+00:00"
+    },
+    {
+      "id": "mb:2608750a-f205-43bf-83f2-cb4dbf5150f6",
+      "artist": "quannnic",
+      "title": "A silum",
+      "original_release_date": "2026-10-29",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/2608750a-f205-43bf-83f2-cb4dbf5150f6"
+      },
+      "discovered_at": "2026-12-26T05:51:13.079962+00:00"
     },
     {
       "id": "mb:e6419975-42e4-4990-92b7-8a51bca785e2",
@@ -274429,6 +275023,116 @@
       "discovered_at": "2026-10-26T13:00:36.776497+00:00"
     },
     {
+      "id": "mb:496a060f-d04a-4c60-8f27-d42fdb081270",
+      "artist": "Vanessa Paradis",
+      "title": "Un amour de jeunesse",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/496a060f-d04a-4c60-8f27-d42fdb081270"
+      },
+      "discovered_at": "2026-12-26T05:50:46.821288+00:00"
+    },
+    {
+      "id": "mb:3dffefbd-c856-42c5-80a0-aeb77ff3ec2c",
+      "artist": "Vanessa Paradis",
+      "title": "Trésor",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/3dffefbd-c856-42c5-80a0-aeb77ff3ec2c"
+      },
+      "discovered_at": "2026-12-26T05:50:46.821303+00:00"
+    },
+    {
+      "id": "mb:621c50f1-73eb-4b4b-b69c-8003092c9f36",
+      "artist": "Vanessa Paradis",
+      "title": "Rendez-vous",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/621c50f1-73eb-4b4b-b69c-8003092c9f36"
+      },
+      "discovered_at": "2026-12-26T05:50:46.821223+00:00"
+    },
+    {
+      "id": "mb:58dc756b-6e87-422c-8e8d-fb604952bcd2",
+      "artist": "Vanessa Paradis",
+      "title": "Make You Mine",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/58dc756b-6e87-422c-8e8d-fb604952bcd2"
+      },
+      "discovered_at": "2026-12-26T05:50:46.821316+00:00"
+    },
+    {
+      "id": "mb:af2eeefc-aee0-4c82-a2ba-c7c0ed7f0412",
+      "artist": "Vanessa Paradis",
+      "title": "Les initiales des anges",
+      "original_release_date": "2026-06-12",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/af2eeefc-aee0-4c82-a2ba-c7c0ed7f0412"
+      },
+      "discovered_at": "2026-12-26T05:50:46.821260+00:00"
+    },
+    {
       "id": "mb:9b3c9fd6-3d89-44ee-ae84-54b522a2ac88",
       "artist": "Valley",
       "title": "Vending Machine",
@@ -365668,6 +366372,138 @@
         "musicbrainz": "https://musicbrainz.org/recording/805c29ec-5955-417b-b3bc-62a319cc70e0"
       },
       "discovered_at": "2026-09-25T21:32:04.151470+00:00"
+    },
+    {
+      "id": "mb:7f98b000-bb45-4535-bc7e-1ce06e7f759c",
+      "artist": "Noisegrind Princess Chelsea",
+      "title": "Keep Searching",
+      "original_release_date": "2026-05-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/7f98b000-bb45-4535-bc7e-1ce06e7f759c"
+      },
+      "discovered_at": "2026-12-26T05:51:07.496813+00:00"
+    },
+    {
+      "id": "mb:5d1eae4c-eda1-4224-afb8-cde7f4564977",
+      "artist": "Noisegrind Princess Chelsea",
+      "title": "Junkies Today",
+      "original_release_date": "2026-05-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/5d1eae4c-eda1-4224-afb8-cde7f4564977"
+      },
+      "discovered_at": "2026-12-26T05:51:07.496800+00:00"
+    },
+    {
+      "id": "mb:275e999e-a507-443b-9786-dbfeb98d98c7",
+      "artist": "Noisegrind Princess Chelsea",
+      "title": "Derp It Like Y2K",
+      "original_release_date": "2026-05-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/275e999e-a507-443b-9786-dbfeb98d98c7"
+      },
+      "discovered_at": "2026-12-26T05:51:07.496703+00:00"
+    },
+    {
+      "id": "mb:29153565-def8-43a0-8d06-99357968c80b",
+      "artist": "Noisegrind Princess Chelsea",
+      "title": "Be the Best Berry Ever, You Little Punk!",
+      "original_release_date": "2026-05-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/29153565-def8-43a0-8d06-99357968c80b"
+      },
+      "discovered_at": "2026-12-26T05:51:07.496764+00:00"
+    },
+    {
+      "id": "mb:c15d8b83-be78-43b2-9305-dd91e1250056",
+      "artist": "Noisegrind Princess Chelsea",
+      "title": "Another Flying High Dancecore Remix",
+      "original_release_date": "2026-05-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/c15d8b83-be78-43b2-9305-dd91e1250056"
+      },
+      "discovered_at": "2026-12-26T05:51:07.496746+00:00"
+    },
+    {
+      "id": "mb:17a6369c-5923-4fe5-a6d5-0d3a4bbdf26b",
+      "artist": "Noisegrind Princess Chelsea",
+      "title": "Amen Voodoo",
+      "original_release_date": "2026-05-02",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/17a6369c-5923-4fe5-a6d5-0d3a4bbdf26b"
+      },
+      "discovered_at": "2026-12-26T05:51:07.496828+00:00"
     },
     {
       "id": "mb:3fc638d9-9d1b-4118-a037-db142c493e52",
@@ -632669,40 +633505,18 @@
         "musicbrainz": "https://musicbrainz.org/recording/771f3db0-e1e6-4f03-b6f6-9c237e0e3930"
       },
       "discovered_at": "2026-10-23T21:23:59.456105+00:00"
-    },
-    {
-      "id": "mb:10eb32a4-1b08-45cd-8c07-7d795b09f023",
-      "artist": "Local Natives",
-      "title": "Lydon",
-      "original_release_date": "2026-12-26",
-      "original_release_year": 2026,
-      "originality": "probable_2026",
-      "louder_fit": "yes",
-      "in_louder_catalog": true,
-      "availability": "upcoming",
-      "download_status": "upcoming",
-      "downloaded_at": null,
-      "programmed_at": null,
-      "notes": "",
-      "source_signals": [
-        "musicbrainz:louder-artist"
-      ],
-      "sources": {
-        "musicbrainz": "https://musicbrainz.org/recording/10eb32a4-1b08-45cd-8c07-7d795b09f023"
-      },
-      "discovered_at": "2026-11-10T19:43:30.633566+00:00"
     }
   ],
   "stats": {
-    "total": 28752,
-    "released": 28751,
-    "upcoming": 1,
-    "pending": 15715,
+    "total": 28789,
+    "released": 28789,
+    "upcoming": 0,
+    "pending": 15739,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 13036,
+    "review_queue": 13050,
     "discarded": 0,
-    "louder_yes": 15716,
-    "review": 13036
+    "louder_yes": 15739,
+    "review": 13050
   }
 }
