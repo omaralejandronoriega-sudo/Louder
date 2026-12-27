@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T01:02:24.545526+00:00",
+  "updated_at": "2026-12-27T07:07:34.837874+00:00",
   "artists": {
     "haute-freddy": {
       "name": "Haute & Freddy",
@@ -2264,13 +2264,13 @@
     },
     "rinse": {
       "name": "Rinse",
-      "verified": false,
-      "status": "retry",
-      "checked_at": "2026-12-26T20:50:01.261706+00:00",
+      "verified": true,
+      "status": "partial",
+      "checked_at": "2026-12-27T07:07:23.927915+00:00",
       "musicbrainz_id": "4c1579f0-a4ab-4004-b9ed-c00a97837ed8",
-      "canonical_name": "Rinse",
+      "canonical_name": "RINSE",
       "match_score": 100,
-      "verification_source": "Deezer exact artist match",
+      "verification_source": "MusicBrainz",
       "official_url": "",
       "social": {
         "facebook": "https://www.facebook.com/rinseband",
@@ -2282,14 +2282,13 @@
       "image": "https://cdn-images.dzcdn.net/images/artist/20182e4ab277ca0766c81df246ab357c/1000x1000-000000-80-0-0.jpg",
       "image_source": "Deezer exact artist match",
       "wikipedia_url": "",
-      "profile_checked_at": "2026-12-26T20:50:01.261706+00:00",
-      "profile_status": "retry",
+      "profile_checked_at": "2026-12-27T07:07:23.927915+00:00",
+      "profile_status": "partial",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-27T02:50:01.261706+00:00",
-      "attempt_count": 29,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=RINSE&limit=6"
+      "next_retry_at": "2026-12-30T07:07:23.927915+00:00",
+      "attempt_count": 30
     },
     "wants": {
       "name": "wants",
@@ -4460,9 +4459,9 @@
     "ronnie-stone-healng": {
       "name": "Ronnie Stone, Healng",
       "verified": false,
-      "status": "retry",
-      "checked_at": "2026-12-26T20:50:06.828196+00:00",
-      "profile_checked_at": "2026-12-26T20:50:06.828196+00:00",
+      "status": "not_found",
+      "checked_at": "2026-12-27T07:07:27.320224+00:00",
+      "profile_checked_at": "2026-12-27T07:07:27.320224+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Ronnie Stone, Healng",
       "match_score": 0,
@@ -4474,14 +4473,13 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "retry",
+      "profile_status": "not_found",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-27T02:50:06.828196+00:00",
-      "attempt_count": 7,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Ronnie+Stone%2C+Healng&limit=6"
+      "next_retry_at": "2027-01-10T07:07:27.320224+00:00",
+      "attempt_count": 8
     },
     "the-hails": {
       "name": "The Hails",
@@ -15873,8 +15871,8 @@
     "le-superhomard-xavier-boyer": {
       "name": "Le SuperHomard, Xavier Boyer",
       "verified": false,
-      "profile_checked_at": "2026-12-26T20:50:44.552739+00:00",
-      "checked_at": "2026-12-26T20:50:44.552739+00:00",
+      "profile_checked_at": "2026-12-27T07:07:28.403822+00:00",
+      "checked_at": "2026-12-27T07:07:28.403822+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Le SuperHomard, Xavier Boyer",
       "match_score": 0,
@@ -15886,15 +15884,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "not_found",
+      "status": "not_found",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-27T02:50:44.552739+00:00",
-      "attempt_count": 7,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Le+SuperHomard%2C+Xavier+Boyer&limit=6"
+      "next_retry_at": "2027-01-10T07:07:28.403822+00:00",
+      "attempt_count": 8
     },
     "jawdropped": {
       "name": "Jawdropped",
@@ -17119,8 +17116,8 @@
     "arlo-parks-lous-and-the-yakuza": {
       "name": "Arlo Parks/Lous and The Yakuza",
       "verified": false,
-      "profile_checked_at": "2026-12-26T20:51:00.039970+00:00",
-      "checked_at": "2026-12-26T20:51:00.039970+00:00",
+      "profile_checked_at": "2026-12-27T07:07:29.789180+00:00",
+      "checked_at": "2026-12-27T07:07:29.789180+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Arlo Parks/Lous and The Yakuza",
       "match_score": 0,
@@ -17132,15 +17129,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "not_found",
+      "status": "not_found",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-27T02:51:00.039970+00:00",
-      "attempt_count": 7,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Arlo+Parks%2FLous+and+The+Yakuza&limit=6"
+      "next_retry_at": "2027-01-10T07:07:29.789180+00:00",
+      "attempt_count": 8
     },
     "vvv-trippinyou-luz-futuro": {
       "name": "VVV [Trippin'you]/Luz Futuro",
@@ -17246,8 +17242,8 @@
     "cerrone-christine-and-the-queens": {
       "name": "Cerrone, Christine and the Queens",
       "verified": false,
-      "profile_checked_at": "2026-12-26T20:51:03.855715+00:00",
-      "checked_at": "2026-12-26T20:51:03.855715+00:00",
+      "profile_checked_at": "2026-12-27T07:07:31.052021+00:00",
+      "checked_at": "2026-12-27T07:07:31.052021+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Cerrone, Christine and the Queens",
       "match_score": 0,
@@ -17259,14 +17255,13 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "not_found",
+      "status": "not_found",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-27T02:51:03.855715+00:00",
-      "attempt_count": 7,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Cerrone%2C+Christine+and+the+Queens&limit=6"
+      "next_retry_at": "2027-01-10T07:07:31.052021+00:00",
+      "attempt_count": 8
     },
     "coach-party-black-honey": {
       "name": "Coach Party, Black Honey",
@@ -17351,8 +17346,8 @@
     "mareux-riki": {
       "name": "Mareux, Riki",
       "verified": false,
-      "profile_checked_at": "2026-12-26T20:51:06.208649+00:00",
-      "checked_at": "2026-12-26T20:51:06.208649+00:00",
+      "profile_checked_at": "2026-12-27T07:07:32.495848+00:00",
+      "checked_at": "2026-12-27T07:07:32.495848+00:00",
       "musicbrainz_id": "",
       "canonical_name": "Mareux, Riki",
       "match_score": 0,
@@ -17364,14 +17359,13 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "retry",
-      "status": "retry",
+      "profile_status": "not_found",
+      "status": "not_found",
       "missing_fields": [
         "bio"
       ],
-      "next_retry_at": "2026-12-27T02:51:06.208649+00:00",
-      "attempt_count": 7,
-      "error": "500 Server Error: Internal Server Error for url: https://en.wikipedia.org/w/rest.php/v1/search/page?q=Mareux%2C+Riki&limit=6"
+      "next_retry_at": "2027-01-10T07:07:32.495848+00:00",
+      "attempt_count": 8
     },
     "liam-gallagher-john-squire": {
       "name": "Liam Gallagher/John Squire",
@@ -74739,9 +74733,9 @@
     },
     "northern-portrait": {
       "name": "Northern Portrait",
-      "verified": true,
-      "profile_checked_at": "2026-12-24T02:33:50.820681+00:00",
-      "checked_at": "2026-12-24T02:33:50.820681+00:00",
+      "verified": false,
+      "profile_checked_at": "2026-12-27T07:07:33.496485+00:00",
+      "checked_at": "2026-12-27T07:07:33.496485+00:00",
       "musicbrainz_id": "0294464a-fd47-4709-b85d-9d77aa6e822f",
       "canonical_name": "Northern Portrait",
       "match_score": 100,
@@ -74753,14 +74747,14 @@
       "image": "",
       "image_source": "",
       "wikipedia_url": "",
-      "profile_status": "partial",
-      "status": "partial",
+      "profile_status": "not_found",
+      "status": "not_found",
       "missing_fields": [
         "image",
         "bio"
       ],
-      "next_retry_at": "2026-12-27T02:33:50.820681+00:00",
-      "attempt_count": 19
+      "next_retry_at": "2027-01-10T07:07:33.496485+00:00",
+      "attempt_count": 20
     },
     "april-was-a-passenger": {
       "name": "April was a passenger",
