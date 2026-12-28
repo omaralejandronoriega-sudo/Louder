@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T07:21:11.915685+00:00",
+  "generated_at": "2026-12-28T19:24:56.970484+00:00",
   "source_updates": {
-    "artists": "2026-12-28T07:21:06.104032Z",
-    "galleries": "2026-12-28T02:43:14.723274+00:00",
-    "album_art": "2026-12-28T01:41:20.153012+00:00"
+    "artists": "2026-12-28T19:24:52.256233Z",
+    "galleries": "2026-12-28T10:29:50.363772+00:00",
+    "album_art": "2026-12-28T08:52:05.040148+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-28T07:21:06.104032Z"
+      "merged_at": "2026-12-28T19:24:52.256233Z"
     }
   },
   "profile_enrichment": {
@@ -92,9 +92,9 @@
     "boylife": {
       "name": "boylife",
       "slug": "boylife",
-      "plays": 26,
+      "plays": 27,
       "first_played": "16 mar 2025",
-      "last_played": "13 dic 2026 · 11:19",
+      "last_played": "28 dic 2026 · 02:55",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -473,9 +473,9 @@
     {
       "name": "The London Suede",
       "slug": "the-london-suede",
-      "plays": 76,
+      "plays": 77,
       "first_played": "17 jul 2022",
-      "last_played": "23 dic 2026 · 20:50",
+      "last_played": "28 dic 2026 · 09:46",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -749,6 +749,44 @@
       "profile_complete": false
     },
     {
+      "name": "Massive Attack/Tracey Thorn",
+      "slug": "massive-attack-tracey-thorn",
+      "plays": 66,
+      "first_played": "26 jul 2022",
+      "last_played": "28 dic 2026 · 07:34",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Mind Spiders",
       "slug": "mind-spiders",
       "plays": 66,
@@ -812,44 +850,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Massive Attack/Tracey Thorn",
-      "slug": "massive-attack-tracey-thorn",
-      "plays": 65,
-      "first_played": "26 jul 2022",
-      "last_played": "23 dic 2026 · 20:19",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -1238,6 +1238,43 @@
       "profile_complete": false
     },
     {
+      "name": "Nick Murphy / Chet Faker/BANKS",
+      "slug": "nick-murphy-chet-faker-banks",
+      "plays": 58,
+      "first_played": "25 jul 2022",
+      "last_played": "28 dic 2026 · 12:55",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The Windupdeads",
       "slug": "the-windupdeads",
       "plays": 58,
@@ -1301,43 +1338,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Nick Murphy / Chet Faker/BANKS",
-      "slug": "nick-murphy-chet-faker-banks",
-      "plays": 57,
-      "first_played": "25 jul 2022",
-      "last_played": "20 dic 2026 · 08:54",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -2597,45 +2597,11 @@
       "profile_complete": false
     },
     {
-      "name": "Pepper",
-      "slug": "pepper",
-      "plays": 42,
-      "first_played": "22 jul 2012",
-      "last_played": "20 nov 2014 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 3,
-      "has_social": true,
-      "has_genre": true,
-      "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Acopia",
       "slug": "acopia",
-      "plays": 41,
+      "plays": 42,
       "first_played": "8 sep 2026",
-      "last_played": "27 dic 2026 · 05:50",
+      "last_played": "28 dic 2026 · 03:53",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -2668,9 +2634,9 @@
     {
       "name": "CSS",
       "slug": "css",
-      "plays": 41,
+      "plays": 42,
       "first_played": "19 sep 2026",
-      "last_played": "26 dic 2026 · 19:54",
+      "last_played": "28 dic 2026 · 10:42",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -2696,6 +2662,40 @@
       "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Pepper",
+      "slug": "pepper",
+      "plays": 42,
+      "first_played": "22 jul 2012",
+      "last_played": "20 nov 2014 · 23:59",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "lastfm"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "gallery",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 3,
+      "has_social": true,
+      "has_genre": true,
+      "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
         "bio"
       ],
       "profile_complete": false
@@ -3322,6 +3322,41 @@
       "profile_complete": false
     },
     {
+      "name": "Panic Priest",
+      "slug": "panic-priest",
+      "plays": 37,
+      "first_played": "4 sep 2026",
+      "last_played": "28 dic 2026 · 04:54",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "ravens in paris",
       "slug": "ravens-in-paris",
       "plays": 37,
@@ -3458,6 +3493,42 @@
       "profile_complete": false
     },
     {
+      "name": "French Police",
+      "slug": "french-police",
+      "plays": 36,
+      "first_played": "2 sep 2022",
+      "last_played": "28 dic 2026 · 02:04",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 4,
+      "tracks_with_artwork": 4,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 8,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Heavenly Beat",
       "slug": "heavenly-beat",
       "plays": 36,
@@ -3561,75 +3632,6 @@
         "bio"
       ],
       "profile_complete": false
-    },
-    {
-      "name": "Maps",
-      "slug": "maps",
-      "plays": 36,
-      "first_played": "14 jul 2012",
-      "last_played": "24 ene 2016 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm"
-      ],
-      "tracks": 6,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 4,
-      "tracks_in_otras": 4,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 2,
-      "has_social": true,
-      "has_genre": true,
-      "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Minks",
-      "slug": "minks",
-      "plays": 36,
-      "first_played": "28 abr 2013",
-      "last_played": "25 dic 2026 · 22:11",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "lastfm",
-        "wp_db",
-        "yesstreaming_live"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
     }
   ],
   "priority_missing_image": [
@@ -3673,9 +3675,9 @@
     {
       "name": "Massive Attack/Tracey Thorn",
       "slug": "massive-attack-tracey-thorn",
-      "plays": 65,
+      "plays": 66,
       "first_played": "26 jul 2022",
-      "last_played": "23 dic 2026 · 20:19",
+      "last_played": "28 dic 2026 · 07:34",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -3856,9 +3858,9 @@
     {
       "name": "Nick Murphy / Chet Faker/BANKS",
       "slug": "nick-murphy-chet-faker-banks",
-      "plays": 57,
+      "plays": 58,
       "first_played": "25 jul 2022",
-      "last_played": "20 dic 2026 · 08:54",
+      "last_played": "28 dic 2026 · 12:55",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -4181,9 +4183,9 @@
     {
       "name": "CSS",
       "slug": "css",
-      "plays": 41,
+      "plays": 42,
       "first_played": "19 sep 2026",
-      "last_played": "26 dic 2026 · 19:54",
+      "last_played": "28 dic 2026 · 10:42",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -5689,6 +5691,41 @@
       "profile_complete": false
     },
     {
+      "name": "Modern Woman",
+      "slug": "modern-woman",
+      "plays": 26,
+      "first_played": "26 sep 2026",
+      "last_played": "28 dic 2026 · 06:54",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "MORN",
       "slug": "morn",
       "plays": 26,
@@ -5820,6 +5857,42 @@
       "has_social": false,
       "has_genre": false,
       "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "WARFIELD, The KVB",
+      "slug": "warfield-the-kvb",
+      "plays": 26,
+      "first_played": "13 sep 2026",
+      "last_played": "28 dic 2026 · 02:43",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 2,
       "missing_core": [
         "image",
         "bio"
@@ -6016,41 +6089,6 @@
       "profile_complete": false
     },
     {
-      "name": "Modern Woman",
-      "slug": "modern-woman",
-      "plays": 25,
-      "first_played": "26 sep 2026",
-      "last_played": "25 dic 2026 · 15:05",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Opus Kink, The New Eves",
       "slug": "opus-kink-the-new-eves",
       "plays": 25,
@@ -6194,42 +6232,6 @@
       "profile_complete": false
     },
     {
-      "name": "WARFIELD, The KVB",
-      "slug": "warfield-the-kvb",
-      "plays": 25,
-      "first_played": "13 sep 2026",
-      "last_played": "26 dic 2026 · 03:32",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 2,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "wing!",
       "slug": "wing",
       "plays": 25,
@@ -6333,6 +6335,41 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Clutter",
+      "slug": "clutter",
+      "plays": 24,
+      "first_played": "21 sep 2026",
+      "last_played": "28 dic 2026 · 04:16",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6568,41 +6605,6 @@
       "tracks_with_artwork": 0,
       "tracks_missing_artwork": 1,
       "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Clutter",
-      "slug": "clutter",
-      "plays": 23,
-      "first_played": "21 sep 2026",
-      "last_played": "19 dic 2026 · 23:20",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 3,
-      "tracks_in_otras": 3,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -6978,6 +6980,41 @@
       "profile_complete": false
     },
     {
+      "name": "Peer Pleasure",
+      "slug": "peer-pleasure",
+      "plays": 22,
+      "first_played": "23 sep 2026",
+      "last_played": "28 dic 2026 · 07:28",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Robber Robber",
       "slug": "robber-robber",
       "plays": 22,
@@ -7162,41 +7199,6 @@
       "plays": 22,
       "first_played": "22 sep 2026",
       "last_played": "27 dic 2026 · 13:57",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Wifeswap",
-      "slug": "wifeswap",
-      "plays": 22,
-      "first_played": "29 sep 2026",
-      "last_played": "25 dic 2026 · 17:41",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -7547,9 +7549,9 @@
     {
       "name": "The London Suede",
       "slug": "the-london-suede",
-      "plays": 76,
+      "plays": 77,
       "first_played": "17 jul 2022",
-      "last_played": "23 dic 2026 · 20:50",
+      "last_played": "28 dic 2026 · 09:46",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -7823,6 +7825,44 @@
       "profile_complete": false
     },
     {
+      "name": "Massive Attack/Tracey Thorn",
+      "slug": "massive-attack-tracey-thorn",
+      "plays": 66,
+      "first_played": "26 jul 2022",
+      "last_played": "28 dic 2026 · 07:34",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Mind Spiders",
       "slug": "mind-spiders",
       "plays": 66,
@@ -7886,44 +7926,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Massive Attack/Tracey Thorn",
-      "slug": "massive-attack-tracey-thorn",
-      "plays": 65,
-      "first_played": "26 jul 2022",
-      "last_played": "23 dic 2026 · 20:19",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -8242,6 +8244,43 @@
       "profile_complete": false
     },
     {
+      "name": "Nick Murphy / Chet Faker/BANKS",
+      "slug": "nick-murphy-chet-faker-banks",
+      "plays": 58,
+      "first_played": "25 jul 2022",
+      "last_played": "28 dic 2026 · 12:55",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "The Windupdeads",
       "slug": "the-windupdeads",
       "plays": 58,
@@ -8305,43 +8344,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Nick Murphy / Chet Faker/BANKS",
-      "slug": "nick-murphy-chet-faker-banks",
-      "plays": 57,
-      "first_played": "25 jul 2022",
-      "last_played": "20 dic 2026 · 08:54",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -9567,45 +9569,11 @@
       "profile_complete": false
     },
     {
-      "name": "Pepper",
-      "slug": "pepper",
-      "plays": 42,
-      "first_played": "22 jul 2012",
-      "last_played": "20 nov 2014 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 3,
-      "has_social": true,
-      "has_genre": true,
-      "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Acopia",
       "slug": "acopia",
-      "plays": 41,
+      "plays": 42,
       "first_played": "8 sep 2026",
-      "last_played": "27 dic 2026 · 05:50",
+      "last_played": "28 dic 2026 · 03:53",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -9638,9 +9606,9 @@
     {
       "name": "CSS",
       "slug": "css",
-      "plays": 41,
+      "plays": 42,
       "first_played": "19 sep 2026",
-      "last_played": "26 dic 2026 · 19:54",
+      "last_played": "28 dic 2026 · 10:42",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -9666,6 +9634,40 @@
       "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Pepper",
+      "slug": "pepper",
+      "plays": 42,
+      "first_played": "22 jul 2012",
+      "last_played": "20 nov 2014 · 23:59",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "lastfm"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "gallery",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 3,
+      "has_social": true,
+      "has_genre": true,
+      "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
         "bio"
       ],
       "profile_complete": false
@@ -10292,6 +10294,41 @@
       "profile_complete": false
     },
     {
+      "name": "Panic Priest",
+      "slug": "panic-priest",
+      "plays": 37,
+      "first_played": "4 sep 2026",
+      "last_played": "28 dic 2026 · 04:54",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "ravens in paris",
       "slug": "ravens-in-paris",
       "plays": 37,
@@ -10417,6 +10454,42 @@
       "has_social": true,
       "has_genre": false,
       "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "French Police",
+      "slug": "french-police",
+      "plays": 36,
+      "first_played": "2 sep 2022",
+      "last_played": "28 dic 2026 · 02:04",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 4,
+      "tracks_with_artwork": 4,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 8,
       "missing_core": [
         "bio"
       ],
@@ -10602,41 +10675,6 @@
       "profile_complete": false
     },
     {
-      "name": "Panic Priest",
-      "slug": "panic-priest",
-      "plays": 36,
-      "first_played": "4 sep 2026",
-      "last_played": "22 dic 2026 · 05:34",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Sacred Animals",
       "slug": "sacred-animals",
       "plays": 36,
@@ -10660,40 +10698,6 @@
       "has_social": true,
       "has_genre": true,
       "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Silver Swans",
-      "slug": "silver-swans",
-      "plays": 36,
-      "first_played": "22 mar 2013",
-      "last_played": "5 jul 2014 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "lastfm",
-        "wp_db"
-      ],
-      "tracks": 2,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": false,
-      "related": 0,
       "missing_core": [
         "bio"
       ],
