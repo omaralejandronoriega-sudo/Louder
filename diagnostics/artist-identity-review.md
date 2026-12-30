@@ -6,7 +6,7 @@
 
 ## Alta confianza
 
-- Louder Radio — internal_exact — 1279 plays — stream (0); Louder · La Única Alternativa (1119)
+- Louder Radio — internal_exact — 1282 plays — stream (0); Louder · La Única Alternativa (1122)
 - Louder — internal_exact — 1257 plays — Transmitting Live Live (0); Louder Radio (804)
 - The British Corner — internal_exact — 460 plays — www.louder.mx (241); EN VIVO!! (76); Louder Radio (48); Omar Noriega En Vivo (28)
 - ¡Mordaz! — internal_exact — 167 plays — Al Aire (62); Al aire 1 (52); Al aire 2 (49); @mxlouder (3)

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T12:14:06.994334+00:00",
+  "generated_at": "2026-12-30T19:53:01.913481+00:00",
   "source_updates": {
-    "artists": "2026-12-30T12:14:00.051636Z",
-    "galleries": "2026-12-30T07:28:59.015293+00:00",
-    "album_art": "2026-12-30T07:14:49.704157+00:00"
+    "artists": "2026-12-30T19:52:56.962247Z",
+    "galleries": "2026-12-30T15:31:52.780922+00:00",
+    "album_art": "2026-12-30T15:33:20.863261+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-30T12:14:00.051636Z"
+      "merged_at": "2026-12-30T19:52:56.962247Z"
     }
   },
   "profile_enrichment": {
@@ -73,7 +73,7 @@
     "gallery_checked": 7864,
     "gallery_checked_pct": 99.23,
     "gallery_with_images": 7052,
-    "with_social": 4748,
+    "with_social": 4747,
     "with_genre": 3915,
     "with_related": 1599
   },
@@ -191,9 +191,9 @@
     {
       "name": "Post War Years",
       "slug": "post-war-years",
-      "plays": 157,
+      "plays": 158,
       "first_played": "21 nov 2012",
-      "last_played": "27 dic 2026 · 20:59",
+      "last_played": "30 dic 2026 · 07:48",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -1345,9 +1345,9 @@
     {
       "name": "The Organ",
       "slug": "the-organ",
-      "plays": 56,
+      "plays": 57,
       "first_played": "17 mar 2013",
-      "last_played": "25 dic 2026 · 21:04",
+      "last_played": "30 dic 2026 · 09:17",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -3288,6 +3288,41 @@
       "profile_complete": false
     },
     {
+      "name": "Minks",
+      "slug": "minks",
+      "plays": 37,
+      "first_played": "28 abr 2013",
+      "last_played": "30 dic 2026 · 09:21",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "lastfm",
+        "wp_db",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 2,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "gallery",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Models Can't Fuck",
       "slug": "models-cant-fuck",
       "plays": 37,
@@ -3570,40 +3605,6 @@
       "plays": 36,
       "first_played": "22 jul 2012",
       "last_played": "24 mar 2016 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Heavenly Beat",
-      "slug": "heavenly-beat",
-      "plays": 36,
-      "first_played": "14 jul 2012",
-      "last_played": "21 ene 2016 · 23:59",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -4715,6 +4716,41 @@
       "profile_complete": false
     },
     {
+      "name": "Thirteen Senses",
+      "slug": "thirteen-senses",
+      "plays": 33,
+      "first_played": "12 oct 2026",
+      "last_played": "30 dic 2026 · 13:31",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Dina Summer, Kalipo, Local Suicide",
       "slug": "dina-summer-kalipo-local-suicide",
       "plays": 32,
@@ -4781,41 +4817,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Thirteen Senses",
-      "slug": "thirteen-senses",
-      "plays": 32,
-      "first_played": "12 oct 2026",
-      "last_played": "24 dic 2026 · 22:46",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5185,6 +5186,41 @@
       "profile_complete": false
     },
     {
+      "name": "The Youth Play",
+      "slug": "the-youth-play",
+      "plays": 29,
+      "first_played": "22 sep 2026",
+      "last_played": "30 dic 2026 · 08:28",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Bragolin/Adam Tristar",
       "slug": "bragolin-adam-tristar",
       "plays": 28,
@@ -5292,11 +5328,11 @@
       "profile_complete": false
     },
     {
-      "name": "Sean Solomon",
-      "slug": "sean-solomon",
+      "name": "Modern Woman",
+      "slug": "modern-woman",
       "plays": 28,
-      "first_played": "20 sep 2026",
-      "last_played": "21 dic 2026 · 15:10",
+      "first_played": "26 sep 2026",
+      "last_played": "30 dic 2026 · 13:34",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -5327,11 +5363,11 @@
       "profile_complete": false
     },
     {
-      "name": "The Youth Play",
-      "slug": "the-youth-play",
+      "name": "Sean Solomon",
+      "slug": "sean-solomon",
       "plays": 28,
-      "first_played": "22 sep 2026",
-      "last_played": "26 dic 2026 · 11:38",
+      "first_played": "20 sep 2026",
+      "last_played": "21 dic 2026 · 15:10",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -5472,41 +5508,6 @@
       "profile_complete": false
     },
     {
-      "name": "Modern Woman",
-      "slug": "modern-woman",
-      "plays": 27,
-      "first_played": "26 sep 2026",
-      "last_played": "29 dic 2026 · 08:13",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "Sluice",
       "slug": "sluice",
       "plays": 27,
@@ -5571,6 +5572,41 @@
       ],
       "core_complete": false,
       "profile_status": "partial",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "wing!",
+      "slug": "wing",
+      "plays": 27,
+      "first_played": "19 sep 2026",
+      "last_played": "30 dic 2026 · 13:07",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6051,24 +6087,26 @@
       "profile_complete": false
     },
     {
-      "name": "wing!",
-      "slug": "wing",
-      "plays": 26,
-      "first_played": "19 sep 2026",
-      "last_played": "29 dic 2026 · 11:18",
-      "catalog_status": "live_only",
+      "name": "CHVRCHES / Robert Smith",
+      "slug": "chvrches-robert-smith",
+      "plays": 25,
+      "first_played": "2 sep 2022",
+      "last_played": "30 dic 2026 · 09:53",
+      "catalog_status": "programmed_history",
       "sources": [
+        "megaseg",
+        "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
+      "tracks": 3,
+      "tracks_with_artwork": 2,
       "tracks_missing_artwork": 1,
       "tracks_in_otras": 1,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
       "bio_source": "",
-      "gallery_checked": false,
+      "gallery_checked": true,
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
@@ -6078,7 +6116,7 @@
         "bio"
       ],
       "core_complete": false,
-      "profile_status": "legacy",
+      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6317,43 +6355,6 @@
       "tracks_with_artwork": 1,
       "tracks_missing_artwork": 0,
       "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "CHVRCHES / Robert Smith",
-      "slug": "chvrches-robert-smith",
-      "plays": 24,
-      "first_played": "2 sep 2022",
-      "last_played": "21 dic 2026 · 04:03",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -7264,9 +7265,9 @@
     {
       "name": "Post War Years",
       "slug": "post-war-years",
-      "plays": 157,
+      "plays": 158,
       "first_played": "21 nov 2012",
-      "last_played": "27 dic 2026 · 20:59",
+      "last_played": "30 dic 2026 · 07:48",
       "catalog_status": "",
       "sources": [
         "wp_db",
@@ -8348,9 +8349,9 @@
     {
       "name": "The Organ",
       "slug": "the-organ",
-      "plays": 56,
+      "plays": 57,
       "first_played": "17 mar 2013",
-      "last_played": "25 dic 2026 · 21:04",
+      "last_played": "30 dic 2026 · 09:17",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -10257,6 +10258,41 @@
       "profile_complete": false
     },
     {
+      "name": "Minks",
+      "slug": "minks",
+      "plays": 37,
+      "first_played": "28 abr 2013",
+      "last_played": "30 dic 2026 · 09:21",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "lastfm",
+        "wp_db",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 2,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "gallery",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Models Can't Fuck",
       "slug": "models-cant-fuck",
       "plays": 37,
@@ -10668,40 +10704,6 @@
       "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Maps",
-      "slug": "maps",
-      "plays": 36,
-      "first_played": "14 jul 2012",
-      "last_played": "24 ene 2016 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm"
-      ],
-      "tracks": 6,
-      "tracks_with_artwork": 2,
-      "tracks_missing_artwork": 4,
-      "tracks_in_otras": 4,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 2,
-      "has_social": true,
-      "has_genre": true,
-      "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
         "bio"
       ],
       "profile_complete": false
