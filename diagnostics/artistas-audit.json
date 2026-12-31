@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T18:07:02.747440+00:00",
+  "generated_at": "2026-12-31T23:53:04.169331+00:00",
   "source_updates": {
-    "artists": "2026-12-31T18:06:55.307576Z",
-    "galleries": "2026-12-31T17:11:55.815070+00:00",
-    "album_art": "2026-12-31T17:29:52.371898+00:00"
+    "artists": "2026-12-31T23:52:59.071768Z",
+    "galleries": "2026-12-31T22:42:48.094440+00:00",
+    "album_art": "2026-12-31T22:52:13.578997+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-31T18:06:55.307576Z"
+      "merged_at": "2026-12-31T23:52:59.071768Z"
     }
   },
   "profile_enrichment": {
@@ -79,14 +79,14 @@
   },
   "tracks": {
     "total": 18232,
-    "with_effective_artwork": 13757,
+    "with_effective_artwork": 13758,
     "with_effective_artwork_pct": 75.46,
-    "missing_artwork": 4475,
+    "missing_artwork": 4474,
     "grouped_as_otras": 5942,
     "with_first_and_last_dates": 17902,
     "album_art_cache_entries": 14911,
-    "album_art_cache_found": 10856,
-    "album_art_cache_missed": 4055
+    "album_art_cache_found": 10857,
+    "album_art_cache_missed": 4054
   },
   "focus": {
     "boylife": {
@@ -2460,6 +2460,41 @@
       "profile_complete": false
     },
     {
+      "name": "The Long Blondes",
+      "slug": "the-long-blondes",
+      "plays": 44,
+      "first_played": "23 sep 2026",
+      "last_played": "31 dic 2026 · 14:45",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Acopia",
       "slug": "acopia",
       "plays": 43,
@@ -2593,41 +2628,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Long Blondes",
-      "slug": "the-long-blondes",
-      "plays": 43,
-      "first_played": "23 sep 2026",
-      "last_played": "24 dic 2026 · 14:36",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 3,
-      "tracks_in_otras": 3,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -4147,11 +4147,11 @@
       "profile_complete": false
     },
     {
-      "name": "CSS",
-      "slug": "css",
-      "plays": 43,
-      "first_played": "19 sep 2026",
-      "last_played": "30 dic 2026 · 21:39",
+      "name": "The Long Blondes",
+      "slug": "the-long-blondes",
+      "plays": 44,
+      "first_played": "23 sep 2026",
+      "last_played": "31 dic 2026 · 14:45",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -4182,11 +4182,11 @@
       "profile_complete": false
     },
     {
-      "name": "The Long Blondes",
-      "slug": "the-long-blondes",
+      "name": "CSS",
+      "slug": "css",
       "plays": 43,
-      "first_played": "23 sep 2026",
-      "last_played": "24 dic 2026 · 14:36",
+      "first_played": "19 sep 2026",
+      "last_played": "30 dic 2026 · 21:39",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -6088,6 +6088,41 @@
       "profile_complete": false
     },
     {
+      "name": "1000 Rabbits",
+      "slug": "1000-rabbits",
+      "plays": 25,
+      "first_played": "19 sep 2026",
+      "last_played": "31 dic 2026 · 12:21",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "CHVRCHES / Robert Smith",
       "slug": "chvrches-robert-smith",
       "plays": 25,
@@ -6340,11 +6375,11 @@
       "profile_complete": false
     },
     {
-      "name": "1000 Rabbits",
-      "slug": "1000-rabbits",
-      "plays": 24,
-      "first_played": "19 sep 2026",
-      "last_played": "28 dic 2026 · 21:39",
+      "name": "The Klittens",
+      "slug": "the-klittens",
+      "plays": 25,
+      "first_played": "22 sep 2026",
+      "last_played": "31 dic 2026 · 17:34",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -6620,41 +6655,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Klittens",
-      "slug": "the-klittens",
-      "plays": 24,
-      "first_played": "22 sep 2026",
-      "last_played": "29 dic 2026 · 22:39",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -9431,6 +9431,41 @@
       "profile_complete": false
     },
     {
+      "name": "The Long Blondes",
+      "slug": "the-long-blondes",
+      "plays": 44,
+      "first_played": "23 sep 2026",
+      "last_played": "31 dic 2026 · 14:45",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Acopia",
       "slug": "acopia",
       "plays": 43,
@@ -9564,41 +9599,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "The Long Blondes",
-      "slug": "the-long-blondes",
-      "plays": 43,
-      "first_played": "23 sep 2026",
-      "last_played": "24 dic 2026 · 14:36",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 3,
-      "tracks_in_otras": 3,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
