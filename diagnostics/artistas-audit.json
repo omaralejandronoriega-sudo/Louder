@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T01:17:35.837038+00:00",
+  "generated_at": "2026-12-31T09:50:03.514153+00:00",
   "source_updates": {
-    "artists": "2026-12-31T01:17:31.315291Z",
-    "galleries": "2026-12-30T21:39:57.257253+00:00",
-    "album_art": "2026-12-30T21:41:04.896098+00:00"
+    "artists": "2026-12-31T09:49:58.452680Z",
+    "galleries": "2026-12-31T09:09:13.695918+00:00",
+    "album_art": "2026-12-31T09:19:17.450111+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-31T01:17:31.315291Z"
+      "merged_at": "2026-12-31T09:49:58.452680Z"
     }
   },
   "profile_enrichment": {
@@ -73,7 +73,7 @@
     "gallery_checked": 7864,
     "gallery_checked_pct": 99.23,
     "gallery_with_images": 7052,
-    "with_social": 4747,
+    "with_social": 4746,
     "with_genre": 3915,
     "with_related": 1599
   },
@@ -1380,9 +1380,9 @@
     {
       "name": "Gorillaz/Neneh Cherry",
       "slug": "gorillaz-neneh-cherry",
-      "plays": 55,
+      "plays": 56,
       "first_played": "22 ago 2022",
-      "last_played": "26 dic 2026 · 09:38",
+      "last_played": "30 dic 2026 · 23:58",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -2529,6 +2529,41 @@
       "profile_complete": false
     },
     {
+      "name": "CSS",
+      "slug": "css",
+      "plays": 43,
+      "first_played": "19 sep 2026",
+      "last_played": "30 dic 2026 · 21:39",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Marina & the Diamonds",
       "slug": "marina-the-diamonds",
       "plays": 43,
@@ -2627,41 +2662,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "CSS",
-      "slug": "css",
-      "plays": 42,
-      "first_played": "19 sep 2026",
-      "last_played": "28 dic 2026 · 10:42",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 3,
-      "tracks_in_otras": 3,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -2963,6 +2963,41 @@
       "gallery_checked": true,
       "gallery_images": 1,
       "has_social": false,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Panic Priest",
+      "slug": "panic-priest",
+      "plays": 38,
+      "first_played": "4 sep 2026",
+      "last_played": "31 dic 2026 · 03:10",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
       "has_genre": true,
       "related": 10,
       "missing_core": [
@@ -3388,41 +3423,6 @@
       "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Panic Priest",
-      "slug": "panic-priest",
-      "plays": 37,
-      "first_played": "4 sep 2026",
-      "last_played": "28 dic 2026 · 04:54",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
         "bio"
       ],
       "profile_complete": false
@@ -3895,9 +3895,9 @@
     {
       "name": "Gorillaz/Neneh Cherry",
       "slug": "gorillaz-neneh-cherry",
-      "plays": 55,
+      "plays": 56,
       "first_played": "22 ago 2022",
-      "last_played": "26 dic 2026 · 09:38",
+      "last_played": "30 dic 2026 · 23:58",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -4146,11 +4146,11 @@
       "profile_complete": false
     },
     {
-      "name": "The Long Blondes",
-      "slug": "the-long-blondes",
+      "name": "CSS",
+      "slug": "css",
       "plays": 43,
-      "first_played": "23 sep 2026",
-      "last_played": "24 dic 2026 · 14:36",
+      "first_played": "19 sep 2026",
+      "last_played": "30 dic 2026 · 21:39",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -4181,11 +4181,11 @@
       "profile_complete": false
     },
     {
-      "name": "CSS",
-      "slug": "css",
-      "plays": 42,
-      "first_played": "19 sep 2026",
-      "last_played": "28 dic 2026 · 10:42",
+      "name": "The Long Blondes",
+      "slug": "the-long-blondes",
+      "plays": 43,
+      "first_played": "23 sep 2026",
+      "last_played": "24 dic 2026 · 14:36",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -4824,6 +4824,43 @@
       "profile_complete": false
     },
     {
+      "name": "NiTE, Rosegarden Funeral Party",
+      "slug": "nite-rosegarden-funeral-party",
+      "plays": 32,
+      "first_played": "13 sep 2026",
+      "last_played": "31 dic 2026 · 02:05",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 2,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 2,
+      "tracks_in_otras": 2,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 6,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "UNKLE/Ian Brown",
       "slug": "unkle-ian-brown",
       "plays": 32,
@@ -4894,21 +4931,22 @@
       "profile_complete": false
     },
     {
-      "name": "NiTE, Rosegarden Funeral Party",
-      "slug": "nite-rosegarden-funeral-party",
-      "plays": 31,
-      "first_played": "13 sep 2026",
-      "last_played": "30 dic 2026 · 00:28",
-      "catalog_status": "",
+      "name": "illuminati hotties/Cavetown",
+      "slug": "illuminati-hotties-cavetown",
+      "plays": 30,
+      "first_played": "4 mar 2025",
+      "last_played": "22 dic 2026 · 17:06",
+      "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
+        "megaseg",
         "yesstreaming",
         "yesstreaming_live"
       ],
-      "tracks": 2,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 2,
-      "tracks_in_otras": 2,
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
       "has_image": false,
       "image_source": "",
       "has_bio": false,
@@ -4917,7 +4955,7 @@
       "gallery_images": 0,
       "has_social": false,
       "has_genre": false,
-      "related": 6,
+      "related": 0,
       "missing_core": [
         "image",
         "bio"
@@ -4931,14 +4969,13 @@
       "profile_complete": false
     },
     {
-      "name": "illuminati hotties/Cavetown",
-      "slug": "illuminati-hotties-cavetown",
+      "name": "Jim-E Stack / Empress Of",
+      "slug": "jim-e-stack-empress-of",
       "plays": 30,
-      "first_played": "4 mar 2025",
-      "last_played": "22 dic 2026 · 17:06",
-      "catalog_status": "wp_draft",
+      "first_played": "6 mar 2025",
+      "last_played": "30 dic 2026 · 21:41",
+      "catalog_status": "programmed_history",
       "sources": [
-        "wp_db",
         "megaseg",
         "yesstreaming",
         "yesstreaming_live"
@@ -5033,43 +5070,6 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Jim-E Stack / Empress Of",
-      "slug": "jim-e-stack-empress-of",
-      "plays": 29,
-      "first_played": "6 mar 2025",
-      "last_played": "20 dic 2026 · 02:51",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5214,6 +5214,43 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Yannis & The Yaw/Tony Allen/Yannis",
+      "slug": "yannis-the-yaw-tony-allen-yannis",
+      "plays": 29,
+      "first_played": "15 mar 2025",
+      "last_played": "30 dic 2026 · 21:15",
+      "catalog_status": "programmed_history",
+      "sources": [
+        "megaseg",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -5391,43 +5428,6 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Yannis & The Yaw/Tony Allen/Yannis",
-      "slug": "yannis-the-yaw-tony-allen-yannis",
-      "plays": 28,
-      "first_played": "15 mar 2025",
-      "last_played": "22 dic 2026 · 04:59",
-      "catalog_status": "programmed_history",
-      "sources": [
-        "megaseg",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6946,11 +6946,81 @@
       "profile_complete": false
     },
     {
+      "name": "Slippers",
+      "slug": "slippers",
+      "plays": 23,
+      "first_played": "24 sep 2026",
+      "last_played": "31 dic 2026 · 03:33",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Untitled",
       "slug": "untitled",
       "plays": 23,
       "first_played": "22 sep 2026",
       "last_played": "28 dic 2026 · 19:19",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "BLUMS",
+      "slug": "blums",
+      "plays": 22,
+      "first_played": "1 oct 2026",
+      "last_played": "30 dic 2026 · 23:05",
       "catalog_status": "live_only",
       "sources": [
         "yesstreaming_live"
@@ -7150,76 +7220,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Makeshift Art Bar",
-      "slug": "makeshift-art-bar",
-      "plays": 22,
-      "first_played": "27 sep 2026",
-      "last_played": "28 dic 2026 · 20:30",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Peer Pleasure",
-      "slug": "peer-pleasure",
-      "plays": 22,
-      "first_played": "23 sep 2026",
-      "last_played": "28 dic 2026 · 07:28",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -8384,9 +8384,9 @@
     {
       "name": "Gorillaz/Neneh Cherry",
       "slug": "gorillaz-neneh-cherry",
-      "plays": 55,
+      "plays": 56,
       "first_played": "22 ago 2022",
-      "last_played": "26 dic 2026 · 09:38",
+      "last_played": "30 dic 2026 · 23:58",
       "catalog_status": "wp_draft",
       "sources": [
         "wp_db",
@@ -9499,6 +9499,41 @@
       "profile_complete": false
     },
     {
+      "name": "CSS",
+      "slug": "css",
+      "plays": 43,
+      "first_played": "19 sep 2026",
+      "last_played": "30 dic 2026 · 21:39",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 3,
+      "tracks_in_otras": 3,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Marina & the Diamonds",
       "slug": "marina-the-diamonds",
       "plays": 43,
@@ -9597,41 +9632,6 @@
       "core_complete": false,
       "profile_status": "partial",
       "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "CSS",
-      "slug": "css",
-      "plays": 42,
-      "first_played": "19 sep 2026",
-      "last_played": "28 dic 2026 · 10:42",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 3,
-      "tracks_in_otras": 3,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
         "bio"
       ],
       "profile_complete": false
@@ -9933,6 +9933,41 @@
       "gallery_checked": true,
       "gallery_images": 1,
       "has_social": false,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "Panic Priest",
+      "slug": "panic-priest",
+      "plays": 38,
+      "first_played": "4 sep 2026",
+      "last_played": "31 dic 2026 · 03:10",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
       "has_genre": true,
       "related": 10,
       "missing_core": [
@@ -10358,41 +10393,6 @@
       "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Panic Priest",
-      "slug": "panic-priest",
-      "plays": 37,
-      "first_played": "4 sep 2026",
-      "last_played": "28 dic 2026 · 04:54",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
         "bio"
       ],
       "profile_complete": false
