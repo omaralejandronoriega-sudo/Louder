@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-30T06:21:51.488584+00:00",
-  "scan_cursor": 6352,
+  "updated_at": "2026-12-31T06:18:43.824545+00:00",
+  "scan_cursor": 6412,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -47772,6 +47772,28 @@
         "musicbrainz": "https://musicbrainz.org/recording/e1516448-1681-42bd-b680-bf92ccf732b3"
       },
       "discovered_at": "2026-12-08T18:21:27.386820+00:00"
+    },
+    {
+      "id": "mb:8e3e3e0b-014b-4bb0-9f4d-04b282ef35b4",
+      "artist": "Dream Boat",
+      "title": "Real!",
+      "original_release_date": "2026-10-20",
+      "original_release_year": 2026,
+      "originality": "probable_2026",
+      "louder_fit": "yes",
+      "in_louder_catalog": true,
+      "availability": "released",
+      "download_status": "pending",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/8e3e3e0b-014b-4bb0-9f4d-04b282ef35b4"
+      },
+      "discovered_at": "2026-12-31T06:18:03.923812+00:00"
     },
     {
       "id": "mb:15befd0f-2c0c-49f5-b863-d254bbddbe90",
@@ -639074,15 +639096,15 @@
     }
   ],
   "stats": {
-    "total": 29042,
-    "released": 29042,
+    "total": 29043,
+    "released": 29043,
     "upcoming": 0,
-    "pending": 15847,
+    "pending": 15848,
     "downloaded": 0,
     "programmed": 0,
     "review_queue": 13195,
     "discarded": 0,
-    "louder_yes": 15847,
+    "louder_yes": 15848,
     "review": 13195
   }
 }
