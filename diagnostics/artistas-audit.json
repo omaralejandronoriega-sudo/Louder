@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T09:50:03.514153+00:00",
+  "generated_at": "2026-12-31T18:07:02.747440+00:00",
   "source_updates": {
-    "artists": "2026-12-31T09:49:58.452680Z",
-    "galleries": "2026-12-31T09:09:13.695918+00:00",
-    "album_art": "2026-12-31T09:19:17.450111+00:00"
+    "artists": "2026-12-31T18:06:55.307576Z",
+    "galleries": "2026-12-31T17:11:55.815070+00:00",
+    "album_art": "2026-12-31T17:29:52.371898+00:00"
   },
   "catalog": {
     "raw_artists": 8049,
@@ -39,7 +39,7 @@
       "wp_db_tracks": 14606,
       "created_history_artists": 0,
       "merged_artists": 7988,
-      "merged_at": "2026-12-31T09:49:58.452680Z"
+      "merged_at": "2026-12-31T18:06:55.307576Z"
     }
   },
   "profile_enrichment": {
@@ -262,9 +262,9 @@
     {
       "name": "Nick Murphy / Chet Faker",
       "slug": "nick-murphy-chet-faker",
-      "plays": 127,
+      "plays": 128,
       "first_played": "14 jul 2022",
-      "last_played": "28 dic 2026 · 18:27",
+      "last_played": "31 dic 2026 · 09:51",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -3255,6 +3255,41 @@
       "profile_complete": false
     },
     {
+      "name": "Blood Handsome",
+      "slug": "blood-handsome",
+      "plays": 37,
+      "first_played": "4 sep 2026",
+      "last_played": "31 dic 2026 · 04:22",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Furland",
       "slug": "furland",
       "plays": 37,
@@ -3276,6 +3311,41 @@
       "gallery_checked": true,
       "gallery_images": 1,
       "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "I Am in Love",
+      "slug": "i-am-in-love",
+      "plays": 37,
+      "first_played": "11 dic 2012",
+      "last_played": "31 dic 2026 · 07:07",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 3,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "gallery",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
       "has_genre": false,
       "related": 0,
       "missing_core": [
@@ -3563,84 +3633,15 @@
         "bio"
       ],
       "profile_complete": false
-    },
-    {
-      "name": "Blood Handsome",
-      "slug": "blood-handsome",
-      "plays": 36,
-      "first_played": "4 sep 2026",
-      "last_played": "29 dic 2026 · 04:29",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "City of Glass",
-      "slug": "city-of-glass",
-      "plays": 36,
-      "first_played": "22 jul 2012",
-      "last_played": "24 mar 2016 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
     }
   ],
   "priority_missing_image": [
     {
       "name": "Nick Murphy / Chet Faker",
       "slug": "nick-murphy-chet-faker",
-      "plays": 127,
+      "plays": 128,
       "first_played": "14 jul 2022",
-      "last_played": "28 dic 2026 · 18:27",
+      "last_played": "31 dic 2026 · 09:51",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -4680,6 +4681,43 @@
       "profile_complete": false
     },
     {
+      "name": "Dina Summer, Kalipo, Local Suicide",
+      "slug": "dina-summer-kalipo-local-suicide",
+      "plays": 33,
+      "first_played": "7 sep 2026",
+      "last_played": "31 dic 2026 · 04:11",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 1,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Fops",
       "slug": "fops",
       "plays": 33,
@@ -4744,43 +4782,6 @@
       ],
       "core_complete": false,
       "profile_status": "legacy",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Dina Summer, Kalipo, Local Suicide",
-      "slug": "dina-summer-kalipo-local-suicide",
-      "plays": 32,
-      "first_played": "7 sep 2026",
-      "last_played": "29 dic 2026 · 00:41",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 1,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6269,6 +6270,41 @@
       "profile_complete": false
     },
     {
+      "name": "Nina Winder-Lind",
+      "slug": "nina-winder-lind",
+      "plays": 25,
+      "first_played": "4 oct 2026",
+      "last_played": "31 dic 2026 · 08:53",
+      "catalog_status": "live_only",
+      "sources": [
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 0,
+      "tracks_missing_artwork": 1,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": false,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "legacy",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Opus Kink, The New Eves",
       "slug": "opus-kink-the-new-eves",
       "plays": 25,
@@ -6476,41 +6512,6 @@
       ],
       "core_complete": false,
       "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "Nina Winder-Lind",
-      "slug": "nina-winder-lind",
-      "plays": 24,
-      "first_played": "4 oct 2026",
-      "last_played": "24 dic 2026 · 06:44",
-      "catalog_status": "live_only",
-      "sources": [
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 0,
-      "tracks_missing_artwork": 1,
-      "tracks_in_otras": 1,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": false,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "legacy",
       "profile_missing_fields": [
         "image",
         "bio"
@@ -6946,6 +6947,42 @@
       "profile_complete": false
     },
     {
+      "name": "Silver Tears, Curses, Skelesys",
+      "slug": "silver-tears-curses-skelesys",
+      "plays": 23,
+      "first_played": "26 sep 2026",
+      "last_played": "31 dic 2026 · 05:14",
+      "catalog_status": "programmed_only",
+      "sources": [
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": false,
+      "image_source": "",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 0,
+      "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "image",
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "not_found",
+      "profile_missing_fields": [
+        "image",
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Slippers",
       "slug": "slippers",
       "plays": 23,
@@ -7189,42 +7226,6 @@
         "bio"
       ],
       "profile_complete": false
-    },
-    {
-      "name": "Louds",
-      "slug": "louds",
-      "plays": 22,
-      "first_played": "7 oct 2014",
-      "last_played": "16 nov 2014 · 23:59",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": false,
-      "image_source": "",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 0,
-      "has_social": false,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "image",
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "not_found",
-      "profile_missing_fields": [
-        "image",
-        "bio"
-      ],
-      "profile_complete": false
     }
   ],
   "priority_missing_bio": [
@@ -7336,9 +7337,9 @@
     {
       "name": "Nick Murphy / Chet Faker",
       "slug": "nick-murphy-chet-faker",
-      "plays": 127,
+      "plays": 128,
       "first_played": "14 jul 2022",
-      "last_played": "28 dic 2026 · 18:27",
+      "last_played": "31 dic 2026 · 09:51",
       "catalog_status": "programmed_history",
       "sources": [
         "megaseg",
@@ -10225,6 +10226,41 @@
       "profile_complete": false
     },
     {
+      "name": "Blood Handsome",
+      "slug": "blood-handsome",
+      "plays": 37,
+      "first_played": "4 sep 2026",
+      "last_played": "31 dic 2026 · 04:22",
+      "catalog_status": "",
+      "sources": [
+        "wp_db",
+        "yesstreaming",
+        "yesstreaming_live"
+      ],
+      "tracks": 1,
+      "tracks_with_artwork": 1,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 0,
+      "has_image": true,
+      "image_source": "artist",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
+      "has_genre": true,
+      "related": 10,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
       "name": "Furland",
       "slug": "furland",
       "plays": 37,
@@ -10246,6 +10282,41 @@
       "gallery_checked": true,
       "gallery_images": 1,
       "has_social": false,
+      "has_genre": false,
+      "related": 0,
+      "missing_core": [
+        "bio"
+      ],
+      "core_complete": false,
+      "profile_status": "partial",
+      "profile_missing_fields": [
+        "bio"
+      ],
+      "profile_complete": false
+    },
+    {
+      "name": "I Am in Love",
+      "slug": "i-am-in-love",
+      "plays": 37,
+      "first_played": "11 dic 2012",
+      "last_played": "31 dic 2026 · 07:07",
+      "catalog_status": "wp_draft",
+      "sources": [
+        "wp_db",
+        "lastfm",
+        "yesstreaming_live"
+      ],
+      "tracks": 3,
+      "tracks_with_artwork": 3,
+      "tracks_missing_artwork": 0,
+      "tracks_in_otras": 1,
+      "has_image": true,
+      "image_source": "gallery",
+      "has_bio": false,
+      "bio_source": "",
+      "gallery_checked": true,
+      "gallery_images": 1,
+      "has_social": true,
       "has_genre": false,
       "related": 0,
       "missing_core": [
@@ -10535,41 +10606,6 @@
       "profile_complete": false
     },
     {
-      "name": "Blood Handsome",
-      "slug": "blood-handsome",
-      "plays": 36,
-      "first_played": "4 sep 2026",
-      "last_played": "29 dic 2026 · 04:29",
-      "catalog_status": "",
-      "sources": [
-        "wp_db",
-        "yesstreaming",
-        "yesstreaming_live"
-      ],
-      "tracks": 1,
-      "tracks_with_artwork": 1,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "artist",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": true,
-      "related": 10,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
       "name": "City of Glass",
       "slug": "city-of-glass",
       "plays": 36,
@@ -10618,41 +10654,6 @@
       "tracks_with_artwork": 1,
       "tracks_missing_artwork": 0,
       "tracks_in_otras": 0,
-      "has_image": true,
-      "image_source": "gallery",
-      "has_bio": false,
-      "bio_source": "",
-      "gallery_checked": true,
-      "gallery_images": 1,
-      "has_social": true,
-      "has_genre": false,
-      "related": 0,
-      "missing_core": [
-        "bio"
-      ],
-      "core_complete": false,
-      "profile_status": "partial",
-      "profile_missing_fields": [
-        "bio"
-      ],
-      "profile_complete": false
-    },
-    {
-      "name": "I Am in Love",
-      "slug": "i-am-in-love",
-      "plays": 36,
-      "first_played": "11 dic 2012",
-      "last_played": "26 dic 2026 · 21:08",
-      "catalog_status": "wp_draft",
-      "sources": [
-        "wp_db",
-        "lastfm",
-        "yesstreaming_live"
-      ],
-      "tracks": 3,
-      "tracks_with_artwork": 3,
-      "tracks_missing_artwork": 0,
-      "tracks_in_otras": 1,
       "has_image": true,
       "image_source": "gallery",
       "has_bio": false,
