@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "year": 2026,
-  "updated_at": "2026-12-31T06:18:43.824545+00:00",
-  "scan_cursor": 6412,
+  "updated_at": "2026-12-31T19:49:41.292503+00:00",
+  "scan_cursor": 6472,
   "rules": {
     "original_release_year": 2026,
     "reject_reissues": true,
@@ -577088,6 +577088,28 @@
       "discovered_at": "2026-10-01T13:12:44.422155+00:00"
     },
     {
+      "id": "mb:93aac0ef-e45c-44a1-8af9-d807f3149b01",
+      "artist": "Swing’it; Cosimo and The Hot Coals",
+      "title": "Lucky Lindy",
+      "original_release_date": "2026-01-30",
+      "original_release_year": 2026,
+      "originality": "review",
+      "louder_fit": "review",
+      "in_louder_catalog": false,
+      "availability": "released",
+      "download_status": "review",
+      "downloaded_at": null,
+      "programmed_at": null,
+      "notes": "",
+      "source_signals": [
+        "musicbrainz:louder-artist"
+      ],
+      "sources": {
+        "musicbrainz": "https://musicbrainz.org/recording/93aac0ef-e45c-44a1-8af9-d807f3149b01"
+      },
+      "discovered_at": "2026-12-31T19:49:23.128955+00:00"
+    },
+    {
       "id": "mb:45d93bda-6c30-48da-8aeb-82a30c8713a2",
       "artist": "Sweatmaster",
       "title": "We Take All",
@@ -639096,15 +639118,15 @@
     }
   ],
   "stats": {
-    "total": 29043,
-    "released": 29043,
+    "total": 29044,
+    "released": 29044,
     "upcoming": 0,
     "pending": 15848,
     "downloaded": 0,
     "programmed": 0,
-    "review_queue": 13195,
+    "review_queue": 13196,
     "discarded": 0,
     "louder_yes": 15848,
-    "review": 13195
+    "review": 13196
   }
 }
